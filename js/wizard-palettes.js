@@ -1,5 +1,5 @@
 /**
- * Character-authentic color palettes for the bespoke order wizard.
+ * Color palettes for the bespoke order wizard.
  */
 (function (global) {
   "use strict";
@@ -18,138 +18,6 @@
 
   /** @type {Record<string, { hex: string, nameKey: string }[]>} */
   var FIGURE_PALETTES = {
-    barbie: [
-      { hex: "#E91E8C", nameKey: "palette.fig.barbie.pink" },
-      { hex: "#F8B4C8", nameKey: "palette.fig.barbie.blush" },
-      { hex: "#F5E6D3", nameKey: "palette.fig.barbie.blonde" },
-      { hex: "#1A1A1A", nameKey: "palette.fig.barbie.black" },
-      { hex: "#FFFFFF", nameKey: "palette.fig.barbie.white" },
-    ],
-    elsa: [
-      { hex: "#A8D8EA", nameKey: "palette.fig.elsa.iceBlue" },
-      { hex: "#FFFFFF", nameKey: "palette.fig.elsa.snow" },
-      { hex: "#C0C0C0", nameKey: "palette.fig.elsa.silver" },
-      { hex: "#F5E1A4", nameKey: "palette.fig.elsa.blonde" },
-      { hex: "#9B8FCE", nameKey: "palette.fig.elsa.cape" },
-    ],
-    olaf: [
-      { hex: "#FFFFFF", nameKey: "palette.fig.olaf.snow" },
-      { hex: "#1A1A1A", nameKey: "palette.fig.olaf.coal" },
-      { hex: "#E86C2A", nameKey: "palette.fig.olaf.carrot" },
-      { hex: "#8B5A2B", nameKey: "palette.fig.olaf.stick" },
-    ],
-    moana: [
-      { hex: "#C1272D", nameKey: "palette.fig.moana.redTop" },
-      { hex: "#5D8A3E", nameKey: "palette.fig.moana.skirt" },
-      { hex: "#4A3728", nameKey: "palette.fig.moana.hair" },
-      { hex: "#C68642", nameKey: "palette.fig.moana.skin" },
-      { hex: "#008C9E", nameKey: "palette.fig.moana.teal" },
-    ],
-    maui: [
-      { hex: "#8D5524", nameKey: "palette.fig.maui.skin" },
-      { hex: "#1C1C1C", nameKey: "palette.fig.maui.hair" },
-      { hex: "#B22222", nameKey: "palette.fig.maui.red" },
-      { hex: "#2E7D32", nameKey: "palette.fig.maui.leaf" },
-      { hex: "#2C1810", nameKey: "palette.fig.maui.tattoo" },
-    ],
-    harryPotter: [
-      { hex: "#1A1A1A", nameKey: "palette.fig.harryPotter.hair" },
-      { hex: "#E8C49A", nameKey: "palette.fig.harryPotter.skin" },
-      { hex: "#6B0F0F", nameKey: "palette.fig.harryPotter.scarfRed" },
-      { hex: "#C9A227", nameKey: "palette.fig.harryPotter.scarfGold" },
-      { hex: "#2D2D2D", nameKey: "palette.fig.harryPotter.robe" },
-      { hex: "#F4E4BC", nameKey: "palette.fig.harryPotter.shirt" },
-    ],
-    hermione: [
-      { hex: "#5C3317", nameKey: "palette.fig.hermione.hair" },
-      { hex: "#E8C49A", nameKey: "palette.fig.hermione.skin" },
-      { hex: "#8B0000", nameKey: "palette.fig.hermione.tieRed" },
-      { hex: "#E8B923", nameKey: "palette.fig.hermione.tieGold" },
-      { hex: "#2D2D2D", nameKey: "palette.fig.hermione.robe" },
-    ],
-    malefiz: [
-      { hex: "#0D0D0D", nameKey: "palette.fig.malefiz.black" },
-      { hex: "#5B2C6F", nameKey: "palette.fig.malefiz.purple" },
-      { hex: "#7CB342", nameKey: "palette.fig.malefiz.green" },
-      { hex: "#D4C4B0", nameKey: "palette.fig.malefiz.skin" },
-      { hex: "#C9A227", nameKey: "palette.fig.malefiz.gold" },
-    ],
-    ronald: [
-      { hex: "#C1440E", nameKey: "palette.fig.ronald.hair" },
-      { hex: "#E8C49A", nameKey: "palette.fig.ronald.skin" },
-      { hex: "#6B0F0F", nameKey: "palette.fig.ronald.scarfRed" },
-      { hex: "#C9A227", nameKey: "palette.fig.ronald.scarfGold" },
-      { hex: "#2D2D2D", nameKey: "palette.fig.ronald.robe" },
-    ],
-    wednesday: [
-      { hex: "#1A1A1A", nameKey: "palette.fig.wednesday.dress" },
-      { hex: "#F5F5F5", nameKey: "palette.fig.wednesday.collar" },
-      { hex: "#0D0D0D", nameKey: "palette.fig.wednesday.hair" },
-      { hex: "#D8CFC4", nameKey: "palette.fig.wednesday.skin" },
-    ],
-    thing: [
-      { hex: "#8B6F47", nameKey: "palette.fig.thing.skin" },
-      { hex: "#1A1A1A", nameKey: "palette.fig.thing.nails" },
-      { hex: "#D8CFC4", nameKey: "palette.fig.thing.highlight" },
-    ],
-    pugsleyAddams: [
-      { hex: "#B71C1C", nameKey: "palette.fig.pugsleyAddams.red" },
-      { hex: "#1A1A1A", nameKey: "palette.fig.pugsleyAddams.black" },
-      { hex: "#D8CFC4", nameKey: "palette.fig.pugsleyAddams.skin" },
-      { hex: "#2D2D2D", nameKey: "palette.fig.pugsleyAddams.hair" },
-    ],
-    enidSinclair: [
-      { hex: "#F4D03F", nameKey: "palette.fig.enidSinclair.yellow" },
-      { hex: "#B39DDB", nameKey: "palette.fig.enidSinclair.lavender" },
-      { hex: "#F48FB1", nameKey: "palette.fig.enidSinclair.pink" },
-      { hex: "#6D4C41", nameKey: "palette.fig.enidSinclair.brown" },
-      { hex: "#1A1A1A", nameKey: "palette.fig.enidSinclair.black" },
-    ],
-    kuromi: [
-      { hex: "#1A1A1A", nameKey: "palette.fig.kuromi.black" },
-      { hex: "#FF69B4", nameKey: "palette.fig.kuromi.pink" },
-      { hex: "#FFFFFF", nameKey: "palette.fig.kuromi.white" },
-      { hex: "#9C27B0", nameKey: "palette.fig.kuromi.purple" },
-    ],
-    myMelody: [
-      { hex: "#FFFFFF", nameKey: "palette.fig.myMelody.white" },
-      { hex: "#F8BBD9", nameKey: "palette.fig.myMelody.hood" },
-      { hex: "#FFD54F", nameKey: "palette.fig.myMelody.nose" },
-      { hex: "#F48FB1", nameKey: "palette.fig.myMelody.pink" },
-    ],
-    sonicBlue: [
-      { hex: "#1E68D8", nameKey: "palette.fig.sonicBlue.blue" },
-      { hex: "#F5C9A8", nameKey: "palette.fig.sonicBlue.skin" },
-      { hex: "#E53935", nameKey: "palette.fig.sonicBlue.shoes" },
-      { hex: "#FFFFFF", nameKey: "palette.fig.sonicBlue.gloves" },
-      { hex: "#1A1A1A", nameKey: "palette.fig.sonicBlue.eyes" },
-    ],
-    sonicRed: [
-      { hex: "#D32F2F", nameKey: "palette.fig.sonicRed.red" },
-      { hex: "#F5C9A8", nameKey: "palette.fig.sonicRed.skin" },
-      { hex: "#FFFFFF", nameKey: "palette.fig.sonicRed.gloves" },
-      { hex: "#1A1A1A", nameKey: "palette.fig.sonicRed.eyes" },
-    ],
-    sonicBlack: [
-      { hex: "#212121", nameKey: "palette.fig.sonicBlack.black" },
-      { hex: "#F5C9A8", nameKey: "palette.fig.sonicBlack.skin" },
-      { hex: "#E53935", nameKey: "palette.fig.sonicBlack.shoes" },
-      { hex: "#FFFFFF", nameKey: "palette.fig.sonicBlack.gloves" },
-    ],
-    tails: [
-      { hex: "#FF8C00", nameKey: "palette.fig.tails.orange" },
-      { hex: "#FFFFFF", nameKey: "palette.fig.tails.chest" },
-      { hex: "#5D4037", nameKey: "palette.fig.tails.shoes" },
-      { hex: "#42A5F5", nameKey: "palette.fig.tails.eyes" },
-      { hex: "#1A1A1A", nameKey: "palette.fig.tails.detail" },
-    ],
-    lolSurpriseDoll: [
-      { hex: "#FF1493", nameKey: "palette.fig.lolSurpriseDoll.hotPink" },
-      { hex: "#9C27B0", nameKey: "palette.fig.lolSurpriseDoll.purple" },
-      { hex: "#26C6DA", nameKey: "palette.fig.lolSurpriseDoll.turquoise" },
-      { hex: "#FFD700", nameKey: "palette.fig.lolSurpriseDoll.gold" },
-      { hex: "#FFFFFF", nameKey: "palette.fig.lolSurpriseDoll.white" },
-    ],
     crossbodyPaperBag: [
       { hex: "#C4A77D", nameKey: "palette.fig.crossbodyPaperBag.kraft" },
       { hex: "#F5E6D3", nameKey: "palette.fig.crossbodyPaperBag.cream" },
@@ -200,6 +68,152 @@
       { hex: "#FFFFFF", nameKey: "palette.fig.trexDinosaur.teeth" },
       { hex: "#1A1A1A", nameKey: "palette.fig.trexDinosaur.eyes" },
       { hex: "#E53935", nameKey: "palette.fig.trexDinosaur.tongue" },
+    ],
+    stegosaurus: [
+      { hex: "#A9C23F", nameKey: "palette.fig.stegosaurus.body" },
+      { hex: "#3E8E1E", nameKey: "palette.fig.stegosaurus.plates" },
+      { hex: "#1A1A1A", nameKey: "palette.fig.stegosaurus.eyes" },
+    ],
+    triceratops: [
+      { hex: "#CDB78F", nameKey: "palette.fig.triceratops.body" },
+      { hex: "#D3603A", nameKey: "palette.fig.triceratops.frill" },
+      { hex: "#FFFFFF", nameKey: "palette.fig.triceratops.horns" },
+      { hex: "#1A1A1A", nameKey: "palette.fig.triceratops.eyes" },
+    ],
+    robotToy: [
+      { hex: "#6F7480", nameKey: "palette.fig.robotToy.body" },
+      { hex: "#1F3FA8", nameKey: "palette.fig.robotToy.hands" },
+      { hex: "#B5DE5B", nameKey: "palette.fig.robotToy.stripes" },
+      { hex: "#E0A800", nameKey: "palette.fig.robotToy.legs" },
+      { hex: "#A5DDE2", nameKey: "palette.fig.robotToy.antenna" },
+    ],
+    butterflyToy: [
+      { hex: "#6A35A8", nameKey: "palette.fig.butterflyToy.wings" },
+      { hex: "#D81B7A", nameKey: "palette.fig.butterflyToy.lower" },
+      { hex: "#E9E3D8", nameKey: "palette.fig.butterflyToy.body" },
+      { hex: "#6B7391", nameKey: "palette.fig.butterflyToy.stripes" },
+    ],
+    deerToy: [
+      { hex: "#E3D3AE", nameKey: "palette.fig.deerToy.body" },
+      { hex: "#7A4A30", nameKey: "palette.fig.deerToy.antlers" },
+      { hex: "#E02020", nameKey: "palette.fig.deerToy.scarf" },
+    ],
+    chickToy: [
+      { hex: "#F3B04A", nameKey: "palette.fig.chickToy.body" },
+      { hex: "#E8614F", nameKey: "palette.fig.chickToy.feet" },
+      { hex: "#B9D3E8", nameKey: "palette.fig.chickToy.ribbon" },
+    ],
+    catToy: [
+      { hex: "#DDD3C3", nameKey: "palette.fig.catToy.body" },
+      { hex: "#5FB8B8", nameKey: "palette.fig.catToy.collar" },
+      { hex: "#C9A21A", nameKey: "palette.fig.catToy.tag" },
+      { hex: "#1A1A1A", nameKey: "palette.fig.catToy.face" },
+    ],
+    bunnyToy: [
+      { hex: "#F4F2EC", nameKey: "palette.fig.bunnyToy.body" },
+      { hex: "#F0B5B5", nameKey: "palette.fig.bunnyToy.overalls" },
+      { hex: "#5F7885", nameKey: "palette.fig.bunnyToy.flower" },
+    ],
+    spaceSet: [
+      { hex: "#EE6F63", nameKey: "palette.fig.spaceSet.rocket" },
+      { hex: "#56BFC9", nameKey: "palette.fig.spaceSet.ship" },
+      { hex: "#8C8C84", nameKey: "palette.fig.spaceSet.grey" },
+      { hex: "#F2CB45", nameKey: "palette.fig.spaceSet.legs" },
+      { hex: "#FFFFFF", nameKey: "palette.fig.spaceSet.suit" },
+    ],
+    flowerDoll: [
+      { hex: "#F0E08A", nameKey: "palette.fig.flowerDoll.hair" },
+      { hex: "#EB6A1E", nameKey: "palette.fig.flowerDoll.petals" },
+      { hex: "#2AA79B", nameKey: "palette.fig.flowerDoll.skirt" },
+      { hex: "#7A5442", nameKey: "palette.fig.flowerDoll.top" },
+    ],
+    braidedDoll: [
+      { hex: "#8A5230", nameKey: "palette.fig.braidedDoll.hair" },
+      { hex: "#CF2F82", nameKey: "palette.fig.braidedDoll.top" },
+      { hex: "#EFEBD9", nameKey: "palette.fig.braidedDoll.hat" },
+      { hex: "#7D808C", nameKey: "palette.fig.braidedDoll.skirt" },
+    ],
+    curlyDoll: [
+      { hex: "#8A5530", nameKey: "palette.fig.curlyDoll.hair" },
+      { hex: "#2459D6", nameKey: "palette.fig.curlyDoll.overalls" },
+      { hex: "#DCE6E6", nameKey: "palette.fig.curlyDoll.jumper" },
+      { hex: "#7A5442", nameKey: "palette.fig.curlyDoll.shoes" },
+    ],
+    snowman: [
+      { hex: "#F4F1EA", nameKey: "palette.fig.snowman.body" },
+      { hex: "#D51F1F", nameKey: "palette.fig.snowman.hat" },
+      { hex: "#E58A1F", nameKey: "palette.fig.snowman.nose" },
+      { hex: "#7A5442", nameKey: "palette.fig.snowman.arms" },
+    ],
+    burgerSet: [
+      { hex: "#C98A1E", nameKey: "palette.fig.burgerSet.bun" },
+      { hex: "#F2B705", nameKey: "palette.fig.burgerSet.cheese" },
+      { hex: "#5F4334", nameKey: "palette.fig.burgerSet.patty" },
+      { hex: "#A8DB82", nameKey: "palette.fig.burgerSet.lettuce" },
+      { hex: "#C22032", nameKey: "palette.fig.burgerSet.tomato" },
+    ],
+    christmasTree: [
+      { hex: "#4C9A24", nameKey: "palette.fig.christmasTree.tree" },
+      { hex: "#FFFFFF", nameKey: "palette.fig.christmasTree.snow" },
+      { hex: "#F5E08A", nameKey: "palette.fig.christmasTree.star" },
+      { hex: "#7A5442", nameKey: "palette.fig.christmasTree.trunk" },
+    ],
+    lighthouse: [
+      { hex: "#C01C28", nameKey: "palette.fig.lighthouse.red" },
+      { hex: "#FFFFFF", nameKey: "palette.fig.lighthouse.white" },
+      { hex: "#35B5BD", nameKey: "palette.fig.lighthouse.sea" },
+      { hex: "#8A929A", nameKey: "palette.fig.lighthouse.rock" },
+      { hex: "#C9A227", nameKey: "palette.fig.lighthouse.light" },
+    ],
+    foxPanel: [
+      { hex: "#A8431F", nameKey: "palette.fig.foxPanel.fox" },
+      { hex: "#8F8FC9", nameKey: "palette.fig.foxPanel.ground" },
+      { hex: "#F1E3C0", nameKey: "palette.fig.foxPanel.cheeks" },
+      { hex: "#1A1A1A", nameKey: "palette.fig.foxPanel.black" },
+    ],
+    butterflyPanel: [
+      { hex: "#F2C6B4", nameKey: "palette.fig.butterflyPanel.ground" },
+      { hex: "#2FC0B5", nameKey: "palette.fig.butterflyPanel.teal" },
+      { hex: "#EE6A35", nameKey: "palette.fig.butterflyPanel.orange" },
+      { hex: "#A9B95A", nameKey: "palette.fig.butterflyPanel.green" },
+      { hex: "#2B2A3C", nameKey: "palette.fig.butterflyPanel.navy" },
+    ],
+    ladybugKeychain: [
+      { hex: "#CF2020", nameKey: "palette.fig.ladybugKeychain.body" },
+      { hex: "#1A1A1A", nameKey: "palette.fig.ladybugKeychain.spots" },
+    ],
+    pencilCase: [
+      { hex: "#4DB5C8", nameKey: "palette.fig.pencilCase.blue" },
+      { hex: "#F2B6CC", nameKey: "palette.fig.pencilCase.pink" },
+      { hex: "#F3E35C", nameKey: "palette.fig.pencilCase.yellow" },
+    ],
+    flowerBag: [
+      { hex: "#E4DFD3", nameKey: "palette.fig.flowerBag.body" },
+      { hex: "#D0408A", nameKey: "palette.fig.flowerBag.rose" },
+      { hex: "#EFC91F", nameKey: "palette.fig.flowerBag.yellow" },
+      { hex: "#6F4BB0", nameKey: "palette.fig.flowerBag.purple" },
+      { hex: "#3C8F2B", nameKey: "palette.fig.flowerBag.leaf" },
+    ],
+    bearBag: [
+      { hex: "#C9A878", nameKey: "palette.fig.bearBag.body" },
+      { hex: "#F0A6C4", nameKey: "palette.fig.bearBag.bow" },
+      { hex: "#EADCC0", nameKey: "palette.fig.bearBag.muzzle" },
+      { hex: "#7A4A30", nameKey: "palette.fig.bearBag.nose" },
+    ],
+    paperShoulderBag: [
+      { hex: "#C8A96E", nameKey: "palette.fig.paperShoulderBag.kraft" },
+      { hex: "#C4623F", nameKey: "palette.fig.paperShoulderBag.lining" },
+    ],
+    stoneClutch: [
+      { hex: "#C2A269", nameKey: "palette.fig.stoneClutch.kraft" },
+      { hex: "#D9B23A", nameKey: "palette.fig.stoneClutch.stone" },
+    ],
+    unicornBag: [
+      { hex: "#F1EEE6", nameKey: "palette.fig.unicornBag.body" },
+      { hex: "#EDB41C", nameKey: "palette.fig.unicornBag.horn" },
+      { hex: "#D42A78", nameKey: "palette.fig.unicornBag.rose" },
+      { hex: "#B49BD6", nameKey: "palette.fig.unicornBag.lilac" },
+      { hex: "#C9D62B", nameKey: "palette.fig.unicornBag.lime" },
     ],
   };
 

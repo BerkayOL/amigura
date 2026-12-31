@@ -216,7 +216,7 @@ function productPage(p) {
   const url = origin + p.href;
   const base = `products.${p.slug}`;
   const title = `${t(base + ".seoTitle")} | Amigurumirem`;
-  const description = `${p.description} ${t(p.character ? "pdp.metaIndependent" : "pdp.metaSuffix")}`;
+  const description = `${p.description} ${t("pdp.metaSuffix")}`;
   const og = ogImage(p.url);
   const count = p.photos.length;
   const slides = p.photos
@@ -239,7 +239,7 @@ function productPage(p) {
       "@context": "https://schema.org",
       "@type": "Product",
       name: p.name,
-      description: p.character ? description : p.description,
+      description: p.description,
       image: [og, ...p.photos.map((_, i) => origin + photo(p, i + 1))],
       sku: p.url,
       brand: { "@type": "Brand", name: "Amigurumirem" },
@@ -304,8 +304,7 @@ function productPage(p) {
       <div class="product__info">
         <h1 ${text(base + ".name")}</h1>
         <p class="product__price" ${text(base + ".price")}</p>
-        <p class="product__desc" ${text(base + ".desc")}</p>${p.character ? `
-        <p class="product__note"><span ${text("pdp.independent")}</span> <a href="/hak-sahipleri" ${text("pdp.independentLink")}</a></p>` : ""}
+        <p class="product__desc" ${text(base + ".desc")}</p>
         <div class="product__buy" id="buy">
           <a class="btn btn--primary" href="${esc(p.instagramLink)}" target="_blank" rel="noopener noreferrer" ${text("pdp.instagram")}</a>
           <a class="btn btn--line" id="whatsappOrder" href="${esc(whatsapp)}" target="_blank" rel="noopener noreferrer" ${text("pdp.whatsapp")}</a>

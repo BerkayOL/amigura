@@ -241,9 +241,6 @@
       "</dt><dd>" +
       escapeHtml(getColorNames().join(", ") || "\u2014") +
       "</dd></div>";
-    const rights = document.getElementById("wizard-rights");
-    const item = getFigureItem(state.figureKey);
-    if (rights) rights.hidden = !(item && item.character);
     updateSendLinks();
   }
 

@@ -11,8 +11,8 @@
     "thanksTitle": "Thank You | Amigurumirem",
     "thanksDesc": "Thank you for your order. Care tips, studio updates, and ways to stay in touch.",
     "kvkkTitle": "Privacy Policy | Amigurumirem",
-    "haklarTitle": "Character Figures and Rights Holders | Amigurumirem",
-    "haklarDesc": "Our character figures are handmade, not official or licensed products. Contact details for rights holders.",
+    "haklarTitle": "Contact for Rights Holders | Amigurumirem",
+    "haklarDesc": "How to reach us if a product on this site concerns a right you own, and how we review your request.",
     "iadeTitle": "Returns & Cancellation | Amigurumirem",
     "kvkkDesc": "Amigurumirem Privacy Policy — how we collect, use, and protect personal data on our showcase website.",
     "iadeDesc": "Amigurumirem returns and cancellation policy — Instagram orders and made-to-order exceptions."
@@ -46,127 +46,6 @@
   },
   "products": {
     "title": "Models and prices",
-    "rightsNote": "Figures inspired by film, series and game characters are handmade, not official or licensed products. We have no official connection with the rights holders.",
-    "barbie": {
-      "name": "Barbie Amigurumi",
-      "desc": "Crocheted Barbie doll with a pink outfit, white cowboy hat and curly blonde hair.",
-      "price": "₺1,450",
-      "careWash": "Cold wash (30°C), mild detergent."
-    },
-    "elsa": {
-      "name": "Elsa Amigurumi",
-      "desc": "Crocheted Elsa doll with a blue dress, cape, crown and long braided hair.",
-      "price": "₺1,490",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "olaf": {
-      "name": "Olaf Amigurumi",
-      "desc": "Crocheted Olaf with a carrot nose, twig arms and a blue scarf.",
-      "price": "₺1,090",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "moana": {
-      "name": "Moana Amigurumi",
-      "desc": "Crocheted Moana doll with a flower crown, wavy hair and her oar.",
-      "price": "₺1,150",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "maui": {
-      "name": "Maui Amigurumi",
-      "desc": "Crocheted Maui figure with long hair, stitched tattoos and his hook.",
-      "price": "₺1,450",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "harryPotter": {
-      "name": "Harry Potter Amigurumi",
-      "desc": "Crocheted Harry Potter doll with round glasses, black robe, hat and striped scarf.",
-      "price": "₺1,190",
-      "careWash": "Cold wash (30°C), mild detergent."
-    },
-    "hermione": {
-      "name": "Hermione Granger Amigurumi",
-      "desc": "Crocheted Hermione Granger doll with curly brown hair, robe and striped scarf.",
-      "price": "₺1,190",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "malefiz": {
-      "name": "Maleficent Amigurumi",
-      "desc": "Crocheted Maleficent doll with a horned headpiece, long black dress and staff.",
-      "price": "₺1,590",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "ronald": {
-      "name": "Ron Weasley Amigurumi",
-      "desc": "Crocheted Ron Weasley doll with ginger hair, black robe and striped scarf.",
-      "price": "₺1,090",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "wednesday": {
-      "name": "Wednesday Amigurumi",
-      "desc": "Crocheted Wednesday Addams doll with a black tulle dress and long black hair.",
-      "price": "₺1,190",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "thing": {
-      "name": "Thing Amigurumi",
-      "desc": "Hand-crocheted Thing figure with stitched scars.",
-      "price": "₺850",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "pugsleyAddams": {
-      "name": "Pugsley Addams Amigurumi",
-      "desc": "Crocheted Pugsley Addams doll with a black and white striped jumper and black trousers.",
-      "price": "₺1,090",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "enidSinclair": {
-      "name": "Enid Sinclair Amigurumi",
-      "desc": "Crocheted Enid Sinclair doll with pink hair, a cream dress and boots.",
-      "price": "₺1,150",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "kuromi": {
-      "name": "Kuromi Amigurumi",
-      "desc": "Crocheted Kuromi with a black hood, lilac details and a tail.",
-      "price": "₺1,090",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "myMelody": {
-      "name": "My Melody Amigurumi",
-      "desc": "Crocheted My Melody with a pink hood and long ears.",
-      "price": "₺1,090",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "sonicBlue": {
-      "name": "Sonic Amigurumi",
-      "desc": "Crocheted Sonic with blue spikes, white gloves and red shoes.",
-      "price": "₺1,050",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "sonicRed": {
-      "name": "Knuckles Amigurumi",
-      "desc": "Crocheted Knuckles in red, with big white gloves and colourful shoes.",
-      "price": "₺1,050",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "sonicBlack": {
-      "name": "Shadow Amigurumi",
-      "desc": "Crocheted Shadow with black and red spikes and white gloves.",
-      "price": "₺1,050",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "tails": {
-      "name": "Tails Amigurumi",
-      "desc": "Crocheted Tails in yellow and white, with big ears and red shoes.",
-      "price": "₺1,150",
-      "careWash": "Cold wash, lay flat to dry."
-    },
-    "lolSurpriseDoll": {
-      "name": "LOL Surprise Doll Amigurumi",
-      "desc": "Crocheted LOL doll with colourful hair and a unicorn horn.",
-      "price": "₺1,190",
-      "careWash": "Cold wash, lay flat to dry."
-    },
     "crossbodyPaperBag": {
       "name": "Crossbody Paper Rope Bag",
       "desc": "Crossbody bag crocheted from mustard paper yarn, with a flap and a long strap.",
@@ -214,6 +93,156 @@
       "desc": "Crocheted T-Rex dinosaur with an orange body and big eyes.",
       "price": "₺1,290",
       "careWash": "Cold wash, lay flat to dry."
+    },
+    "stegosaurus": {
+      "name": "Stegosaurus Amigurumi",
+      "desc": "Crocheted light green stegosaurus with dark green plates along its back.",
+      "price": "₺1,150",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "triceratops": {
+      "name": "Triceratops Amigurumi",
+      "desc": "Crocheted beige triceratops with a brick orange frill and white horns.",
+      "price": "₺1,150",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "robotToy": {
+      "name": "Robot Amigurumi",
+      "desc": "Crocheted grey robot with an antenna, navy hands and green and mustard stripes.",
+      "price": "₺1,190",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "butterflyToy": {
+      "name": "Butterfly Amigurumi",
+      "desc": "Crocheted butterfly with purple and fuchsia wings, flower details and a striped body.",
+      "price": "₺1,190",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "deerToy": {
+      "name": "Deer Amigurumi",
+      "desc": "Crocheted cream deer with brown antlers and a red scarf.",
+      "price": "₺1,290",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "chickToy": {
+      "name": "Chick Amigurumi",
+      "desc": "Crocheted yellow chick with a tuft on its head, coral feet and a ribbon around its neck.",
+      "price": "₺1,050",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "catToy": {
+      "name": "Cat Amigurumi",
+      "desc": "Crocheted long-legged cream cat with a turquoise collar and a mustard tag.",
+      "price": "₺1,150",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "bunnyToy": {
+      "name": "Bunny Amigurumi",
+      "desc": "Crocheted white bunny with pink dungarees, a button necklace and a flower by its ear.",
+      "price": "₺1,150",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "spaceSet": {
+      "name": "Space Set Amigurumi",
+      "desc": "Three-piece crocheted space set with a rocket, a spaceship and an astronaut.",
+      "price": "₺1,990",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "flowerDoll": {
+      "name": "Flower Crown Doll",
+      "desc": "Crocheted doll with an orange flower crown, long yellow hair and a petal skirt.",
+      "price": "₺1,490",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "braidedDoll": {
+      "name": "Braided Hair Doll",
+      "desc": "Crocheted doll with a hat, two long braids and a floral fabric skirt.",
+      "price": "₺1,490",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "curlyDoll": {
+      "name": "Curly Hair Doll",
+      "desc": "Crocheted doll with blue dungarees, a striped jumper and curly hair.",
+      "price": "₺1,450",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "snowman": {
+      "name": "Snowman Amigurumi",
+      "desc": "Crocheted snowman with a red top hat, a long scarf and a carrot nose.",
+      "price": "₺1,090",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "burgerSet": {
+      "name": "Burger and Toast Set",
+      "desc": "Crocheted toy set with a layered burger and a slice of toast with an egg.",
+      "price": "₺950",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "christmasTree": {
+      "name": "Mini Christmas Tree",
+      "desc": "Crocheted mini Christmas tree with snowy green tiers and a star on top.",
+      "price": "₺690",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "lighthouse": {
+      "name": "Lighthouse Amigurumi",
+      "desc": "Crocheted red and white lighthouse standing on rocks and a wavy sea.",
+      "price": "₺1,150",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "foxPanel": {
+      "name": "Fox Punch Needle Panel",
+      "desc": "Fox wall panel worked with a punch needle and framed in a hoop.",
+      "price": "₺890",
+      "careWash": "Wipe with a dry cloth."
+    },
+    "butterflyPanel": {
+      "name": "Butterfly Punch Needle Panel",
+      "desc": "Colourful butterfly wall panel worked with a punch needle and framed in a hoop.",
+      "price": "₺990",
+      "careWash": "Wipe with a dry cloth."
+    },
+    "ladybugKeychain": {
+      "name": "Ladybug Keychain",
+      "desc": "Crocheted red ladybug keychain with black spots and a metal ring.",
+      "price": "₺290",
+      "careWash": "Wipe with a damp cloth."
+    },
+    "pencilCase": {
+      "name": "Pencil-Shaped Pencil Case",
+      "desc": "Crocheted pencil case shaped like a pencil, with a buttoned flap. The price is for one, in the colour you choose.",
+      "price": "₺390",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "flowerBag": {
+      "name": "Flower Crossbody Bag",
+      "desc": "Cream crossbody bag with colourful crocheted roses and a long strap.",
+      "price": "₺1,390",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "bearBag": {
+      "name": "Bear Bag",
+      "desc": "Crocheted bag with a bear face, pink bows and a long strap.",
+      "price": "₺1,190",
+      "careWash": "Cold wash, lay flat to dry."
+    },
+    "paperShoulderBag": {
+      "name": "Large Paper Yarn Bag",
+      "desc": "Large paper yarn bag with a square motif and a wide strap. Comes with the small purse in the photo.",
+      "price": "₺1,790",
+      "careWash": "Spot clean with a damp cloth; do not machine wash."
+    },
+    "stoneClutch": {
+      "name": "Stone Trim Clutch",
+      "desc": "Paper yarn clutch decorated with three rows of honey-coloured stones.",
+      "price": "₺1,450",
+      "careWash": "Spot clean with a damp cloth; do not machine wash."
+    },
+    "unicornBag": {
+      "name": "Unicorn Bag",
+      "desc": "Crocheted white unicorn bag with a flower crown, a yellow horn and a long strap.",
+      "price": "₺1,290",
+      "careWash": "Cold wash, lay flat to dry."
     }
   },
   "pdp": {
@@ -244,10 +273,7 @@
     "share": "Share this model",
     "shareCopied": "Link copied",
     "similarTitle": "You may also like",
-    "metaSuffix": "Order on Instagram or WhatsApp.",
-    "independent": "Handmade, not an official or licensed product. We have no official connection with the rights holders of the character.",
-    "independentLink": "Details",
-    "metaIndependent": "Handmade, not an official product."
+    "metaSuffix": "Order on Instagram or WhatsApp."
   },
   "process": {
     "title": "How is a figure made?",
@@ -279,7 +305,7 @@
     "whatsapp": "WhatsApp",
     "kvkk": "Privacy",
     "returns": "Cancellation and returns",
-    "rights": "Characters and rights holders",
+    "rights": "Rights holders",
     "copy": "2026 Amigurumirem. All rights reserved."
   },
   "cookie": {
@@ -303,138 +329,6 @@
     "charcoal": "Charcoal",
     "white": "White",
     "fig": {
-      "barbie": {
-        "pink": "Bright pink",
-        "blush": "Blush",
-        "blonde": "Platinum blonde",
-        "black": "Black accent",
-        "white": "White"
-      },
-      "elsa": {
-        "iceBlue": "Ice blue",
-        "snow": "Snow white",
-        "silver": "Silver",
-        "blonde": "Blonde hair",
-        "cape": "Purple cape"
-      },
-      "olaf": {
-        "snow": "Snow white",
-        "coal": "Coal black",
-        "carrot": "Carrot orange",
-        "stick": "Stick brown"
-      },
-      "moana": {
-        "redTop": "Red top",
-        "skirt": "Grass green",
-        "hair": "Brown hair",
-        "skin": "Skin tone",
-        "teal": "Teal"
-      },
-      "maui": {
-        "skin": "Skin tone",
-        "hair": "Black hair",
-        "red": "Red wrap",
-        "leaf": "Leaf green",
-        "tattoo": "Tattoo brown"
-      },
-      "harryPotter": {
-        "hair": "Black hair",
-        "skin": "Skin tone",
-        "scarfRed": "Scarf burgundy",
-        "scarfGold": "Scarf yellow",
-        "robe": "Black robe",
-        "shirt": "Cream shirt"
-      },
-      "hermione": {
-        "hair": "Brown hair",
-        "skin": "Skin tone",
-        "tieRed": "Tie red",
-        "tieGold": "Tie gold",
-        "robe": "Black robe"
-      },
-      "malefiz": {
-        "black": "Black",
-        "purple": "Purple",
-        "green": "Emerald green",
-        "skin": "Pale skin",
-        "gold": "Gold accent"
-      },
-      "ronald": {
-        "hair": "Ginger hair",
-        "skin": "Skin tone",
-        "scarfRed": "Scarf burgundy",
-        "scarfGold": "Scarf yellow",
-        "robe": "Black robe"
-      },
-      "wednesday": {
-        "dress": "Black dress",
-        "collar": "White collar",
-        "hair": "Black hair",
-        "skin": "Pale skin"
-      },
-      "thing": {
-        "skin": "Skin tone",
-        "nails": "Black nails",
-        "highlight": "Shadow tone"
-      },
-      "pugsleyAddams": {
-        "red": "Red stripe",
-        "black": "Black stripe",
-        "skin": "Pale skin",
-        "hair": "Dark hair"
-      },
-      "enidSinclair": {
-        "yellow": "Yellow",
-        "lavender": "Lavender",
-        "pink": "Pink",
-        "brown": "Brown",
-        "black": "Black"
-      },
-      "kuromi": {
-        "black": "Black",
-        "pink": "Pink",
-        "white": "White",
-        "purple": "Purple"
-      },
-      "myMelody": {
-        "white": "White",
-        "hood": "Pink hood",
-        "nose": "Yellow nose",
-        "pink": "Pink"
-      },
-      "sonicBlue": {
-        "blue": "Deep blue",
-        "skin": "Skin tone",
-        "shoes": "Red shoes",
-        "gloves": "White gloves",
-        "eyes": "Black eyes"
-      },
-      "sonicRed": {
-        "red": "Red",
-        "skin": "Skin tone",
-        "gloves": "White gloves",
-        "eyes": "Black eyes"
-      },
-      "sonicBlack": {
-        "black": "Black",
-        "skin": "Skin tone",
-        "shoes": "Red shoes",
-        "gloves": "White gloves"
-      },
-      "tails": {
-        "orange": "Orange fur",
-        "chest": "White chest",
-        "shoes": "Brown shoes",
-        "eyes": "Blue eyes",
-        "detail": "Black detail"
-      },
-      "lolSurpriseDoll": {
-        "hotPink": "Hot pink",
-        "purple": "Purple",
-        "turquoise": "Turquoise",
-        "gold": "Gold",
-        "white": "White"
-      },
       "crossbodyPaperBag": {
         "kraft": "Kraft brown",
         "cream": "Cream",
@@ -485,6 +379,152 @@
         "teeth": "White teeth",
         "eyes": "Black eyes",
         "tongue": "Red tongue"
+      },
+      "stegosaurus": {
+        "body": "Pistachio green",
+        "plates": "Leaf green plates",
+        "eyes": "Black eyes"
+      },
+      "triceratops": {
+        "body": "Beige",
+        "frill": "Brick orange",
+        "horns": "White horns",
+        "eyes": "Black eyes"
+      },
+      "robotToy": {
+        "body": "Grey",
+        "hands": "Royal blue",
+        "stripes": "Lime green",
+        "legs": "Mustard",
+        "antenna": "Light turquoise"
+      },
+      "butterflyToy": {
+        "wings": "Purple",
+        "lower": "Fuchsia",
+        "body": "Cream",
+        "stripes": "Grey blue"
+      },
+      "deerToy": {
+        "body": "Cream",
+        "antlers": "Brown",
+        "scarf": "Red scarf"
+      },
+      "chickToy": {
+        "body": "Chick yellow",
+        "feet": "Coral",
+        "ribbon": "Light blue ribbon"
+      },
+      "catToy": {
+        "body": "Cream",
+        "collar": "Turquoise collar",
+        "tag": "Mustard tag",
+        "face": "Black face"
+      },
+      "bunnyToy": {
+        "body": "White",
+        "overalls": "Powder pink",
+        "flower": "Smoky blue flower"
+      },
+      "spaceSet": {
+        "rocket": "Coral rocket",
+        "ship": "Turquoise ship",
+        "grey": "Grey",
+        "legs": "Yellow",
+        "suit": "White suit"
+      },
+      "flowerDoll": {
+        "hair": "Yellow hair",
+        "petals": "Orange",
+        "skirt": "Turquoise skirt",
+        "top": "Brown"
+      },
+      "braidedDoll": {
+        "hair": "Chestnut hair",
+        "top": "Fuchsia",
+        "hat": "Cream hat",
+        "skirt": "Grey skirt"
+      },
+      "curlyDoll": {
+        "hair": "Chestnut hair",
+        "overalls": "Blue dungarees",
+        "jumper": "Striped jumper",
+        "shoes": "Brown shoes"
+      },
+      "snowman": {
+        "body": "Snow white",
+        "hat": "Red",
+        "nose": "Carrot orange",
+        "arms": "Brown twigs"
+      },
+      "burgerSet": {
+        "bun": "Bun",
+        "cheese": "Cheese yellow",
+        "patty": "Patty",
+        "lettuce": "Lettuce green",
+        "tomato": "Tomato red"
+      },
+      "christmasTree": {
+        "tree": "Pine green",
+        "snow": "Snow white",
+        "star": "Yellow star",
+        "trunk": "Brown trunk"
+      },
+      "lighthouse": {
+        "red": "Red",
+        "white": "White",
+        "sea": "Sea turquoise",
+        "rock": "Rock grey",
+        "light": "Light yellow"
+      },
+      "foxPanel": {
+        "fox": "Fox red",
+        "ground": "Lavender ground",
+        "cheeks": "Cream",
+        "black": "Black"
+      },
+      "butterflyPanel": {
+        "ground": "Salmon ground",
+        "teal": "Turquoise",
+        "orange": "Orange",
+        "green": "Olive green",
+        "navy": "Dark navy"
+      },
+      "ladybugKeychain": {
+        "body": "Red",
+        "spots": "Black"
+      },
+      "pencilCase": {
+        "blue": "Turquoise",
+        "pink": "Pink",
+        "yellow": "Yellow"
+      },
+      "flowerBag": {
+        "body": "Cream",
+        "rose": "Fuchsia rose",
+        "yellow": "Yellow rose",
+        "purple": "Purple rose",
+        "leaf": "Leaf green"
+      },
+      "bearBag": {
+        "body": "Caramel",
+        "bow": "Pink bow",
+        "muzzle": "Cream",
+        "nose": "Brown"
+      },
+      "paperShoulderBag": {
+        "kraft": "Straw",
+        "lining": "Brick lining"
+      },
+      "stoneClutch": {
+        "kraft": "Straw",
+        "stone": "Honey stones"
+      },
+      "unicornBag": {
+        "body": "White",
+        "horn": "Yellow horn",
+        "rose": "Fuchsia rose",
+        "lilac": "Lilac rose",
+        "lime": "Lime rose"
       }
     }
   },
@@ -498,26 +538,6 @@
     "figureTitle": "Which figure?",
     "figureLead": "Pick the closest model. You can describe your changes in the last step.",
     "figureGroup": "Figure type",
-    "barbie": "Barbie",
-    "elsa": "Elsa",
-    "olaf": "Olaf",
-    "moana": "Moana",
-    "maui": "Maui",
-    "harryPotter": "Harry Potter",
-    "hermione": "Hermione Granger",
-    "malefiz": "Maleficent",
-    "ronald": "Ronald Weasley",
-    "wednesday": "Wednesday",
-    "thing": "Thing",
-    "pugsleyAddams": "Pugsley Addams",
-    "enidSinclair": "Enid Sinclair",
-    "kuromi": "Kuromi",
-    "myMelody": "My Melody",
-    "sonicBlue": "Sonic",
-    "sonicRed": "Knuckles",
-    "sonicBlack": "Shadow",
-    "tails": "Tails",
-    "lolSurpriseDoll": "LOL Doll",
     "crossbodyPaperBag": "Crossbody Bag",
     "lavenderClutch": "Lavender Clutch",
     "nostalgicPhoneBlue": "Nostalgic Blue Phone",
@@ -526,6 +546,31 @@
     "fruitSet": "Fruit Set",
     "vegetableSet": "Vegetable Set",
     "trexDinosaur": "T-Rex Dinosaur",
+    "stegosaurus": "Stegosaurus",
+    "triceratops": "Triceratops",
+    "robotToy": "Robot",
+    "butterflyToy": "Butterfly",
+    "deerToy": "Deer",
+    "chickToy": "Chick",
+    "catToy": "Cat",
+    "bunnyToy": "Bunny",
+    "spaceSet": "Space Set",
+    "flowerDoll": "Flower Crown Doll",
+    "braidedDoll": "Braided Hair Doll",
+    "curlyDoll": "Curly Hair Doll",
+    "snowman": "Snowman",
+    "burgerSet": "Burger and Toast Set",
+    "christmasTree": "Mini Christmas Tree",
+    "lighthouse": "Lighthouse",
+    "foxPanel": "Fox Panel",
+    "butterflyPanel": "Butterfly Panel",
+    "ladybugKeychain": "Ladybug Keychain",
+    "pencilCase": "Pencil Case",
+    "flowerBag": "Flower Crossbody Bag",
+    "bearBag": "Bear Bag",
+    "paperShoulderBag": "Large Paper Yarn Bag",
+    "stoneClutch": "Stone Trim Clutch",
+    "unicornBag": "Unicorn Bag",
     "colorTitle": "Which colours?",
     "colorTitleCharacter": "Colours for {figure}",
     "colorLeadCharacter": "Pick the colours you want to stand out, up to 4.",
@@ -593,31 +638,30 @@
     "privacy": {
       "title": "Privacy Policy",
       "updated": "Last updated: 8 June 2026",
-      "body": "<p>This Privacy Policy explains how <strong>Amigurumirem</strong> (\"we\", \"us\") collects and uses personal data when you visit <strong>amigurumirem.com.tr</strong>. We are a handmade amigurumi studio based in Türkiye. This website is a product showcase; checkout for collection items is completed on <strong>Instagram</strong>.</p>\n\n<h2>1. Data Controller</h2>\n<ul>\n<li><strong>Brand:</strong> Amigurumirem</li>\n<li><strong>Email:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Phone:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Website:</strong> <a href=\"https://www.amigurumirem.com.tr/\">amigurumirem.com.tr</a></li>\n<li><strong>Contact:</strong> <a href=\"/#contact\">Contact section</a> · <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>2. What This Website Does</h2>\n<p><strong>amigurumirem.com.tr</strong> is a product showcase only; no payments or orders are taken on this site. Ready-made purchases are completed on Instagram. Custom order requests are handled primarily via <strong>Instagram DM</strong> and <strong>WhatsApp</strong>; you may also contact us by email when needed.</p>\n\n<h2>3. Personal Data We Process</h2>\n<ul>\n<li><strong>Identity and contact:</strong> Name, email, phone (when you contact us).</li>\n<li><strong>Orders and custom requests:</strong> Figure choice, character colour palette, size, notes, reference number.</li>\n<li><strong>Security logs:</strong> IP address, browser/device data, access timestamps.</li>\n<li><strong>Cookies:</strong> Essential cookies; analytics cookies only with your consent.</li>\n<li><strong>Marketing:</strong> Newsletter email (only if you subscribe).</li>\n</ul>\n\n<h2>4. Purposes and Legal Bases</h2>\n<p>We process data to operate the website securely, respond to enquiries, fulfil orders, send newsletters (with consent), comply with law, and improve our service under applicable Turkish data protection rules including KVKK.</p>\n\n<h2>5. Recipients and Transfers</h2>\n<p>Data may be shared with hosting, email, analytics (with consent), shipping partners, legal advisers, and authorities when required. International transfers follow KVKK Article 9 safeguards.</p>\n\n<h2>6. Retention</h2>\n<p>Data is kept only as long as necessary for the stated purpose and legal retention periods. Custom order correspondence is typically retained for <strong>3 years</strong> after the last interaction.</p>\n\n<h2>7. Your Rights</h2>\n<p>Under KVKK you may request information, correction, deletion, objection to automated processing, and compensation where applicable. Contact <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a>. We respond within <strong>30 days</strong>.</p>\n\n<h2>8. Cookies and Children</h2>\n<p>Essential cookies are required for site function. Analytics cookies are optional. We do not knowingly collect data from children under 18.</p>\n\n<h2>9. Security and Updates</h2>\n<p>We apply appropriate technical and organisational measures. This policy may be updated; the current version is always published on this page.</p>\n\n<p class=\"legal-content__notice\">This text is for information only. Seek legal advice for your specific situation.</p>",
+      "body": "<p>This Privacy Policy explains how <strong>Amigurumirem</strong> (\"we\", \"us\") collects and uses personal data when you visit <strong>amigurumirem.com.tr</strong>. We are a handmade amigurumi studio based in Türkiye. This website is a product showcase; checkout for collection items is completed on <strong>Instagram</strong>.</p>\n\n<h2>1. Data Controller</h2>\n<ul>\n<li><strong>Brand:</strong> Amigurumirem</li>\n<li><strong>Email:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Phone:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Website:</strong> <a href=\"https://www.amigurumirem.com.tr/\">amigurumirem.com.tr</a></li>\n<li><strong>Contact:</strong> <a href=\"/#contact\">Contact section</a> · <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>2. What This Website Does</h2>\n<p><strong>amigurumirem.com.tr</strong> is a product showcase only; no payments or orders are taken on this site. Ready-made purchases are completed on Instagram. Custom order requests are handled primarily via <strong>Instagram DM</strong> and <strong>WhatsApp</strong>; you may also contact us by email when needed.</p>\n\n<h2>3. Personal Data We Process</h2>\n<ul>\n<li><strong>Identity and contact:</strong> Name, email, phone (when you contact us).</li>\n<li><strong>Orders and custom requests:</strong> Figure choice, colour choice, size, notes, reference number.</li>\n<li><strong>Security logs:</strong> IP address, browser/device data, access timestamps.</li>\n<li><strong>Cookies:</strong> Essential cookies; analytics cookies only with your consent.</li>\n<li><strong>Marketing:</strong> Newsletter email (only if you subscribe).</li>\n</ul>\n\n<h2>4. Purposes and Legal Bases</h2>\n<p>We process data to operate the website securely, respond to enquiries, fulfil orders, send newsletters (with consent), comply with law, and improve our service under applicable Turkish data protection rules including KVKK.</p>\n\n<h2>5. Recipients and Transfers</h2>\n<p>Data may be shared with hosting, email, analytics (with consent), shipping partners, legal advisers, and authorities when required. International transfers follow KVKK Article 9 safeguards.</p>\n\n<h2>6. Retention</h2>\n<p>Data is kept only as long as necessary for the stated purpose and legal retention periods. Custom order correspondence is typically retained for <strong>3 years</strong> after the last interaction.</p>\n\n<h2>7. Your Rights</h2>\n<p>Under KVKK you may request information, correction, deletion, objection to automated processing, and compensation where applicable. Contact <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a>. We respond within <strong>30 days</strong>.</p>\n\n<h2>8. Cookies and Children</h2>\n<p>Essential cookies are required for site function. Analytics cookies are optional. We do not knowingly collect data from children under 18.</p>\n\n<h2>9. Security and Updates</h2>\n<p>We apply appropriate technical and organisational measures. This policy may be updated; the current version is always published on this page.</p>\n\n<p class=\"legal-content__notice\">This text is for information only. Seek legal advice for your specific situation.</p>",
       "contactLead": "For privacy requests:"
     },
     "returns": {
       "title": "Returns & Cancellation",
       "updated": "Last updated: 8 June 2026",
-      "body": "<p>This Returns and Cancellation Policy explains how returns, refunds, and cancellations work for <strong>Amigurumirem</strong> handmade amigurumi products. Please read it together with <strong>amigurumirem.com.tr</strong> information and <strong>Instagram</strong> terms.</p>\n\n<h2>1. Overview</h2>\n<p><strong>amigurumirem.com.tr</strong> is a showcase site with no checkout. Ready-made items are sold, paid for, and shipped through <strong>Instagram</strong>. Custom orders are handled via <strong>Instagram DM</strong> and <strong>WhatsApp</strong>. Custom studio orders may have separate written terms.</p>\n\n<h2>2. Contact</h2>\n<ul>\n<li><strong>Email:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Phone:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Instagram:</strong> <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>3. Ready-Made Items — 14-Day Withdrawal</h2>\n<p>For standard ready-made collection items, consumers generally have a <strong>14-day right of withdrawal</strong> from delivery under Turkish consumer law (excluding personalised goods).</p>\n<ul>\n<li>Start the return via Instagram or by contacting us.</li>\n<li>Items should be unused, undamaged, and in original packaging where possible.</li>\n<li>Refunds follow Instagram procedures; timing depends on your bank.</li>\n</ul>\n\n<h2>4. Custom and Personalised Orders</h2>\n<p>Made-to-order pieces — including wizard requests with figure, character colours, size, or name embroidery — are excluded from the standard withdrawal right once production is agreed.</p>\n\n<h2>5. Damaged or Missing Deliveries</h2>\n<p>Report damage or missing items within <strong>48 hours</strong> with photos to <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> or via Instagram.</p>\n\n<h2>6. Cancellations Before Shipping</h2>\n<p>Unshipped Instagram orders may be cancelled under platform rules.</p>\n\n<h2>7. Exchanges and Pricing</h2>\n<p>We do not offer direct exchanges. Prices shown on the showcase are indicative; the Instagram listing price applies at purchase.</p>\n\n<h2>8. Questions</h2>\n<p>Email <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> for returns and cancellation support.</p>\n\n<p class=\"legal-content__notice\">Also review the relevant Instagram post and platform terms before purchasing.</p>",
+      "body": "<p>This Returns and Cancellation Policy explains how returns, refunds, and cancellations work for <strong>Amigurumirem</strong> handmade amigurumi products. Please read it together with <strong>amigurumirem.com.tr</strong> information and <strong>Instagram</strong> terms.</p>\n\n<h2>1. Overview</h2>\n<p><strong>amigurumirem.com.tr</strong> is a showcase site with no checkout. Ready-made items are sold, paid for, and shipped through <strong>Instagram</strong>. Custom orders are handled via <strong>Instagram DM</strong> and <strong>WhatsApp</strong>. Custom studio orders may have separate written terms.</p>\n\n<h2>2. Contact</h2>\n<ul>\n<li><strong>Email:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Phone:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Instagram:</strong> <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>3. Ready-Made Items — 14-Day Withdrawal</h2>\n<p>For standard ready-made collection items, consumers generally have a <strong>14-day right of withdrawal</strong> from delivery under Turkish consumer law (excluding personalised goods).</p>\n<ul>\n<li>Start the return via Instagram or by contacting us.</li>\n<li>Items should be unused, undamaged, and in original packaging where possible.</li>\n<li>Refunds follow Instagram procedures; timing depends on your bank.</li>\n</ul>\n\n<h2>4. Custom and Personalised Orders</h2>\n<p>Made-to-order pieces — including wizard requests with figure, colours, size, or name embroidery — are excluded from the standard withdrawal right once production is agreed.</p>\n\n<h2>5. Damaged or Missing Deliveries</h2>\n<p>Report damage or missing items within <strong>48 hours</strong> with photos to <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> or via Instagram.</p>\n\n<h2>6. Cancellations Before Shipping</h2>\n<p>Unshipped Instagram orders may be cancelled under platform rules.</p>\n\n<h2>7. Exchanges and Pricing</h2>\n<p>We do not offer direct exchanges. Prices shown on the showcase are indicative; the Instagram listing price applies at purchase.</p>\n\n<h2>8. Questions</h2>\n<p>Email <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> for returns and cancellation support.</p>\n\n<p class=\"legal-content__notice\">Also review the relevant Instagram post and platform terms before purchasing.</p>",
       "contactLead": "For return questions:"
     },
     "rights": {
-      "title": "Character Figures and Rights Holders",
+      "title": "Rights Holders",
       "updated": "Last updated: 31 December 2026",
-      "body": "<p>Some figures on this site are inspired by well-known film, series and game characters. All of them are crocheted by hand in our independent workshop.</p>\n<ul>\n<li>These figures are not official or licensed products.</li>\n<li>We have no official connection or partnership with the rights holders of the characters. They have not endorsed the products.</li>\n<li>Character names and trademarks belong to their owners. We use the names to say which figure is crocheted.</li>\n<li>We do not use official logos, film stills or promotional artwork on this site.</li>\n</ul>\n\n<h2>If you are a rights holder</h2>\n<p>To contact us about a character or trademark you own, please send us an e-mail that includes:</p>\n<ul>\n<li>The link to the product</li>\n<li>Your name and the company you represent, if any</li>\n<li>Information showing that you own the rights</li>\n</ul>\n<p>We review your request without delay. Once your rights are confirmed, we take the product down and let you know in writing.</p>",
+      "body": "<p>This site does not list any film, series, game or cartoon character products. All the toys, bags and decor here are made by hand.</p>\n\n<h2>Does something here concern your rights?</h2>\n<p>If a product, photo or text on this site concerns a right you own, please send us an e-mail that includes:</p>\n<ul>\n<li>The link to the page</li>\n<li>Your name and the company you represent, if any</li>\n<li>Information showing that you own the rights</li>\n</ul>\n<p>We review your request without delay. Once your rights are confirmed, we take the content down and let you know in writing.</p>",
       "contactLead": "For rights holder requests:"
     }
   },
   "filter": {
     "label": "Filter models",
     "all": "All",
-    "film": "Tales and films",
-    "dizi": "Series",
-    "oyun": "Games",
-    "cizgi": "Cartoon characters",
-    "canta": "Bags and phones",
-    "oyuncak": "Fruit, veg, dinosaur",
+    "hayvan": "Animals and dinosaurs",
+    "bebek": "Dolls",
+    "oyuncak": "Toys",
+    "canta": "Bags",
+    "dekor": "Decor and gifts",
     "count": "{n} models"
   },
   "custom": {

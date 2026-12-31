@@ -11,8 +11,8 @@
     "thanksTitle": "Teşekkürler | Amigurumirem",
     "thanksDesc": "Siparişiniz için teşekkürler. Amigurumi figürünüz için bakım önerileri.",
     "kvkkTitle": "KVKK ve Gizlilik Politikası | Amigurumirem",
-    "haklarTitle": "Karakter Figürleri ve Hak Sahipleri | Amigurumirem",
-    "haklarDesc": "Karakter figürlerimiz el yapımıdır, resmî veya lisanslı ürün değildir. Hak sahipleri için başvuru bilgileri.",
+    "haklarTitle": "Hak Sahipleri İçin Başvuru | Amigurumirem",
+    "haklarDesc": "Sitedeki bir ürün size ait bir hakkı ilgilendiriyorsa bize nasıl ulaşacağınız ve başvurunuzu nasıl incelediğimiz.",
     "iadeTitle": "İptal ve İade Koşulları | Amigurumirem",
     "kvkkDesc": "Amigurumirem KVKK ve Gizlilik Politikası - Kişisel verilerin korunması hakkında bilgilendirme.",
     "iadeDesc": "Amigurumirem İptal ve İade Koşulları - Instagram satışları ve kişiye özel ürün istisnaları."
@@ -46,147 +46,6 @@
   },
   "products": {
     "title": "Modeller ve fiyatlar",
-    "rightsNote": "Film, dizi ve oyun karakterlerinden esinlenen figürler el yapımıdır, resmî veya lisanslı ürün değildir. Hak sahipleriyle resmî bir bağlantımız yoktur.",
-    "barbie": {
-      "name": "Barbie Amigurumi",
-      "desc": "Pembe takımı, beyaz kovboy şapkası ve sarı saçlarıyla el örgüsü Barbie amigurumi bebek.",
-      "price": "1.450 ₺",
-      "careWash": "Soğuk yıkama (30°C), yumuşak deterjan.",
-      "seoTitle": "Barbie Amigurumi, El Örgüsü Bebek"
-    },
-    "elsa": {
-      "name": "Elsa Amigurumi",
-      "desc": "Mavi elbisesi, pelerini, tacı ve uzun örgülü saçıyla el örgüsü Elsa amigurumi bebek.",
-      "price": "1.490 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Elsa Amigurumi, El Örgüsü Bebek"
-    },
-    "olaf": {
-      "name": "Olaf Amigurumi",
-      "desc": "Havuç burnu, dal kolları ve mavi atkısıyla el örgüsü Olaf amigurumi kardan adam.",
-      "price": "1.090 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Olaf Amigurumi, El Örgüsü"
-    },
-    "moana": {
-      "name": "Moana Amigurumi",
-      "desc": "Çiçek tacı, dalgalı saçları ve küreğiyle el örgüsü Moana amigurumi bebek.",
-      "price": "1.150 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Moana Amigurumi, El Örgüsü Bebek"
-    },
-    "maui": {
-      "name": "Maui Amigurumi",
-      "desc": "Uzun saçları, dövme işlemeleri ve kancasıyla el örgüsü Maui amigurumi figür.",
-      "price": "1.450 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Maui Amigurumi, El Örgüsü Figür"
-    },
-    "harryPotter": {
-      "name": "Harry Potter Amigurumi",
-      "desc": "Yuvarlak gözlüğü, siyah cübbesi, şapkası ve çizgili atkısıyla el örgüsü Harry Potter amigurumi bebek.",
-      "price": "1.190 ₺",
-      "careWash": "Soğuk yıkama (30°C), yumuşak deterjan.",
-      "seoTitle": "Harry Potter Amigurumi, El Örgüsü"
-    },
-    "hermione": {
-      "name": "Hermione Granger Amigurumi",
-      "desc": "Kıvırcık kahverengi saçları, cübbesi ve çizgili atkısıyla el örgüsü Hermione Granger amigurumi bebek.",
-      "price": "1.190 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Hermione Granger Amigurumi Bebek"
-    },
-    "malefiz": {
-      "name": "Malefiz Amigurumi",
-      "desc": "Boynuzlu başlığı, uzun siyah elbisesi ve asasıyla el örgüsü Malefiz amigurumi bebek.",
-      "price": "1.590 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Malefiz Amigurumi, El Örgüsü Bebek"
-    },
-    "ronald": {
-      "name": "Ronald Weasley Amigurumi",
-      "desc": "Turuncu saçları, siyah cübbesi ve çizgili atkısıyla el örgüsü Ron Weasley amigurumi bebek.",
-      "price": "1.090 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Ron Weasley Amigurumi, El Örgüsü"
-    },
-    "wednesday": {
-      "name": "Wednesday Amigurumi",
-      "desc": "Siyah tül etekli elbisesi ve uzun siyah saçlarıyla el örgüsü Wednesday Addams amigurumi bebek.",
-      "price": "1.190 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Wednesday Amigurumi, El Örgüsü Bebek"
-    },
-    "thing": {
-      "name": "Thing Amigurumi",
-      "desc": "Dikiş izi işlemeleriyle el örgüsü Thing amigurumi el figürü.",
-      "price": "850 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Thing (El) Amigurumi, El Örgüsü Figür"
-    },
-    "pugsleyAddams": {
-      "name": "Pugsley Addams Amigurumi",
-      "desc": "Siyah beyaz çizgili kazağı ve siyah pantolonuyla el örgüsü Pugsley Addams amigurumi bebek.",
-      "price": "1.090 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Pugsley Addams Amigurumi Bebek"
-    },
-    "enidSinclair": {
-      "name": "Enid Sinclair Amigurumi",
-      "desc": "Pembe saçları, krem elbisesi ve çizmeleriyle el örgüsü Enid Sinclair amigurumi bebek.",
-      "price": "1.150 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Enid Sinclair Amigurumi Bebek"
-    },
-    "kuromi": {
-      "name": "Kuromi Amigurumi",
-      "desc": "Siyah kukuletası, lila detayları ve kuyruğuyla el örgüsü Kuromi amigurumi.",
-      "price": "1.090 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Kuromi Amigurumi, El Örgüsü Oyuncak"
-    },
-    "myMelody": {
-      "name": "My Melody Amigurumi",
-      "desc": "Pembe kukuletası ve uzun kulaklarıyla el örgüsü My Melody amigurumi.",
-      "price": "1.090 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "My Melody Amigurumi, El Örgüsü"
-    },
-    "sonicBlue": {
-      "name": "Sonic Amigurumi",
-      "desc": "Mavi dikenleri, beyaz eldivenleri ve kırmızı ayakkabılarıyla el örgüsü Sonic amigurumi.",
-      "price": "1.050 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Sonic Amigurumi, El Örgüsü Oyuncak"
-    },
-    "sonicRed": {
-      "name": "Knuckles Amigurumi",
-      "desc": "Kırmızı rengi, iri beyaz eldivenleri ve renkli ayakkabılarıyla el örgüsü Knuckles amigurumi.",
-      "price": "1.050 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Knuckles Amigurumi, El Örgüsü Oyuncak"
-    },
-    "sonicBlack": {
-      "name": "Shadow Amigurumi",
-      "desc": "Siyah kırmızı dikenleri ve beyaz eldivenleriyle el örgüsü Shadow amigurumi.",
-      "price": "1.050 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Shadow Amigurumi, El Örgüsü Oyuncak"
-    },
-    "tails": {
-      "name": "Tails Amigurumi",
-      "desc": "Sarı beyaz rengi, iri kulakları ve kırmızı ayakkabılarıyla el örgüsü Tails amigurumi.",
-      "price": "1.150 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "Tails Amigurumi, El Örgüsü Oyuncak"
-    },
-    "lolSurpriseDoll": {
-      "name": "LoL Bebek Amigurumi",
-      "desc": "Renkli saçları ve tek boynuzuyla el örgüsü LoL bebek amigurumi.",
-      "price": "1.190 ₺",
-      "careWash": "Soğuk yıkama, sererek kurutma.",
-      "seoTitle": "LoL Bebek Amigurumi, El Örgüsü"
-    },
     "crossbodyPaperBag": {
       "name": "Çapraz Askılı Kağıt İp Çanta",
       "desc": "Hardal sarısı kağıt ipten, kapaklı ve uzun askılı el örgüsü çapraz çanta. Yazlık kombinler için el emeği.",
@@ -242,6 +101,181 @@
       "price": "1.290 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "seoTitle": "T-Rex Dinozor Amigurumi, El Örgüsü"
+    },
+    "stegosaurus": {
+      "name": "Stegosaurus Amigurumi",
+      "desc": "Sırtında koyu yeşil plakaları olan açık yeşil el örgüsü stegosaurus dinozor.",
+      "price": "1.150 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Stegosaurus Amigurumi, Örgü Dinozor"
+    },
+    "triceratops": {
+      "name": "Triceratops Amigurumi",
+      "desc": "Kiremit rengi yakası ve beyaz boynuzlarıyla bej el örgüsü triceratops dinozor.",
+      "price": "1.150 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Triceratops Amigurumi, Örgü Dinozor"
+    },
+    "robotToy": {
+      "name": "Robot Amigurumi",
+      "desc": "Antenli başı, lacivert elleri, yeşil ve hardal şeritleriyle gri el örgüsü robot.",
+      "price": "1.190 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Robot Amigurumi, El Örgüsü Oyuncak"
+    },
+    "butterflyToy": {
+      "name": "Kelebek Amigurumi",
+      "desc": "Çiçek işlemeli mor ve fuşya kanatları, çizgili gövdesiyle el örgüsü kelebek.",
+      "price": "1.190 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Kelebek Amigurumi, El Örgüsü Oyuncak"
+    },
+    "deerToy": {
+      "name": "Geyik Amigurumi",
+      "desc": "Kahverengi boynuzları ve kırmızı atkısıyla krem rengi el örgüsü geyik.",
+      "price": "1.290 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Geyik Amigurumi, El Örgüsü Oyuncak"
+    },
+    "chickToy": {
+      "name": "Civciv Amigurumi",
+      "desc": "Tepesindeki püskülü, mercan rengi ayakları ve boynundaki kurdeleyle sarı el örgüsü civciv.",
+      "price": "1.050 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Civciv Amigurumi, El Örgüsü Oyuncak"
+    },
+    "catToy": {
+      "name": "Kedi Amigurumi",
+      "desc": "Turkuaz tasması ve hardal künyesiyle krem rengi, uzun bacaklı el örgüsü kedi.",
+      "price": "1.150 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Kedi Amigurumi, El Örgüsü Oyuncak"
+    },
+    "bunnyToy": {
+      "name": "Tavşan Amigurumi",
+      "desc": "Pembe tulumu, düğme kolyesi ve kulağındaki çiçekle beyaz el örgüsü tavşan.",
+      "price": "1.150 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Tavşan Amigurumi, El Örgüsü Oyuncak"
+    },
+    "spaceSet": {
+      "name": "Uzay Seti Amigurumi",
+      "desc": "Roket, uzay aracı ve astronottan oluşan üç parça el örgüsü uzay seti.",
+      "price": "1.990 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Amigurumi Uzay Seti, Roket ve Astronot"
+    },
+    "flowerDoll": {
+      "name": "Çiçek Taçlı Bebek",
+      "desc": "Turuncu çiçek tacı, uzun sarı saçları ve yaprak eteğiyle el örgüsü bebek.",
+      "price": "1.490 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Çiçek Taçlı Amigurumi Bebek"
+    },
+    "braidedDoll": {
+      "name": "Örgülü Saçlı Bebek",
+      "desc": "Şapkası, iki yandan örgülü saçları ve çiçekli kumaş eteğiyle el örgüsü bebek.",
+      "price": "1.490 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Örgülü Saçlı Amigurumi Bebek"
+    },
+    "curlyDoll": {
+      "name": "Kıvırcık Saçlı Bebek",
+      "desc": "Mavi askılı tulumu, çizgili kazağı ve kıvırcık saçlarıyla el örgüsü bebek.",
+      "price": "1.450 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Kıvırcık Saçlı Amigurumi Bebek"
+    },
+    "snowman": {
+      "name": "Kardan Adam Amigurumi",
+      "desc": "Kırmızı şapkası, uzun atkısı ve havuç burnuyla el örgüsü kardan adam.",
+      "price": "1.090 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Kardan Adam Amigurumi, El Örgüsü"
+    },
+    "burgerSet": {
+      "name": "Hamburger ve Tost Seti",
+      "desc": "Katları ayrı ayrı örülmüş hamburger ile yumurtalı tosttan oluşan el örgüsü oyuncak set.",
+      "price": "950 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Amigurumi Hamburger ve Tost Seti"
+    },
+    "christmasTree": {
+      "name": "Mini Yılbaşı Ağacı",
+      "desc": "Kar kenarlı yeşil katları ve tepesindeki yıldızla el örgüsü mini yılbaşı ağacı.",
+      "price": "690 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Örgü Mini Yılbaşı Ağacı"
+    },
+    "lighthouse": {
+      "name": "Deniz Feneri Amigurumi",
+      "desc": "Kayalık ve dalgalı deniz üzerinde duran kırmızı beyaz el örgüsü deniz feneri.",
+      "price": "1.150 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Deniz Feneri Amigurumi, Örgü Dekor"
+    },
+    "foxPanel": {
+      "name": "Tilki Punch Pano",
+      "desc": "Kasnağa gerilmiş, punch iğnesiyle işlenmiş tilki desenli duvar panosu.",
+      "price": "890 ₺",
+      "careWash": "Kuru bezle temizleyin.",
+      "seoTitle": "Tilki Desenli Punch Pano, El İşi"
+    },
+    "butterflyPanel": {
+      "name": "Kelebek Punch Pano",
+      "desc": "Kasnağa gerilmiş, punch iğnesiyle işlenmiş renkli kelebek desenli duvar panosu.",
+      "price": "990 ₺",
+      "careWash": "Kuru bezle temizleyin.",
+      "seoTitle": "Kelebek Desenli Punch Pano, El İşi"
+    },
+    "ladybugKeychain": {
+      "name": "Uğur Böceği Anahtarlık",
+      "desc": "Metal halkalı, siyah benekli kırmızı el örgüsü uğur böceği anahtarlık.",
+      "price": "290 ₺",
+      "careWash": "Nemli bezle silin.",
+      "seoTitle": "Örgü Uğur Böceği Anahtarlık"
+    },
+    "pencilCase": {
+      "name": "Kalem Şeklinde Kalemlik",
+      "desc": "Kalem biçiminde, düğmeli kapaklı el örgüsü kalemlik. Fiyat bir adet içindir, rengini siz seçin.",
+      "price": "390 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Kalem Şeklinde Örgü Kalemlik"
+    },
+    "flowerBag": {
+      "name": "Çiçekli Çapraz Çanta",
+      "desc": "Üzerinde renkli örgü güller olan, uzun askılı krem rengi çapraz çanta.",
+      "price": "1.390 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Çiçekli Örgü Çapraz Çanta"
+    },
+    "bearBag": {
+      "name": "Ayıcıklı Çanta",
+      "desc": "Ayıcık yüzlü, pembe fiyonklu ve uzun askılı el örgüsü çanta.",
+      "price": "1.190 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Ayıcıklı Örgü Çanta"
+    },
+    "paperShoulderBag": {
+      "name": "Büyük Kağıt İp Kol Çantası",
+      "desc": "Kare motifli, geniş askılı büyük kağıt ip çanta. Fotoğraftaki küçük cüzdanıyla birlikte.",
+      "price": "1.790 ₺",
+      "careWash": "Nemli bezle silin; yıkamayın.",
+      "seoTitle": "Büyük Kağıt İp Kol Çantası, El Örgüsü"
+    },
+    "stoneClutch": {
+      "name": "Taşlı Portföy Çanta",
+      "desc": "Üç sıra bal rengi taşla süslenmiş kağıt ip portföy çanta.",
+      "price": "1.450 ₺",
+      "careWash": "Nemli bezle silin; yıkamayın.",
+      "seoTitle": "Taşlı Kağıt İp Portföy Çanta"
+    },
+    "unicornBag": {
+      "name": "Unicorn Çanta",
+      "desc": "Çiçek taçlı, sarı boynuzlu ve uzun askılı beyaz el örgüsü unicorn çanta.",
+      "price": "1.290 ₺",
+      "careWash": "Soğuk yıkama, sererek kurutma.",
+      "seoTitle": "Örgü Unicorn Çanta"
     }
   },
   "pdp": {
@@ -272,10 +306,7 @@
     "share": "Bu modeli paylaş",
     "shareCopied": "Bağlantı kopyalandı",
     "similarTitle": "Bunlara da bakın",
-    "metaSuffix": "Instagram veya WhatsApp'tan sipariş verin.",
-    "independent": "El yapımıdır, resmî veya lisanslı bir ürün değildir. Karakterin hak sahipleriyle resmî bir bağlantımız yoktur.",
-    "independentLink": "Ayrıntılar",
-    "metaIndependent": "El yapımıdır, resmî ürün değildir."
+    "metaSuffix": "Instagram veya WhatsApp'tan sipariş verin."
   },
   "process": {
     "title": "Bir figür nasıl ortaya çıkıyor?",
@@ -307,7 +338,7 @@
     "whatsapp": "WhatsApp",
     "kvkk": "KVKK ve gizlilik",
     "returns": "İptal ve iade koşulları",
-    "rights": "Karakterler ve hak sahipleri",
+    "rights": "Hak sahipleri",
     "copy": "2026 Amigurumirem. Tüm hakları saklıdır."
   },
   "cookie": {
@@ -331,138 +362,6 @@
     "charcoal": "Antrasit",
     "white": "Beyaz",
     "fig": {
-      "barbie": {
-        "pink": "Canlı pembe",
-        "blush": "Allık tonu",
-        "blonde": "Platin sarı",
-        "black": "Siyah detay",
-        "white": "Beyaz"
-      },
-      "elsa": {
-        "iceBlue": "Buz mavisi",
-        "snow": "Kar beyazı",
-        "silver": "Gümüş",
-        "blonde": "Sarı saç",
-        "cape": "Mor pelerin"
-      },
-      "olaf": {
-        "snow": "Kar beyazı",
-        "coal": "Kömür siyahı",
-        "carrot": "Havuç turuncu",
-        "stick": "Dal kahverengi"
-      },
-      "moana": {
-        "redTop": "Kırmızı üst",
-        "skirt": "Çimen yeşili",
-        "hair": "Kahverengi saç",
-        "skin": "Ten rengi",
-        "teal": "Turkuaz"
-      },
-      "maui": {
-        "skin": "Ten rengi",
-        "hair": "Siyah saç",
-        "red": "Kırmızı örtü",
-        "leaf": "Yaprak yeşili",
-        "tattoo": "Dövme kahvesi"
-      },
-      "harryPotter": {
-        "hair": "Siyah saç",
-        "skin": "Ten rengi",
-        "scarfRed": "Atkı bordosu",
-        "scarfGold": "Atkı sarısı",
-        "robe": "Siyah cübbe",
-        "shirt": "Krem gömlek"
-      },
-      "hermione": {
-        "hair": "Kahverengi saç",
-        "skin": "Ten rengi",
-        "tieRed": "Kravat kırmızı",
-        "tieGold": "Kravat altın",
-        "robe": "Siyah cübbe"
-      },
-      "malefiz": {
-        "black": "Siyah",
-        "purple": "Mor",
-        "green": "Zümrüt yeşili",
-        "skin": "Soluk ten",
-        "gold": "Altın detay"
-      },
-      "ronald": {
-        "hair": "Turuncu saç",
-        "skin": "Ten rengi",
-        "scarfRed": "Atkı bordosu",
-        "scarfGold": "Atkı sarısı",
-        "robe": "Siyah cübbe"
-      },
-      "wednesday": {
-        "dress": "Siyah elbise",
-        "collar": "Beyaz yaka",
-        "hair": "Siyah saç",
-        "skin": "Soluk ten"
-      },
-      "thing": {
-        "skin": "Ten rengi",
-        "nails": "Siyah tırnak",
-        "highlight": "Gölge tonu"
-      },
-      "pugsleyAddams": {
-        "red": "Kırmızı çizgi",
-        "black": "Siyah çizgi",
-        "skin": "Soluk ten",
-        "hair": "Koyu saç"
-      },
-      "enidSinclair": {
-        "yellow": "Sarı",
-        "lavender": "Eflatun",
-        "pink": "Pembe",
-        "brown": "Kahverengi",
-        "black": "Siyah"
-      },
-      "kuromi": {
-        "black": "Siyah",
-        "pink": "Pembe",
-        "white": "Beyaz",
-        "purple": "Mor"
-      },
-      "myMelody": {
-        "white": "Beyaz",
-        "hood": "Pembe kapüşon",
-        "nose": "Sarı burun",
-        "pink": "Pembe"
-      },
-      "sonicBlue": {
-        "blue": "Koyu mavi",
-        "skin": "Ten rengi",
-        "shoes": "Kırmızı ayakkabı",
-        "gloves": "Beyaz eldiven",
-        "eyes": "Siyah göz"
-      },
-      "sonicRed": {
-        "red": "Kırmızı",
-        "skin": "Ten rengi",
-        "gloves": "Beyaz eldiven",
-        "eyes": "Siyah göz"
-      },
-      "sonicBlack": {
-        "black": "Siyah",
-        "skin": "Ten rengi",
-        "shoes": "Kırmızı ayakkabı",
-        "gloves": "Beyaz eldiven"
-      },
-      "tails": {
-        "orange": "Turuncu tüy",
-        "chest": "Beyaz göğüs",
-        "shoes": "Kahverengi ayakkabı",
-        "eyes": "Mavi göz",
-        "detail": "Siyah detay"
-      },
-      "lolSurpriseDoll": {
-        "hotPink": "Fuşya",
-        "purple": "Mor",
-        "turquoise": "Turkuaz",
-        "gold": "Altın",
-        "white": "Beyaz"
-      },
       "crossbodyPaperBag": {
         "kraft": "Kraft kahve",
         "cream": "Krem",
@@ -513,6 +412,152 @@
         "teeth": "Beyaz diş",
         "eyes": "Siyah göz",
         "tongue": "Kırmızı dil"
+      },
+      "stegosaurus": {
+        "body": "Fıstık yeşili",
+        "plates": "Yaprak yeşili plaka",
+        "eyes": "Siyah göz"
+      },
+      "triceratops": {
+        "body": "Bej",
+        "frill": "Kiremit rengi",
+        "horns": "Beyaz boynuz",
+        "eyes": "Siyah göz"
+      },
+      "robotToy": {
+        "body": "Gri",
+        "hands": "Saks mavisi",
+        "stripes": "Fıstık yeşili",
+        "legs": "Hardal",
+        "antenna": "Açık turkuaz"
+      },
+      "butterflyToy": {
+        "wings": "Mor",
+        "lower": "Fuşya",
+        "body": "Krem",
+        "stripes": "Gri mavi"
+      },
+      "deerToy": {
+        "body": "Krem",
+        "antlers": "Kahverengi",
+        "scarf": "Kırmızı atkı"
+      },
+      "chickToy": {
+        "body": "Civciv sarısı",
+        "feet": "Mercan",
+        "ribbon": "Açık mavi kurdele"
+      },
+      "catToy": {
+        "body": "Krem",
+        "collar": "Turkuaz tasma",
+        "tag": "Hardal künye",
+        "face": "Siyah yüz"
+      },
+      "bunnyToy": {
+        "body": "Beyaz",
+        "overalls": "Pudra pembe",
+        "flower": "Duman mavisi çiçek"
+      },
+      "spaceSet": {
+        "rocket": "Mercan roket",
+        "ship": "Turkuaz araç",
+        "grey": "Gri",
+        "legs": "Sarı",
+        "suit": "Beyaz giysi"
+      },
+      "flowerDoll": {
+        "hair": "Sarı saç",
+        "petals": "Turuncu",
+        "skirt": "Turkuaz etek",
+        "top": "Kahverengi"
+      },
+      "braidedDoll": {
+        "hair": "Kestane saç",
+        "top": "Fuşya",
+        "hat": "Krem şapka",
+        "skirt": "Gri etek"
+      },
+      "curlyDoll": {
+        "hair": "Kestane saç",
+        "overalls": "Mavi tulum",
+        "jumper": "Çizgili kazak",
+        "shoes": "Kahverengi ayakkabı"
+      },
+      "snowman": {
+        "body": "Kar beyazı",
+        "hat": "Kırmızı",
+        "nose": "Havuç turuncu",
+        "arms": "Kahverengi dal"
+      },
+      "burgerSet": {
+        "bun": "Ekmek",
+        "cheese": "Peynir sarısı",
+        "patty": "Köfte",
+        "lettuce": "Marul yeşili",
+        "tomato": "Domates kırmızısı"
+      },
+      "christmasTree": {
+        "tree": "Çam yeşili",
+        "snow": "Kar beyazı",
+        "star": "Sarı yıldız",
+        "trunk": "Kahverengi gövde"
+      },
+      "lighthouse": {
+        "red": "Kırmızı",
+        "white": "Beyaz",
+        "sea": "Deniz turkuazı",
+        "rock": "Kaya grisi",
+        "light": "Işık sarısı"
+      },
+      "foxPanel": {
+        "fox": "Tilki kızılı",
+        "ground": "Lavanta zemin",
+        "cheeks": "Krem",
+        "black": "Siyah"
+      },
+      "butterflyPanel": {
+        "ground": "Somon zemin",
+        "teal": "Turkuaz",
+        "orange": "Turuncu",
+        "green": "Yağ yeşili",
+        "navy": "Koyu lacivert"
+      },
+      "ladybugKeychain": {
+        "body": "Kırmızı",
+        "spots": "Siyah"
+      },
+      "pencilCase": {
+        "blue": "Turkuaz",
+        "pink": "Pembe",
+        "yellow": "Sarı"
+      },
+      "flowerBag": {
+        "body": "Krem",
+        "rose": "Fuşya gül",
+        "yellow": "Sarı gül",
+        "purple": "Mor gül",
+        "leaf": "Yaprak yeşili"
+      },
+      "bearBag": {
+        "body": "Karamel",
+        "bow": "Pembe fiyonk",
+        "muzzle": "Krem",
+        "nose": "Kahverengi"
+      },
+      "paperShoulderBag": {
+        "kraft": "Hasır",
+        "lining": "Kiremit astar"
+      },
+      "stoneClutch": {
+        "kraft": "Hasır",
+        "stone": "Bal rengi taş"
+      },
+      "unicornBag": {
+        "body": "Beyaz",
+        "horn": "Sarı boynuz",
+        "rose": "Fuşya gül",
+        "lilac": "Lila gül",
+        "lime": "Fıstık yeşili gül"
       }
     }
   },
@@ -526,26 +571,6 @@
     "figureTitle": "Hangi figür?",
     "figureLead": "Size en yakın modeli seçin. Değiştirmek istediklerinizi son adımda yazabilirsiniz.",
     "figureGroup": "Figür tipi",
-    "barbie": "Barbie",
-    "elsa": "Elsa",
-    "olaf": "Olaf",
-    "moana": "Moana",
-    "maui": "Maui",
-    "harryPotter": "Harry Potter",
-    "hermione": "Hermione Granger",
-    "malefiz": "Malefiz",
-    "ronald": "Ronald Weasley",
-    "wednesday": "Wednesday",
-    "thing": "Thing",
-    "pugsleyAddams": "Pugsley Addams",
-    "enidSinclair": "Enid Sinclair",
-    "kuromi": "Kuromi",
-    "myMelody": "My Melody",
-    "sonicBlue": "Sonic",
-    "sonicRed": "Knuckles",
-    "sonicBlack": "Shadow",
-    "tails": "Tails",
-    "lolSurpriseDoll": "LoL Bebek",
     "crossbodyPaperBag": "Çapraz Askılı Çanta",
     "lavenderClutch": "Eflatun Kol Çantası",
     "nostalgicPhoneBlue": "Nostaljik Mavi Telefon",
@@ -554,6 +579,31 @@
     "fruitSet": "Meyve Seti",
     "vegetableSet": "Sebze Seti",
     "trexDinosaur": "T-Rex Dinozor",
+    "stegosaurus": "Stegosaurus",
+    "triceratops": "Triceratops",
+    "robotToy": "Robot",
+    "butterflyToy": "Kelebek",
+    "deerToy": "Geyik",
+    "chickToy": "Civciv",
+    "catToy": "Kedi",
+    "bunnyToy": "Tavşan",
+    "spaceSet": "Uzay Seti",
+    "flowerDoll": "Çiçek Taçlı Bebek",
+    "braidedDoll": "Örgülü Saçlı Bebek",
+    "curlyDoll": "Kıvırcık Saçlı Bebek",
+    "snowman": "Kardan Adam",
+    "burgerSet": "Hamburger ve Tost Seti",
+    "christmasTree": "Mini Yılbaşı Ağacı",
+    "lighthouse": "Deniz Feneri",
+    "foxPanel": "Tilki Punch Pano",
+    "butterflyPanel": "Kelebek Punch Pano",
+    "ladybugKeychain": "Uğur Böceği Anahtarlık",
+    "pencilCase": "Kalemlik",
+    "flowerBag": "Çiçekli Çapraz Çanta",
+    "bearBag": "Ayıcıklı Çanta",
+    "paperShoulderBag": "Büyük Kağıt İp Çanta",
+    "stoneClutch": "Taşlı Portföy Çanta",
+    "unicornBag": "Unicorn Çanta",
     "colorTitle": "Hangi renkler?",
     "colorTitleCharacter": "{figure} için renkler",
     "colorLeadCharacter": "Vurgulamak istediğiniz renkleri seçin, en fazla 4.",
@@ -621,31 +671,30 @@
     "privacy": {
       "title": "KVKK ve Gizlilik Politikası",
       "updated": "Son güncelleme: 8 Haziran 2026",
-      "body": "<p>Bu Kişisel Verilerin Korunması ve Gizlilik Politikası (\"Politika\"), <strong>Amigurumirem</strong> el yapımı amigurumi atölyesinin işlettiği <strong>amigurumirem.com.tr</strong> vitrin sitesi kapsamında, 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") ve ilgili mevzuat uyarınca kişisel verilerinizin nasıl işlendiğine ilişkin sizi bilgilendirmek amacıyla hazırlanmıştır.</p>\n\n<h2>1. Veri Sorumlusu</h2>\n<p>KVKK kapsamında veri sorumlusu:</p>\n<ul>\n<li><strong>Ticari unvan / marka:</strong> Amigurumirem</li>\n<li><strong>E-posta:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Telefon:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Web sitesi:</strong> <a href=\"https://www.amigurumirem.com.tr/\">amigurumirem.com.tr</a></li>\n<li><strong>İletişim:</strong> <a href=\"/#contact\">İletişim bölümü</a> · <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>2. Hizmetin Niteliği</h2>\n<p><strong>amigurumirem.com.tr</strong> yalnızca ürün vitrini sunar; bu sitede ödeme veya sipariş alınmaz. Hazır koleksiyon ürünlerinin satış, ödeme ve kargo süreçleri <strong>Instagram</strong> üzerinden yürütülür. Özel sipariş talepleri öncelikle <strong>Instagram DM</strong> ve <strong>WhatsApp</strong> üzerinden değerlendirilir; gerektiğinde e-posta ile de iletişim kurabilirsiniz.</p>\n\n<h2>3. İşlenen Kişisel Veri Kategorileri</h2>\n<ul>\n<li><strong>Kimlik ve iletişim:</strong> Ad-soyad, e-posta adresi, telefon numarası (bizimle iletişime geçmeniz hâlinde).</li>\n<li><strong>Sipariş ve özel sipariş:</strong> Figür tercihi, karakter renk paleti, ölçü, notlar, referans numarası.</li>\n<li><strong>İşlem güvenliği:</strong> IP adresi, tarayıcı ve cihaz bilgisi, oturum logları, erişim tarihi/saati.</li>\n<li><strong>Çerez verileri:</strong> Zorunlu çerezler; analitik çerezler yalnızca açık rızanız ile.</li>\n<li><strong>Pazarlama:</strong> Bülten e-posta adresi (yalnızca abone olmanız hâlinde).</li>\n</ul>\n<p>Instagram üzerinden tamamlanan alışverişlerde ödeme kartı, teslimat adresi ve sipariş geçmişi verileri Instagram tarafından ayrı bir veri sorumlusu olarak işlenir.</p>\n\n<h2>4. İşleme Amaçları</h2>\n<ul>\n<li>Web sitesinin güvenli, hızlı ve kesintisiz sunulması</li>\n<li>İletişim taleplerinin ve özel sipariş başvurularının değerlendirilmesi</li>\n<li>Sipariş sürecinin yürütülmesi ve müşteri desteği</li>\n<li>Bülten gönderimi (açık onayınız dahilinde)</li>\n<li>Mevzuattan kaynaklanan yükümlülüklerin yerine getirilmesi</li>\n<li>Hakların tesisi, kullanılması veya korunması</li>\n<li>Hizmet kalitesinin ölçülmesi ve iyileştirilmesi (anonimleştirilmiş analitik)</li>\n</ul>\n\n<h2>5. Hukuki Sebepler</h2>\n<p>Kişisel verileriniz KVKK md. 5 kapsamında; bir sözleşmenin kurulması veya ifası, hukuki yükümlülük, ilgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla veri sorumlusunun meşru menfaati ve açık rızanız (analitik çerezler, bülten) hukuki sebeplerine dayanılarak işlenebilir.</p>\n\n<h2>6. Aktarım ve Alıcı Grupları</h2>\n<p>Verileriniz; barındırma (hosting) sağlayıcıları, e-posta hizmeti sağlayıcıları, analitik araç sağlayıcıları (yalnızca açık rızanız ile), kargo/lojistik iş ortakları (sipariş teslimatında), hukuk danışmanları ve yasal zorunluluk hâlinde yetkili kamu kurumları ile paylaşılabilir. Yurt dışına aktarım söz konusu olursa KVKK md. 9 hükümlerine uyulur.</p>\n\n<h2>7. Saklama Süreleri</h2>\n<p>Veriler, işleme amacı için gerekli süre boyunca ve ilgili mevzuattaki zamanaşımı süreleri kadar saklanır; süre sonunda silinir, yok edilir veya anonim hale getirilir. Özel sipariş yazışmaları genellikle son işlemden itibaren <strong>3 yıl</strong>; bülten kayıtları abonelik süresince saklanır.</p>\n\n<h2>8. KVKK Kapsamındaki Haklarınız</h2>\n<p>KVKK md. 11 uyarınca; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, işlenme amacını öğrenme, yurt içi/yurt dışı aktarılan üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme, otomatik sistemlerle analiz sonucuna itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde tazminat talep etme haklarına sahipsiniz.</p>\n<p>Başvurularınızı <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> adresine iletebilirsiniz. Başvurular ücretsiz olarak en geç <strong>30 gün</strong> içinde sonuçlandırılır.</p>\n\n<h2>9. Çerezler</h2>\n<p>Zorunlu çerezler site işlevselliği için gereklidir. Analitik çerezler yalnızca çerez banner üzerinden onay vermeniz hâlinde kullanılır. Tercihlerinizi banner veya tarayıcı ayarlarından değiştirebilirsiniz.</p>\n\n<h2>10. Çocukların Gizliliği</h2>\n<p>Sitemiz 18 yaş altındaki kişilerden bilerek kişisel veri toplamaz. Ebeveyn veya veli iseniz ve çocuğunuza ait veri işlendiğini düşünüyorsanız bizimle iletişime geçin.</p>\n\n<h2>11. Güvenlik</h2>\n<p>Kişisel verilerin korunması için uygun teknik ve idari tedbirler uygulanmaktadır; ancak internet üzerinden iletimin tamamen risksiz olduğu garanti edilemez.</p>\n\n<h2>12. Politika Değişiklikleri</h2>\n<p>Bu politika güncellenebilir. Güncel sürüm bu sayfada yayımlanır; önemli değişikliklerde \"son güncelleme\" tarihi revize edilir.</p>\n\n<p class=\"legal-content__notice\">Bu metin bilgilendirme amaçlıdır. Özel durumunuz için hukuk danışmanına başvurmanız önerilir.</p>",
+      "body": "<p>Bu Kişisel Verilerin Korunması ve Gizlilik Politikası (\"Politika\"), <strong>Amigurumirem</strong> el yapımı amigurumi atölyesinin işlettiği <strong>amigurumirem.com.tr</strong> vitrin sitesi kapsamında, 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") ve ilgili mevzuat uyarınca kişisel verilerinizin nasıl işlendiğine ilişkin sizi bilgilendirmek amacıyla hazırlanmıştır.</p>\n\n<h2>1. Veri Sorumlusu</h2>\n<p>KVKK kapsamında veri sorumlusu:</p>\n<ul>\n<li><strong>Ticari unvan / marka:</strong> Amigurumirem</li>\n<li><strong>E-posta:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Telefon:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Web sitesi:</strong> <a href=\"https://www.amigurumirem.com.tr/\">amigurumirem.com.tr</a></li>\n<li><strong>İletişim:</strong> <a href=\"/#contact\">İletişim bölümü</a> · <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>2. Hizmetin Niteliği</h2>\n<p><strong>amigurumirem.com.tr</strong> yalnızca ürün vitrini sunar; bu sitede ödeme veya sipariş alınmaz. Hazır koleksiyon ürünlerinin satış, ödeme ve kargo süreçleri <strong>Instagram</strong> üzerinden yürütülür. Özel sipariş talepleri öncelikle <strong>Instagram DM</strong> ve <strong>WhatsApp</strong> üzerinden değerlendirilir; gerektiğinde e-posta ile de iletişim kurabilirsiniz.</p>\n\n<h2>3. İşlenen Kişisel Veri Kategorileri</h2>\n<ul>\n<li><strong>Kimlik ve iletişim:</strong> Ad-soyad, e-posta adresi, telefon numarası (bizimle iletişime geçmeniz hâlinde).</li>\n<li><strong>Sipariş ve özel sipariş:</strong> Figür tercihi, renk seçimi, ölçü, notlar, referans numarası.</li>\n<li><strong>İşlem güvenliği:</strong> IP adresi, tarayıcı ve cihaz bilgisi, oturum logları, erişim tarihi/saati.</li>\n<li><strong>Çerez verileri:</strong> Zorunlu çerezler; analitik çerezler yalnızca açık rızanız ile.</li>\n<li><strong>Pazarlama:</strong> Bülten e-posta adresi (yalnızca abone olmanız hâlinde).</li>\n</ul>\n<p>Instagram üzerinden tamamlanan alışverişlerde ödeme kartı, teslimat adresi ve sipariş geçmişi verileri Instagram tarafından ayrı bir veri sorumlusu olarak işlenir.</p>\n\n<h2>4. İşleme Amaçları</h2>\n<ul>\n<li>Web sitesinin güvenli, hızlı ve kesintisiz sunulması</li>\n<li>İletişim taleplerinin ve özel sipariş başvurularının değerlendirilmesi</li>\n<li>Sipariş sürecinin yürütülmesi ve müşteri desteği</li>\n<li>Bülten gönderimi (açık onayınız dahilinde)</li>\n<li>Mevzuattan kaynaklanan yükümlülüklerin yerine getirilmesi</li>\n<li>Hakların tesisi, kullanılması veya korunması</li>\n<li>Hizmet kalitesinin ölçülmesi ve iyileştirilmesi (anonimleştirilmiş analitik)</li>\n</ul>\n\n<h2>5. Hukuki Sebepler</h2>\n<p>Kişisel verileriniz KVKK md. 5 kapsamında; bir sözleşmenin kurulması veya ifası, hukuki yükümlülük, ilgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla veri sorumlusunun meşru menfaati ve açık rızanız (analitik çerezler, bülten) hukuki sebeplerine dayanılarak işlenebilir.</p>\n\n<h2>6. Aktarım ve Alıcı Grupları</h2>\n<p>Verileriniz; barındırma (hosting) sağlayıcıları, e-posta hizmeti sağlayıcıları, analitik araç sağlayıcıları (yalnızca açık rızanız ile), kargo/lojistik iş ortakları (sipariş teslimatında), hukuk danışmanları ve yasal zorunluluk hâlinde yetkili kamu kurumları ile paylaşılabilir. Yurt dışına aktarım söz konusu olursa KVKK md. 9 hükümlerine uyulur.</p>\n\n<h2>7. Saklama Süreleri</h2>\n<p>Veriler, işleme amacı için gerekli süre boyunca ve ilgili mevzuattaki zamanaşımı süreleri kadar saklanır; süre sonunda silinir, yok edilir veya anonim hale getirilir. Özel sipariş yazışmaları genellikle son işlemden itibaren <strong>3 yıl</strong>; bülten kayıtları abonelik süresince saklanır.</p>\n\n<h2>8. KVKK Kapsamındaki Haklarınız</h2>\n<p>KVKK md. 11 uyarınca; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, işlenme amacını öğrenme, yurt içi/yurt dışı aktarılan üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme, otomatik sistemlerle analiz sonucuna itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde tazminat talep etme haklarına sahipsiniz.</p>\n<p>Başvurularınızı <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> adresine iletebilirsiniz. Başvurular ücretsiz olarak en geç <strong>30 gün</strong> içinde sonuçlandırılır.</p>\n\n<h2>9. Çerezler</h2>\n<p>Zorunlu çerezler site işlevselliği için gereklidir. Analitik çerezler yalnızca çerez banner üzerinden onay vermeniz hâlinde kullanılır. Tercihlerinizi banner veya tarayıcı ayarlarından değiştirebilirsiniz.</p>\n\n<h2>10. Çocukların Gizliliği</h2>\n<p>Sitemiz 18 yaş altındaki kişilerden bilerek kişisel veri toplamaz. Ebeveyn veya veli iseniz ve çocuğunuza ait veri işlendiğini düşünüyorsanız bizimle iletişime geçin.</p>\n\n<h2>11. Güvenlik</h2>\n<p>Kişisel verilerin korunması için uygun teknik ve idari tedbirler uygulanmaktadır; ancak internet üzerinden iletimin tamamen risksiz olduğu garanti edilemez.</p>\n\n<h2>12. Politika Değişiklikleri</h2>\n<p>Bu politika güncellenebilir. Güncel sürüm bu sayfada yayımlanır; önemli değişikliklerde \"son güncelleme\" tarihi revize edilir.</p>\n\n<p class=\"legal-content__notice\">Bu metin bilgilendirme amaçlıdır. Özel durumunuz için hukuk danışmanına başvurmanız önerilir.</p>",
       "contactLead": "KVKK başvuruları için:"
     },
     "returns": {
       "title": "İptal ve İade Koşulları",
       "updated": "Son güncelleme: 8 Haziran 2026",
-      "body": "<p>Bu İptal ve İade Koşulları; <strong>Amigurumirem</strong> el yapımı amigurumi ürünlerine ilişkin iptal, iade, cayma hakkı ve müşteri destek süreçlerini açıklar. Lütfen bu metni <strong>amigurumirem.com.tr</strong> bilgileri ve <strong>Instagram</strong> platform koşulları ile birlikte okuyunuz.</p>\n\n<h2>1. Genel Bilgilendirme</h2>\n<p><strong>amigurumirem.com.tr</strong> yalnızca ürün vitrini sunar; bu sitede ödeme alınmaz. Hazır koleksiyon ürünlerinin satışı, ödemesi ve kargosu <strong>Instagram</strong> üzerinden yapılır. Özel sipariş süreçleri <strong>Instagram DM</strong> ve <strong>WhatsApp</strong> üzerinden yürütülür. İade ve iptal başvuruları öncelikle Instagram sipariş süreçleri veya yazılı iletişim kanallarımız üzerinden yönetilir.</p>\n\n<h2>2. Satıcı İletişim</h2>\n<ul>\n<li><strong>Marka:</strong> Amigurumirem</li>\n<li><strong>E-posta:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Telefon:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Instagram:</strong> <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>3. Hazır Koleksiyon Ürünleri — 14 Günlük Cayma Hakkı</h2>\n<p>6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği kapsamında, hazır koleksiyon ürünlerinde teslimattan itibaren <strong>14 gün</strong> içinde herhangi bir gerekçe göstermeksizin cayma hakkına sahipsiniz (kişiye özel üretilen ürünler hariç).</p>\n<ul>\n<li>İade sürecini Instagram DM, WhatsApp veya <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> üzerinden başlatın.</li>\n<li>Ürün kullanılmamış, hasarsız ve mümkünse orijinal ambalajında olmalıdır.</li>\n<li>İade kargo süreci Instagram ve kargo firması kurallarına tabidir.</li>\n<li>Ödeme iadesi Instagram prosedürleriyle yapılır; süre bankanıza göre değişebilir.</li>\n</ul>\n\n<h2>4. Kişiselleştirilmiş ve Özel Sipariş Ürünleri</h2>\n<p>Mesafeli Sözleşmeler Yönetmeliği md. 15 uyarınca, <strong>tüketicinin seçim veya istekleri doğrultusunda kişiselleştirilen</strong> mallarda cayma hakkı kullanılamaz.</p>\n<p>Buna şunlar dahildir:</p>\n<ul>\n<li>Özel sipariş sihirbazı ile talep edilen figür, karakter renk paleti, ölçü veya isim nakışı</li>\n<li>Üretime başlanmış özel tasarım siparişler</li>\n<li>Kişiye özel hediye notu veya ambalaj talebiyle üretilen parçalar</li>\n</ul>\n<p>Özel sipariş onayından sonra iptal genellikle mümkün değildir; üretim başlamadan önce yazılı olarak sorabilirsiniz.</p>\n\n<h2>5. Hasarlı veya Eksik Teslimat</h2>\n<p>Ürün hasarlı veya eksik geldiyse teslimattan itibaren <strong>48 saat</strong> içinde fotoğraf ve sipariş bilgisiyle bildirin. Instagram üzerinden veya <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> adresinden bize ulaşabilirsiniz. Uygun hâllerde yeniden üretim, değişim veya iade değerlendirilir.</p>\n\n<h2>6. Sipariş İptali (Kargoya Verilmeden)</h2>\n<p>Instagram üzerinden verilen ve henüz kargoya verilmemiş standart siparişler, platform kuralları çerçevesinde iptal edilebilir.</p>\n\n<h2>7. Değişim</h2>\n<p>Doğrudan değişim hizmeti sunulmamaktadır. Uygun ürünlerde iade sonrası yeni sipariş verebilirsiniz.</p>\n\n<h2>8. Özel Sipariş Ödemeleri</h2>\n<p>Atölyemizle doğrudan yapılan özel siparişlerde ödeme ve iade koşulları sipariş onayında yazılı olarak paylaşılır.</p>\n\n<h2>9. Fiyatlar ve Güncellemeler</h2>\n<p>Vitrinde görünen fiyatlar bilgilendirme amaçlıdır; güncel satış fiyatı Instagram ürün sayfasında geçerlidir. El emeği, iplik maliyeti ve işçilik süresine göre fiyatlar güncellenebilir.</p>\n\n<h2>10. İletişim</h2>\n<p>İade ve iptal sorularınız için: <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></p>\n\n<p class=\"legal-content__notice\">Güncel koşullar için ilgili Instagram gönderisi ve platform şartlarını da inceleyiniz.</p>",
+      "body": "<p>Bu İptal ve İade Koşulları; <strong>Amigurumirem</strong> el yapımı amigurumi ürünlerine ilişkin iptal, iade, cayma hakkı ve müşteri destek süreçlerini açıklar. Lütfen bu metni <strong>amigurumirem.com.tr</strong> bilgileri ve <strong>Instagram</strong> platform koşulları ile birlikte okuyunuz.</p>\n\n<h2>1. Genel Bilgilendirme</h2>\n<p><strong>amigurumirem.com.tr</strong> yalnızca ürün vitrini sunar; bu sitede ödeme alınmaz. Hazır koleksiyon ürünlerinin satışı, ödemesi ve kargosu <strong>Instagram</strong> üzerinden yapılır. Özel sipariş süreçleri <strong>Instagram DM</strong> ve <strong>WhatsApp</strong> üzerinden yürütülür. İade ve iptal başvuruları öncelikle Instagram sipariş süreçleri veya yazılı iletişim kanallarımız üzerinden yönetilir.</p>\n\n<h2>2. Satıcı İletişim</h2>\n<ul>\n<li><strong>Marka:</strong> Amigurumirem</li>\n<li><strong>E-posta:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Telefon:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Instagram:</strong> <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>3. Hazır Koleksiyon Ürünleri — 14 Günlük Cayma Hakkı</h2>\n<p>6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği kapsamında, hazır koleksiyon ürünlerinde teslimattan itibaren <strong>14 gün</strong> içinde herhangi bir gerekçe göstermeksizin cayma hakkına sahipsiniz (kişiye özel üretilen ürünler hariç).</p>\n<ul>\n<li>İade sürecini Instagram DM, WhatsApp veya <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> üzerinden başlatın.</li>\n<li>Ürün kullanılmamış, hasarsız ve mümkünse orijinal ambalajında olmalıdır.</li>\n<li>İade kargo süreci Instagram ve kargo firması kurallarına tabidir.</li>\n<li>Ödeme iadesi Instagram prosedürleriyle yapılır; süre bankanıza göre değişebilir.</li>\n</ul>\n\n<h2>4. Kişiselleştirilmiş ve Özel Sipariş Ürünleri</h2>\n<p>Mesafeli Sözleşmeler Yönetmeliği md. 15 uyarınca, <strong>tüketicinin seçim veya istekleri doğrultusunda kişiselleştirilen</strong> mallarda cayma hakkı kullanılamaz.</p>\n<p>Buna şunlar dahildir:</p>\n<ul>\n<li>Özel sipariş sihirbazı ile talep edilen figür, renk seçimi, ölçü veya isim nakışı</li>\n<li>Üretime başlanmış özel tasarım siparişler</li>\n<li>Kişiye özel hediye notu veya ambalaj talebiyle üretilen parçalar</li>\n</ul>\n<p>Özel sipariş onayından sonra iptal genellikle mümkün değildir; üretim başlamadan önce yazılı olarak sorabilirsiniz.</p>\n\n<h2>5. Hasarlı veya Eksik Teslimat</h2>\n<p>Ürün hasarlı veya eksik geldiyse teslimattan itibaren <strong>48 saat</strong> içinde fotoğraf ve sipariş bilgisiyle bildirin. Instagram üzerinden veya <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> adresinden bize ulaşabilirsiniz. Uygun hâllerde yeniden üretim, değişim veya iade değerlendirilir.</p>\n\n<h2>6. Sipariş İptali (Kargoya Verilmeden)</h2>\n<p>Instagram üzerinden verilen ve henüz kargoya verilmemiş standart siparişler, platform kuralları çerçevesinde iptal edilebilir.</p>\n\n<h2>7. Değişim</h2>\n<p>Doğrudan değişim hizmeti sunulmamaktadır. Uygun ürünlerde iade sonrası yeni sipariş verebilirsiniz.</p>\n\n<h2>8. Özel Sipariş Ödemeleri</h2>\n<p>Atölyemizle doğrudan yapılan özel siparişlerde ödeme ve iade koşulları sipariş onayında yazılı olarak paylaşılır.</p>\n\n<h2>9. Fiyatlar ve Güncellemeler</h2>\n<p>Vitrinde görünen fiyatlar bilgilendirme amaçlıdır; güncel satış fiyatı Instagram ürün sayfasında geçerlidir. El emeği, iplik maliyeti ve işçilik süresine göre fiyatlar güncellenebilir.</p>\n\n<h2>10. İletişim</h2>\n<p>İade ve iptal sorularınız için: <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></p>\n\n<p class=\"legal-content__notice\">Güncel koşullar için ilgili Instagram gönderisi ve platform şartlarını da inceleyiniz.</p>",
       "contactLead": "İade soruları için:"
     },
     "rights": {
-      "title": "Karakter Figürleri ve Hak Sahipleri",
+      "title": "Hak Sahipleri",
       "updated": "Son güncelleme: 31 Aralık 2026",
-      "body": "<p>Sitemizdeki bazı figürler bilinen film, dizi ve oyun karakterlerinden esinlenir. Hepsi bağımsız atölyemizde elde örülür.</p>\n<ul>\n<li>Bu figürler resmî veya lisanslı ürün değildir.</li>\n<li>Karakterlerin hak sahipleriyle resmî bir bağlantımız veya ortaklığımız yoktur. Ürünler onlar tarafından onaylanmamıştır.</li>\n<li>Karakter adları ve markalar hak sahiplerine aittir. Adları, hangi figürün örüldüğünü belirtmek için kullanıyoruz.</li>\n<li>Sitede resmî logo, film karesi veya tanıtım görseli kullanmıyoruz.</li>\n</ul>\n\n<h2>Hak sahibiyseniz</h2>\n<p>Size ait bir karakter veya marka hakkında başvurmak için bize e-posta gönderin. E-postada şunlar yer alsın:</p>\n<ul>\n<li>İlgili ürünün bağlantısı</li>\n<li>Adınız, varsa temsil ettiğiniz firma</li>\n<li>Hak sahipliğinizi gösteren bilgi</li>\n</ul>\n<p>Başvurunuzu gecikmeden inceleriz. Hakkınız doğrulanınca ürünü yayından kaldırır ve size yazılı bilgi veririz.</p>",
+      "body": "<p>Bu sitede film, dizi, oyun veya çizgi film karakteri ürünü yer almaz. Buradaki oyuncak, çanta ve dekor ürünlerinin hepsi elde yapılır.</p>\n\n<h2>Size ait bir hakkı mı ilgilendiriyor?</h2>\n<p>Sitedeki bir ürün, fotoğraf veya metin size ait bir hakkı ilgilendiriyorsa bize e-posta gönderin. E-postada şunlar yer alsın:</p>\n<ul>\n<li>İlgili sayfanın bağlantısı</li>\n<li>Adınız, varsa temsil ettiğiniz firma</li>\n<li>Hak sahipliğinizi gösteren bilgi</li>\n</ul>\n<p>Başvurunuzu gecikmeden inceleriz. Hakkınız doğrulanınca içeriği yayından kaldırır ve size yazılı bilgi veririz.</p>",
       "contactLead": "Hak sahibi başvuruları için:"
     }
   },
   "filter": {
     "label": "Modelleri süz",
     "all": "Hepsi",
-    "film": "Masal ve film",
-    "dizi": "Dizi",
-    "oyun": "Oyun",
-    "cizgi": "Çizgi karakter",
-    "canta": "Çanta ve telefon",
-    "oyuncak": "Meyve, sebze, dinozor",
+    "hayvan": "Hayvanlar ve dinozorlar",
+    "bebek": "Bebekler",
+    "oyuncak": "Oyuncaklar",
+    "canta": "Çantalar",
+    "dekor": "Dekor ve hediye",
     "count": "{n} model"
   },
   "custom": {

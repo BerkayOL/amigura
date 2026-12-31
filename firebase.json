@@ -17,7 +17,8 @@
       "eslint.config.cjs",
       ".stylelintrc.cjs",
       ".htmlvalidate.json",
-      "README.md"
+      "README.md",
+      "assets/images/products/**"
     ],
     "cleanUrls": true,
     "trailingSlash": false,
@@ -105,6 +106,11 @@
     "redirects": [
       {
         "source": "/index.html",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/urun/@(barbie-amigurumi|elsa-amigurumi|olaf-amigurumi|moana-amigurumi|maui-amigurumi|harry-potter-amigurumi|hermione-granger-amigurumi|malefiz-amigurumi|ron-weasley-amigurumi|wednesday-amigurumi|thing-el-amigurumi|pugsley-addams-amigurumi|enid-sinclair-amigurumi|kuromi-amigurumi|my-melody-amigurumi|sonic-amigurumi|knuckles-amigurumi|shadow-amigurumi|tails-amigurumi|lol-bebek-amigurumi)",
         "destination": "/",
         "type": 301
       }

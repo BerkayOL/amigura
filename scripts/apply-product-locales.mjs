@@ -175,38 +175,11 @@ function buildWizard(lang) {
   return lines.join(",\n");
 }
 
-const REVIEWS = {
-  tr: [
-    ["K\u0131z\u0131m Elsa fig\u00fcr\u00fcn\u00fc her gece kucu\u011funa bas\u0131yor. Dokusu ger\u00e7ekten farkl\u0131 \u2014 ma\u011faza oyunca\u011f\u0131 gibi de\u011fil, s\u0131cak ve yumu\u015fak.", "Elif K.", "\u0130stanbul", "Elsa Amigurumi"],
-    ["Kuromi'nin pembe-siyah detaylar\u0131 g\u00f6rsellerde bile belli oluyor. Trendyol sipari\u015fine ra\u011fmen butik hissi verdi.", "Mert A.", "Ankara", "Kuromi Amigurumi"],
-    ["Wednesday fig\u00fcr\u00fcn\u00fcn sa\u00e7 \u00f6rg\u00fcs\u00fc ve ifadesi harika. Koleksiyon par\u00e7as\u0131 olarak vitrinde duruyor.", "Zeynep D.", "\u0130zmir", "Wednesday Amigurumi"],
-    ["O\u011flum 3 ya\u015f\u0131nda; Olaf'\u0131n yumu\u015fak dokusu ve g\u00fcvenli g\u00f6z detay\u0131 i\u00e7in tercih ettik. Tam istedi\u011fimiz gibiydi.", "Ay\u015fe T.", "Bursa", "Olaf Amigurumi"],
-    ["Maui fig\u00fcr\u00fcn\u00fcn i\u015f\u00e7ili\u011fi m\u00fckemmel. Hediye notu da \u00e7ok tatl\u0131yd\u0131, te\u015fekk\u00fcrler \u0130rem Han\u0131m.", "Can Y.", "Antalya", "Maui Amigurumi"],
-  ],
-  en: [
-    ["My daughter hugs her Elsa figure every night. The texture is so different from store toys - warm and soft.", "Elif K.", "Istanbul", "Elsa Amigurumi"],
-    ["Kuromi's pink-black details are stunning even in photos. Felt boutique despite ordering on Trendyol.", "Mert A.", "Ankara", "Kuromi Amigurumi"],
-    ["Wednesday's braids and expression are wonderful. It sits proudly in our display cabinet.", "Zeynep D.", "Izmir", "Wednesday Amigurumi"],
-    ["We chose Olaf for our 3-year-old - soft touch and safe embroidered eyes. Exactly what we hoped for.", "Ayse T.", "Bursa", "Olaf Amigurumi"],
-    ["Maui's craftsmanship is excellent. Lovely gift note too - thank you Irem.", "Can Y.", "Antalya", "Maui Amigurumi"],
-  ],
-};
 
 function patchLocale(file, lang) {
   let src = fs.readFileSync(path.join(ROOT, "js", "locales", file), "utf8");
   const productsBlock = buildProducts(lang, lang === "tr" ? META_TR : META_EN);
   src = src.replace(/  "products": \{[\s\S]*?\n  \},\n  "product":/, productsBlock + ',\n  "product":');
-
-  REVIEWS[lang].forEach((r, i) => {
-    const n = i + 1;
-    const re = new RegExp(`"r${n}": \\{[\\s\\S]*?"product": "[^"]*"\\n    \\}`, "m");
-    src = src.replace(re, `"r${n}": {
-      "quote": ${JSON.stringify(r[0])},
-      "name": ${JSON.stringify(r[1])},
-      "city": ${JSON.stringify(r[2])},
-      "product": ${JSON.stringify(r[3])}
-    }`);
-  });
 
   const wizardLabel = lang === "tr" ? "Fig\u00fcr tipi" : "Figure type";
   src = src.replace(

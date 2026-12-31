@@ -112,48 +112,6 @@ export const tr = {
     post5: "Pastel iplik renk paleti",
     post6: "Tamamlanm\u0131\u015f amigurumi fig\u00fcr",
   },
-  reviews: {
-    eyebrow: "Mutlu Eller",
-    title: "Al\u0131c\u0131lar\u0131m\u0131z Ne Diyor?",
-    dots: "Yorum slaytlar\u0131",
-    verified: "Trendyol'dan do\u011frulanm\u0131\u015f al\u0131c\u0131",
-    dotAria: "Yorum {n}",
-    r1: {
-      quote:
-        "K\u0131z\u0131m her gece kucu\u011funa bas\u0131yor. Dokusu ger\u00e7ekten farkl\u0131 \u2014 ma\u011faza oyunca\u011f\u0131 gibi de\u011fil, s\u0131cak ve yumu\u015fak.",
-      name: "Elif K.",
-      city: "\u0130stanbul",
-      product: "Harry Potter Amigurumi",
-    },
-    r2: {
-      quote:
-        "E\u015fime do\u011fum g\u00fcn\u00fc hediyesi ald\u0131m. Paketleme \u00f6zenliydi; Trendyol'dan sipari\u015f vermeme ra\u011fmen butik hissi verdi.",
-      name: "Mert A.",
-      city: "Ankara",
-      product: "Hermione Granger Amigurumi",
-    },
-    r3: {
-      quote:
-        "Malefiz fig\u00fcr\u00fcn\u00fcn boynuz detay\u0131 ve pelerini g\u00f6r\u00fcnce hayran kald\u0131k. Koleksiyon par\u00e7as\u0131 olarak vitrinde duruyor.",
-      name: "Zeynep D.",
-      city: "\u0130zmir",
-      product: "Malefiz Amigurumi",
-    },
-    r4: {
-      quote:
-        "O\u011flum 3 ya\u015f\u0131nda, g\u00fcvenli g\u00f6z detay\u0131 i\u00e7in \u00f6zellikle tercih ettik. Ronald tam istedi\u011fimiz gibiydi.",
-      name: "Ay\u015fe T.",
-      city: "Bursa",
-      product: "Ronald Weasley Amigurumi",
-    },
-    r5: {
-      quote:
-        "Harry ve Hermione setini ald\u0131k \u2014 renk uyumu ve i\u015f\u00e7ilik m\u00fckemmel. Hediye notu da \u00e7ok tatl\u0131yd\u0131, te\u015fekk\u00fcrler \u0130rem Han\u0131m.",
-      name: "Can Y.",
-      city: "Antalya",
-      product: "Harry Potter Amigurumi",
-    },
-  },
   process: {
     eyebrow: "\u0130lmek \u0130lmek",
     title: "At\u00f6lyeden Hik\u00e2yenize",

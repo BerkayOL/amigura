@@ -81,7 +81,6 @@
       name: t(base + ".name"),
       price: t(base + ".price"),
       description: t(base + ".desc"),
-      size: t(base + ".careSize"),
       washing: t(base + ".careWash"),
     };
   }

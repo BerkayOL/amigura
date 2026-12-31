@@ -107,48 +107,6 @@ export const en = {
  post5: "Pastel yarn colour palette",
  post6: "Finished amigurumi figure",
  },
- reviews: {
- eyebrow: "Happy Hands",
- title: "What Our Buyers Say",
- dots: "Review slides",
- verified: "Verified Trendyol buyer",
- dotAria: "Review {n}",
- r1: {
- quote:
- "My daughter hugs it every night. The texture is so different from store toys - warm and soft.",
- name: "Elif K.",
- city: "Istanbul",
- product: "Harry Potter Amigurumi",
- },
- r2: {
- quote:
- "Bought it as a birthday gift. Beautiful packaging - felt boutique even though I ordered on Trendyol.",
- name: "Mert A.",
- city: "Ankara",
- product: "Hermione Granger Amigurumi",
- },
- r3: {
- quote:
- "Maleficent's horns and cape are stunning even in photos. It sits proudly in our display cabinet.",
- name: "Zeynep D.",
- city: "Izmir",
- product: "Maleficent Amigurumi",
- },
- r4: {
- quote:
- "We chose it for safe embroidered eyes for our 3-year-old. Ronald was exactly what we hoped for.",
- name: "Ayse T.",
- city: "Bursa",
- product: "Ronald Weasley Amigurumi",
- },
- r5: {
- quote:
- "We got the Harry and Hermione pair - colour harmony and craft are excellent. Lovely gift note, thank you Irem.",
- name: "Can Y.",
- city: "Antalya",
- product: "Harry Potter Amigurumi",
- },
- },
  process: {
  eyebrow: "Stitch by Stitch",
  title: "From Studio to Your Story",

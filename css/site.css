@@ -1409,6 +1409,22 @@ body:not([data-page="home"]) .site-header::after,
     padding-block: clamp(1.5rem, 3vw, 3rem) 13rem;
   }
 
+  /* This box lies over the dolls on the left: only the words and buttons take clicks. */
+  .hero__text,
+  .hero__actions {
+    pointer-events: none;
+  }
+
+  .hero__text > :not(.hero__actions),
+  .hero__actions > * {
+    pointer-events: auto;
+  }
+
+  .hero h1,
+  .hero__text p {
+    width: fit-content;
+  }
+
   .lineup img {
     height: calc(var(--h) * 1px);
     max-height: calc(var(--h) * 0.069vw);
@@ -1504,12 +1520,13 @@ body:not([data-page="home"]) .site-header::after,
 
 /* ---------- movement ---------- */
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .lineup a,
+  .lineup img,
   .card__ground img {
     transition: transform 0.25s cubic-bezier(0.3, 1.6, 0.5, 1);
   }
 
-  .lineup a:hover,
+  /* The photo moves, not the link: a link that moves away from the pointer flickers. */
+  .lineup a:hover img,
   .card a:hover img {
     transform: translateY(-0.6rem);
   }

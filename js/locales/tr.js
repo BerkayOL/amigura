@@ -47,225 +47,197 @@
     "barbie": {
       "name": "Barbie Amigurumi",
       "desc": "Pembe takımı, beyaz kovboy şapkası ve sarı saçlarıyla el örgüsü Barbie amigurumi bebek.",
-      "price": "1.150 ₺",
+      "price": "1.450 ₺",
       "careWash": "Soğuk yıkama (30°C), yumuşak deterjan.",
-      "careSize": "Yaklaşık 20 cm oturur pozisyon.",
       "seoTitle": "Barbie Amigurumi, El Örgüsü Bebek"
     },
     "elsa": {
       "name": "Elsa Amigurumi",
       "desc": "Mavi elbisesi, pelerini, tacı ve uzun örgülü saçıyla el örgüsü Elsa amigurumi bebek.",
-      "price": "1.190 ₺",
+      "price": "1.490 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 19 cm oturur pozisyon.",
       "seoTitle": "Elsa Amigurumi, El Örgüsü Bebek"
     },
     "olaf": {
       "name": "Olaf Amigurumi",
-      "desc": "Havuç burnu, dal kolları ve mavi atkısıyla yaklaşık 30 cm boyunda el örgüsü Olaf amigurumi kardan adam.",
-      "price": "890 ₺",
+      "desc": "Havuç burnu, dal kolları ve mavi atkısıyla el örgüsü Olaf amigurumi kardan adam.",
+      "price": "1.090 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 30 cm.",
-      "seoTitle": "Olaf Amigurumi 30 cm, El Örgüsü"
+      "seoTitle": "Olaf Amigurumi, El Örgüsü"
     },
     "moana": {
       "name": "Moana Amigurumi",
       "desc": "Çiçek tacı, dalgalı saçları ve küreğiyle el örgüsü Moana amigurumi bebek.",
-      "price": "950 ₺",
+      "price": "1.150 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 18 cm oturur pozisyon.",
       "seoTitle": "Moana Amigurumi, El Örgüsü Bebek"
     },
     "maui": {
       "name": "Maui Amigurumi",
       "desc": "Uzun saçları, dövme işlemeleri ve kancasıyla el örgüsü Maui amigurumi figür.",
-      "price": "1.150 ₺",
+      "price": "1.450 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 20 cm oturur pozisyon.",
       "seoTitle": "Maui Amigurumi, El Örgüsü Figür"
     },
     "harryPotter": {
       "name": "Harry Potter Amigurumi",
       "desc": "Yuvarlak gözlüğü, siyah cübbesi, şapkası ve çizgili atkısıyla el örgüsü Harry Potter amigurumi bebek.",
-      "price": "990 ₺",
+      "price": "1.190 ₺",
       "careWash": "Soğuk yıkama (30°C), yumuşak deterjan.",
-      "careSize": "Yaklaşık 18 cm oturur pozisyon.",
       "seoTitle": "Harry Potter Amigurumi, El Örgüsü"
     },
     "hermione": {
       "name": "Hermione Granger Amigurumi",
       "desc": "Kıvırcık kahverengi saçları, cübbesi ve çizgili atkısıyla el örgüsü Hermione Granger amigurumi bebek.",
-      "price": "990 ₺",
+      "price": "1.190 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 17 cm oturur pozisyon.",
       "seoTitle": "Hermione Granger Amigurumi Bebek"
     },
     "malefiz": {
       "name": "Malefiz Amigurumi",
       "desc": "Boynuzlu başlığı, uzun siyah elbisesi ve asasıyla el örgüsü Malefiz amigurumi bebek.",
-      "price": "1.290 ₺",
+      "price": "1.590 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 19 cm (başlık detayıyla).",
       "seoTitle": "Malefiz Amigurumi, El Örgüsü Bebek"
     },
     "ronald": {
       "name": "Ronald Weasley Amigurumi",
       "desc": "Turuncu saçları, siyah cübbesi ve çizgili atkısıyla el örgüsü Ron Weasley amigurumi bebek.",
-      "price": "890 ₺",
+      "price": "1.090 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 17 cm oturur pozisyon.",
       "seoTitle": "Ron Weasley Amigurumi, El Örgüsü"
     },
     "wednesday": {
       "name": "Wednesday Amigurumi",
       "desc": "Siyah tül etekli elbisesi ve uzun siyah saçlarıyla el örgüsü Wednesday Addams amigurumi bebek.",
-      "price": "990 ₺",
+      "price": "1.190 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 18 cm oturur pozisyon.",
       "seoTitle": "Wednesday Amigurumi, El Örgüsü Bebek"
     },
     "thing": {
       "name": "Thing Amigurumi",
       "desc": "Dikiş izi işlemeleriyle Wednesday'in yardımcısı Thing, el örgüsü amigurumi el figürü.",
-      "price": "690 ₺",
+      "price": "850 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 12 cm.",
       "seoTitle": "Thing (El) Amigurumi, El Örgüsü Figür"
     },
     "pugsleyAddams": {
       "name": "Pugsley Addams Amigurumi",
       "desc": "Siyah beyaz çizgili kazağı ve siyah pantolonuyla el örgüsü Pugsley Addams amigurumi bebek.",
-      "price": "890 ₺",
+      "price": "1.090 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 17 cm oturur pozisyon.",
       "seoTitle": "Pugsley Addams Amigurumi Bebek"
     },
     "enidSinclair": {
       "name": "Enid Sinclair Amigurumi",
       "desc": "Pembe saçları, krem elbisesi ve çizmeleriyle el örgüsü Enid Sinclair amigurumi bebek.",
-      "price": "950 ₺",
+      "price": "1.150 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 18 cm oturur pozisyon.",
       "seoTitle": "Enid Sinclair Amigurumi Bebek"
     },
     "kuromi": {
       "name": "Kuromi Amigurumi",
       "desc": "Siyah kukuletası, lila detayları ve kuyruğuyla el örgüsü Kuromi amigurumi.",
-      "price": "890 ₺",
+      "price": "1.090 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 16 cm oturur pozisyon.",
       "seoTitle": "Kuromi Amigurumi, El Örgüsü Oyuncak"
     },
     "myMelody": {
       "name": "My Melody Amigurumi",
       "desc": "Pembe kukuletası ve uzun kulaklarıyla el örgüsü My Melody amigurumi.",
-      "price": "890 ₺",
+      "price": "1.090 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 16 cm oturur pozisyon.",
       "seoTitle": "My Melody Amigurumi, El Örgüsü"
     },
     "sonicBlue": {
       "name": "Sonic Amigurumi",
       "desc": "Mavi dikenleri, beyaz eldivenleri ve kırmızı ayakkabılarıyla el örgüsü Sonic amigurumi.",
-      "price": "850 ₺",
+      "price": "1.050 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 17 cm oturur pozisyon.",
       "seoTitle": "Sonic Amigurumi, El Örgüsü Oyuncak"
     },
     "sonicRed": {
       "name": "Knuckles Amigurumi",
       "desc": "Kırmızı rengi, iri beyaz eldivenleri ve renkli ayakkabılarıyla el örgüsü Knuckles amigurumi.",
-      "price": "850 ₺",
+      "price": "1.050 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 17 cm oturur pozisyon.",
       "seoTitle": "Knuckles Amigurumi, El Örgüsü Oyuncak"
     },
     "sonicBlack": {
       "name": "Shadow Amigurumi",
       "desc": "Siyah kırmızı dikenleri ve beyaz eldivenleriyle el örgüsü Shadow amigurumi.",
-      "price": "850 ₺",
+      "price": "1.050 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 17 cm oturur pozisyon.",
       "seoTitle": "Shadow Amigurumi, El Örgüsü Oyuncak"
     },
     "tails": {
       "name": "Tails Amigurumi",
       "desc": "Sarı beyaz rengi, iri kulakları ve kırmızı ayakkabılarıyla el örgüsü Tails amigurumi.",
-      "price": "950 ₺",
+      "price": "1.150 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 16 cm oturur pozisyon.",
       "seoTitle": "Tails Amigurumi, El Örgüsü Oyuncak"
     },
     "lolSurpriseDoll": {
       "name": "LoL Bebek Amigurumi",
-      "desc": "Renkli saçları ve tek boynuzuyla, boynuz dahil yaklaşık 50 cm boyunda el örgüsü LoL bebek amigurumi.",
-      "price": "990 ₺",
+      "desc": "Renkli saçları ve tek boynuzuyla el örgüsü LoL bebek amigurumi.",
+      "price": "1.190 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Ayakta, boynuz dahil yaklaşık 50 cm.",
-      "seoTitle": "LoL Bebek Amigurumi 50 cm"
+      "seoTitle": "LoL Bebek Amigurumi, El Örgüsü"
     },
     "crossbodyPaperBag": {
       "name": "Çapraz Askılı Kağıt İp Çanta",
       "desc": "Hardal sarısı kağıt ipten, kapaklı ve uzun askılı el örgüsü çapraz çanta. Yazlık kombinler için el emeği.",
-      "price": "1.290 ₺",
+      "price": "1.590 ₺",
       "careWash": "Nemli bezle silin; yıkamayın.",
-      "careSize": "Yaklaşık 22 × 18 cm gövde.",
       "seoTitle": "Kağıt İp Çapraz Çanta, El Örgüsü"
     },
     "lavenderClutch": {
       "name": "Eflatun Kağıt İp Kol Çantası",
       "desc": "Eflatun kağıt ipten, motifli kapaklı el örgüsü kol çantası.",
-      "price": "1.150 ₺",
+      "price": "1.450 ₺",
       "careWash": "Nemli bezle silin; yıkamayın.",
-      "careSize": "Yaklaşık 20 × 14 cm.",
       "seoTitle": "Eflatun Kağıt İp Kol Çantası"
     },
     "nostalgicPhoneBlue": {
       "name": "Nostaljik Mavi Telefon",
       "desc": "Ahizeli, tuşlu eski ev telefonu görünümünde mavi el örgüsü dekoratif telefon. Raf ve oda dekoru için.",
-      "price": "590 ₺",
+      "price": "790 ₺",
       "careWash": "Kuru bezle temizleyin.",
-      "careSize": "Yaklaşık 18 cm yükseklik.",
       "seoTitle": "Örgü Nostaljik Telefon Mavi"
     },
     "nostalgicPhonePink": {
       "name": "Nostaljik Pembe Telefon",
       "desc": "Ahizeli, tuşlu eski ev telefonu görünümünde pembe el örgüsü dekoratif telefon. Raf ve oda dekoru için.",
-      "price": "590 ₺",
+      "price": "790 ₺",
       "careWash": "Kuru bezle temizleyin.",
-      "careSize": "Yaklaşık 18 cm yükseklik.",
       "seoTitle": "Örgü Nostaljik Telefon Pembe"
     },
     "nostalgicPhoneOrange": {
       "name": "Nostaljik Turuncu Telefon",
       "desc": "Ahizeli, tuşlu eski ev telefonu görünümünde turuncu el örgüsü dekoratif telefon. Raf ve oda dekoru için.",
-      "price": "590 ₺",
+      "price": "790 ₺",
       "careWash": "Kuru bezle temizleyin.",
-      "careSize": "Yaklaşık 18 cm yükseklik.",
       "seoTitle": "Örgü Nostaljik Telefon Turuncu"
     },
     "fruitSet": {
       "name": "Meyve Seti Amigurumi",
       "desc": "Elma, armut, kiraz ve portakal gibi el örgüsü amigurumi meyveler. Set içeriğini bize sorun.",
-      "price": "750 ₺",
+      "price": "950 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Parça başına yaklaşık 8–12 cm.",
       "seoTitle": "Amigurumi Meyve Seti Örgü Oyuncak"
     },
     "vegetableSet": {
       "name": "Sebze Seti Amigurumi",
       "desc": "Patlıcan, domates, balkabağı ve lahana gibi el örgüsü amigurumi sebzeler. Set içeriğini bize sorun.",
-      "price": "690 ₺",
+      "price": "890 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Parça başına yaklaşık 8–14 cm.",
       "seoTitle": "Amigurumi Sebze Seti Örgü Oyuncak"
     },
     "trexDinosaur": {
       "name": "T-Rex Dinozor Amigurumi",
       "desc": "Turuncu gövdesi ve iri gözleriyle el örgüsü T-Rex dinozor amigurumi.",
-      "price": "950 ₺",
+      "price": "1.290 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 20 cm oturur pozisyon.",
       "seoTitle": "T-Rex Dinozor Amigurumi, El Örgüsü"
     }
   },
@@ -285,6 +257,7 @@
     "waMessage": "Merhaba, {name} için sipariş vermek istiyorum. {url}",
     "waGift": "Hediye paketi de istiyorum.",
     "size": "Boyut",
+    "sizeAsk": "Ölçüsünü bize sorun.",
     "washing": "Bakım",
     "material": "Malzeme",
     "paper": "Kağıt ip",
@@ -298,43 +271,6 @@
     "similarTitle": "Bunlara da bakın",
     "metaSuffix": "Instagram veya WhatsApp'tan sipariş verin.",
     "independent": "Bağımsız bir atölyede elde örülür. Karakterin hak sahibi markayla resmi bir bağlantısı yoktur."
-  },
-  "reviews": {
-    "eyebrow": "Mutlu Eller",
-    "title": "Alıcılarımız Ne Diyor?",
-    "dots": "Yorum slaytları",
-    "verified": "Instagram'dan doğrulanmış alıcı",
-    "dotAria": "Yorum {n}",
-    "r1": {
-      "quote": "Kızım Elsa figürünü her gece kucuğuna basıyor. Dokusu gerçekten farklı — mağaza oyuncağı gibi değil, sıcak ve yumuşak.",
-      "name": "Elif K.",
-      "city": "İstanbul",
-      "product": "Elsa Amigurumi"
-    },
-    "r2": {
-      "quote": "Kuromi'nin pembe-siyah detayları görsellerde bile belli oluyor. Instagram siparişine rağmen butik hissi verdi.",
-      "name": "Mert A.",
-      "city": "Ankara",
-      "product": "Kuromi Amigurumi"
-    },
-    "r3": {
-      "quote": "Wednesday figürünün saç örgüsü ve ifadesi harika. Koleksiyon parçası olarak vitrinde duruyor.",
-      "name": "Zeynep D.",
-      "city": "İzmir",
-      "product": "Wednesday Amigurumi"
-    },
-    "r4": {
-      "quote": "Oğlum 3 yaşında; Olaf'ın yumuşak dokusu ve güvenli göz detayı için tercih ettik. Tam istediğimiz gibiydi.",
-      "name": "Ayşe T.",
-      "city": "Bursa",
-      "product": "Olaf Amigurumi"
-    },
-    "r5": {
-      "quote": "Maui figürünün işçiliği mükemmel. Hediye notu da çok tatlıydı, teşekkürler İrem Hanım.",
-      "name": "Can Y.",
-      "city": "Antalya",
-      "product": "Maui Amigurumi"
-    }
   },
   "process": {
     "title": "Bir figür nasıl ortaya çıkıyor?",

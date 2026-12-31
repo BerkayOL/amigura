@@ -47,198 +47,170 @@
     "barbie": {
       "name": "Barbie Amigurumi",
       "desc": "Crocheted Barbie doll with a pink outfit, white cowboy hat and curly blonde hair.",
-      "price": "₺1,150",
-      "careWash": "Cold wash (30°C), mild detergent.",
-      "careSize": "Approx. 20 cm sitting."
+      "price": "₺1,450",
+      "careWash": "Cold wash (30°C), mild detergent."
     },
     "elsa": {
       "name": "Elsa Amigurumi",
       "desc": "Crocheted Elsa doll with a blue dress, cape, crown and long braided hair.",
-      "price": "₺1,190",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 19 cm sitting."
+      "price": "₺1,490",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "olaf": {
       "name": "Olaf Amigurumi",
-      "desc": "Crocheted Olaf with a carrot nose, twig arms and a blue scarf, about 30 cm tall.",
-      "price": "₺890",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 30 cm."
+      "desc": "Crocheted Olaf with a carrot nose, twig arms and a blue scarf.",
+      "price": "₺1,090",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "moana": {
       "name": "Moana Amigurumi",
       "desc": "Crocheted Moana doll with a flower crown, wavy hair and her oar.",
-      "price": "₺950",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 18 cm sitting."
+      "price": "₺1,150",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "maui": {
       "name": "Maui Amigurumi",
       "desc": "Crocheted Maui figure with long hair, stitched tattoos and his hook.",
-      "price": "₺1,150",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 20 cm sitting."
+      "price": "₺1,450",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "harryPotter": {
       "name": "Harry Potter Amigurumi",
       "desc": "Crocheted Harry Potter doll with round glasses, black robe, hat and striped scarf.",
-      "price": "₺990",
-      "careWash": "Cold wash (30°C), mild detergent.",
-      "careSize": "Approx. 18 cm in a seated pose."
+      "price": "₺1,190",
+      "careWash": "Cold wash (30°C), mild detergent."
     },
     "hermione": {
       "name": "Hermione Granger Amigurumi",
       "desc": "Crocheted Hermione Granger doll with curly brown hair, robe and striped scarf.",
-      "price": "₺990",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm in a seated pose."
+      "price": "₺1,190",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "malefiz": {
       "name": "Maleficent Amigurumi",
       "desc": "Crocheted Maleficent doll with a horned headpiece, long black dress and staff.",
-      "price": "₺1,290",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 19 cm tall (including headpiece)."
+      "price": "₺1,590",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "ronald": {
       "name": "Ron Weasley Amigurumi",
       "desc": "Crocheted Ron Weasley doll with ginger hair, black robe and striped scarf.",
-      "price": "₺890",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm in a seated pose."
+      "price": "₺1,090",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "wednesday": {
       "name": "Wednesday Amigurumi",
       "desc": "Crocheted Wednesday Addams doll with a black tulle dress and long black hair.",
-      "price": "₺990",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 18 cm sitting."
+      "price": "₺1,190",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "thing": {
       "name": "Thing Amigurumi",
       "desc": "Crocheted Thing, Wednesday's helping hand, with stitched scars.",
-      "price": "₺690",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 12 cm."
+      "price": "₺850",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "pugsleyAddams": {
       "name": "Pugsley Addams Amigurumi",
       "desc": "Crocheted Pugsley Addams doll with a black and white striped jumper and black trousers.",
-      "price": "₺890",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm sitting."
+      "price": "₺1,090",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "enidSinclair": {
       "name": "Enid Sinclair Amigurumi",
       "desc": "Crocheted Enid Sinclair doll with pink hair, a cream dress and boots.",
-      "price": "₺950",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 18 cm sitting."
+      "price": "₺1,150",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "kuromi": {
       "name": "Kuromi Amigurumi",
       "desc": "Crocheted Kuromi with a black hood, lilac details and a tail.",
-      "price": "₺890",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 16 cm sitting."
+      "price": "₺1,090",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "myMelody": {
       "name": "My Melody Amigurumi",
       "desc": "Crocheted My Melody with a pink hood and long ears.",
-      "price": "₺890",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 16 cm sitting."
+      "price": "₺1,090",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "sonicBlue": {
       "name": "Sonic Amigurumi",
       "desc": "Crocheted Sonic with blue spikes, white gloves and red shoes.",
-      "price": "₺850",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm sitting."
+      "price": "₺1,050",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "sonicRed": {
       "name": "Knuckles Amigurumi",
       "desc": "Crocheted Knuckles in red, with big white gloves and colourful shoes.",
-      "price": "₺850",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm sitting."
+      "price": "₺1,050",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "sonicBlack": {
       "name": "Shadow Amigurumi",
       "desc": "Crocheted Shadow with black and red spikes and white gloves.",
-      "price": "₺850",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm sitting."
+      "price": "₺1,050",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "tails": {
       "name": "Tails Amigurumi",
       "desc": "Crocheted Tails in yellow and white, with big ears and red shoes.",
-      "price": "₺950",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 16 cm sitting."
+      "price": "₺1,150",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "lolSurpriseDoll": {
       "name": "LOL Surprise Doll Amigurumi",
-      "desc": "Crocheted LOL doll with colourful hair and a unicorn horn, about 50 cm tall including the horn.",
-      "price": "₺990",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 50 cm standing, including the horn."
+      "desc": "Crocheted LOL doll with colourful hair and a unicorn horn.",
+      "price": "₺1,190",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "crossbodyPaperBag": {
       "name": "Crossbody Paper Rope Bag",
       "desc": "Crossbody bag crocheted from mustard paper yarn, with a flap and a long strap.",
-      "price": "₺1,290",
-      "careWash": "Spot clean with a damp cloth; do not machine wash.",
-      "careSize": "Approx. 22 x 18 cm body."
+      "price": "₺1,590",
+      "careWash": "Spot clean with a damp cloth; do not machine wash."
     },
     "lavenderClutch": {
       "name": "Lavender Paper Rope Clutch",
       "desc": "Shoulder bag crocheted from lavender paper yarn, with a scalloped flap.",
-      "price": "₺1,150",
-      "careWash": "Spot clean with a damp cloth; do not machine wash.",
-      "careSize": "Approx. 20 x 14 cm."
+      "price": "₺1,450",
+      "careWash": "Spot clean with a damp cloth; do not machine wash."
     },
     "nostalgicPhoneBlue": {
       "name": "Nostalgic Blue Cord Phone",
       "desc": "Decorative blue crocheted phone, shaped like an old home telephone with handset and keypad.",
-      "price": "₺590",
-      "careWash": "Clean with a dry cloth.",
-      "careSize": "Approx. 18 cm tall."
+      "price": "₺790",
+      "careWash": "Clean with a dry cloth."
     },
     "nostalgicPhonePink": {
       "name": "Nostalgic Pink Cord Phone",
       "desc": "Decorative pink crocheted phone, shaped like an old home telephone with handset and keypad.",
-      "price": "₺590",
-      "careWash": "Clean with a dry cloth.",
-      "careSize": "Approx. 18 cm tall."
+      "price": "₺790",
+      "careWash": "Clean with a dry cloth."
     },
     "nostalgicPhoneOrange": {
       "name": "Nostalgic Orange Cord Phone",
       "desc": "Decorative orange crocheted phone, shaped like an old home telephone with handset and keypad.",
-      "price": "₺590",
-      "careWash": "Clean with a dry cloth.",
-      "careSize": "Approx. 18 cm tall."
+      "price": "₺790",
+      "careWash": "Clean with a dry cloth."
     },
     "fruitSet": {
       "name": "Fruit Set Amigurumi",
       "desc": "Crocheted fruit such as apples, pears, cherries and oranges. Ask us what the set includes.",
-      "price": "₺750",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 8-12 cm per piece."
+      "price": "₺950",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "vegetableSet": {
       "name": "Vegetable Set Amigurumi",
       "desc": "Crocheted vegetables such as aubergine, tomato and pumpkin. Ask us what the set includes.",
-      "price": "₺690",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 8-14 cm per piece."
+      "price": "₺890",
+      "careWash": "Cold wash, lay flat to dry."
     },
     "trexDinosaur": {
       "name": "T-Rex Dinosaur Amigurumi",
       "desc": "Crocheted T-Rex dinosaur with an orange body and big eyes.",
-      "price": "₺950",
-      "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 20 cm sitting."
+      "price": "₺1,290",
+      "careWash": "Cold wash, lay flat to dry."
     }
   },
   "pdp": {
@@ -257,6 +229,7 @@
     "waMessage": "Hello, I would like to order {name}. {url}",
     "waGift": "I would also like gift wrapping.",
     "size": "Size",
+    "sizeAsk": "Ask us for the size.",
     "washing": "Care",
     "material": "Material",
     "paper": "Paper yarn",
@@ -270,43 +243,6 @@
     "similarTitle": "You may also like",
     "metaSuffix": "Order on Instagram or WhatsApp.",
     "independent": "Crocheted by hand in an independent workshop, with no official connection to the brand that owns the character."
-  },
-  "reviews": {
-    "eyebrow": "Happy Hands",
-    "title": "What Our Buyers Say",
-    "dots": "Review slides",
-    "verified": "Verified Instagram buyer",
-    "dotAria": "Review {n}",
-    "r1": {
-      "quote": "My daughter hugs her Elsa figure every night. The texture is so different from store toys - warm and soft.",
-      "name": "Elif K.",
-      "city": "Istanbul",
-      "product": "Elsa Amigurumi"
-    },
-    "r2": {
-      "quote": "Kuromi's pink-black details are stunning even in photos. Felt boutique despite ordering on Instagram.",
-      "name": "Mert A.",
-      "city": "Ankara",
-      "product": "Kuromi Amigurumi"
-    },
-    "r3": {
-      "quote": "Wednesday's braids and expression are wonderful. It sits proudly in our display cabinet.",
-      "name": "Zeynep D.",
-      "city": "Izmir",
-      "product": "Wednesday Amigurumi"
-    },
-    "r4": {
-      "quote": "We chose Olaf for our 3-year-old - soft touch and safe embroidered eyes. Exactly what we hoped for.",
-      "name": "Ayse T.",
-      "city": "Bursa",
-      "product": "Olaf Amigurumi"
-    },
-    "r5": {
-      "quote": "Maui's craftsmanship is excellent. Lovely gift note too - thank you Irem.",
-      "name": "Can Y.",
-      "city": "Antalya",
-      "product": "Maui Amigurumi"
-    }
   },
   "process": {
     "title": "How is a figure made?",

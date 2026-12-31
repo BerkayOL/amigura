@@ -183,12 +183,12 @@ function filters() {
  * characters here. Phones show only the ones marked `small`.
  */
 const LINEUP = [
-  { slug: "fruitSet", src: "/assets/img/meyve-armut.webp", size: [671, 542], small: true },
+  { slug: "fruitSet", src: "/assets/img/meyve-armut.webp", size: [661, 536], small: true },
   { slug: "nostalgicPhonePink" },
-  { slug: "vegetableSet", src: "/assets/img/sebze-balkabagi.webp", size: [461, 463], small: true },
+  { slug: "vegetableSet", src: "/assets/img/sebze-balkabagi.webp", size: [452, 454], small: true },
   { slug: "nostalgicPhoneBlue", small: true },
   { slug: "trexDinosaur", small: true },
-  { slug: "fruitSet", src: "/assets/img/meyve-kiraz.webp", size: [402, 457] },
+  { slug: "fruitSet", src: "/assets/img/meyve-kiraz.webp", size: [394, 446] },
   { slug: "nostalgicPhoneOrange" },
 ];
 
@@ -311,7 +311,7 @@ function productPage(p) {
         </div>
         <button type="button" class="share" id="share" hidden>${icon('<path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v8h14v-8"/>')}<span id="shareText" role="status" ${text("pdp.share")}</span></button>
         <dl class="facts">
-          ${fact("size", base + ".careSize")}
+          ${fact("size", "pdp.sizeAsk")}
           ${p.material === "paper" ? fact("material", "pdp.paper") + "\n          " : ""}${fact("washing", base + ".careWash")}
         </dl>${p.character ? `
         <p class="product__note" ${text("pdp.independent")}</p>` : ""}

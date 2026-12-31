@@ -43,7 +43,6 @@
     brandEmail: "calanguirem@gmail.com",
     brandEmailParts: ["calanguirem", "gmail", "com"],
     instagramUrl: INSTAGRAM_PROFILE,
-    etsyUrl: "https://www.etsy.com/shop/amigura",
     siteOrigin: "https://www.amigurumirem.com.tr",
     instagramLinks: instagramLinks,
 
@@ -114,23 +113,6 @@
     if (address) global.location.href = "mailto:" + address;
   }
 
-  function initContactLinks() {
-    if (!global.document) return;
-    var tel = getBrandPhoneTel();
-    var display = Config.brandPhoneDisplay || tel;
-    var wa = buildWhatsappLink();
-    global.document.querySelectorAll("[data-contact-phone]").forEach(function (el) {
-      if (!(el instanceof HTMLAnchorElement) || !tel) return;
-      el.href = "tel:" + tel;
-      if (el.hasAttribute("data-contact-phone-display")) {
-        el.textContent = display;
-      }
-    });
-    global.document.querySelectorAll("[data-contact-whatsapp]").forEach(function (el) {
-      if (el instanceof HTMLAnchorElement) el.href = wa;
-    });
-  }
-
   if (global.document) global.document.addEventListener("click", onEmailLinkClick, true);
 
   global.Amigura = global.Amigura || {};
@@ -140,5 +122,4 @@
   global.Amigura.Config.applyAnalyticsConsent = applyAnalyticsConsent;
   global.Amigura.Config.getBrandPhoneTel = getBrandPhoneTel;
   global.Amigura.Config.buildWhatsappLink = buildWhatsappLink;
-  global.Amigura.Config.initContactLinks = initContactLinks;
 })(typeof window !== "undefined" ? window : globalThis);

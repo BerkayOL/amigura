@@ -15,8 +15,11 @@
     tesekkur: { title: "meta.thanksTitle", desc: "meta.thanksDesc" },
     kvkk: { title: "meta.kvkkTitle", desc: "meta.kvkkDesc" },
     iade: { title: "meta.iadeTitle", desc: "meta.iadeDesc" },
-    product: { title: "meta.productTitle", desc: "meta.productDesc" },
   };
+
+  // The Turkish title and description are written into the page by the build.
+  const PAGE_TITLE = document.title;
+  const PAGE_DESC = (document.querySelector('meta[name="description"]') || {}).content || "";
 
   let currentLang = DEFAULT_LANG;
   let applying = false;
@@ -26,7 +29,11 @@
 
   /** Turkish unless the visitor chose English with the language switch. */
   function resolveInitialLang() {
-    return localStorage.getItem(STORAGE_KEY) === "en" ? "en" : DEFAULT_LANG;
+    try {
+      return localStorage.getItem(STORAGE_KEY) === "en" ? "en" : DEFAULT_LANG;
+    } catch {
+      return DEFAULT_LANG;
+    }
   }
 
   function localeUrl(lang) {
@@ -110,23 +117,13 @@
 
   function applyPageMeta() {
     const page = document.body && document.body.dataset.page;
-    // A loaded product sets its own title and description (product-page.js).
-    if (page === "product" && document.body.dataset.productId) return;
+    // Product pages set their own title and description (product-page.js).
     const meta = PAGE_META[page];
-    if (!meta) return;
-    if (meta.title) document.title = t(meta.title);
-    if (meta.desc) {
-      const desc = document.querySelector('meta[name="description"]');
-      if (desc) desc.setAttribute("content", t(meta.desc));
-    }
-    const ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle && meta.title) ogTitle.setAttribute("content", t(meta.title));
-    const ogDesc = document.querySelector('meta[property="og:description"]');
-    if (ogDesc && meta.desc) ogDesc.setAttribute("content", t(meta.desc));
-    const ogLocale = document.querySelector('meta[property="og:locale"]');
-    if (ogLocale) {
-      ogLocale.setAttribute("content", currentLang === "en" ? "en_US" : "tr_TR");
-    }
+    const desc = document.querySelector('meta[name="description"]');
+    if (!meta || !desc) return;
+    const turkish = currentLang === DEFAULT_LANG;
+    document.title = turkish ? PAGE_TITLE : t(meta.title);
+    desc.setAttribute("content", turkish ? PAGE_DESC : t(meta.desc));
   }
 
   /**
@@ -211,6 +208,13 @@
     return tpl.innerHTML;
   }
 
+  function markLanguage() {
+    document.documentElement.lang = currentLang;
+    document.querySelectorAll(".lang__btn").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang") === currentLang));
+    });
+  }
+
   function apply(root) {
     const scope = root || document;
     scope.querySelectorAll("[data-i18n]").forEach(function (el) {
@@ -231,19 +235,9 @@
       const key = el.getAttribute("data-i18n-aria");
       if (key) el.setAttribute("aria-label", t(key));
     });
-    scope.querySelectorAll("[data-i18n-title]").forEach(function (el) {
-      const key = el.getAttribute("data-i18n-title");
-      if (key) el.setAttribute("title", t(key));
-    });
     scope.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
       const key = el.getAttribute("data-i18n-alt");
       if (key && el instanceof HTMLImageElement) el.alt = t(key);
-    });
-    scope.querySelectorAll(".lang-switch__btn").forEach(function (btn) {
-      if (!(btn instanceof HTMLButtonElement)) return;
-      const lang = btn.getAttribute("data-lang");
-      btn.classList.toggle("is-active", lang === currentLang);
-      btn.setAttribute("aria-pressed", String(lang === currentLang));
     });
     if (!root || root === document) applyPageMeta();
   }
@@ -253,9 +247,12 @@
     applying = true;
     loadLocaleScript(lang).then(function () {
       currentLang = lang;
-      localStorage.setItem(STORAGE_KEY, lang);
-      document.documentElement.lang = lang;
-      document.documentElement.setAttribute("data-lang", lang);
+      try {
+        localStorage.setItem(STORAGE_KEY, lang);
+      } catch {
+        // Private mode: the choice lasts until the page is closed.
+      }
+      markLanguage();
       apply(document);
       document.dispatchEvent(
         new CustomEvent("amigura:langchange", { bubbles: true, detail: { lang: lang } })
@@ -268,8 +265,10 @@
     if (!readyPromise) {
       currentLang = resolveInitialLang();
       readyPromise = loadLocaleScript(currentLang).then(function () {
-        document.documentElement.lang = currentLang;
-        document.documentElement.setAttribute("data-lang", currentLang);
+        // The HTML is already Turkish (scripts/build-pages.mjs).
+        if (currentLang === DEFAULT_LANG) return;
+        markLanguage();
+        apply(document);
       });
     }
     return readyPromise;

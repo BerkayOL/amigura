@@ -1,163 +1,159 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.amigurumirem.com.tr/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.amigurumirem.com.tr/ozel-siparis</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=1</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/dinozor-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/dinozor-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/dinozor-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/dinozor-amigurumi-3.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=2</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/nostaljik-telefon-pembe</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/nostaljik-telefon-pembe-1.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=3</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/kagit-ip-capraz-canta</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/kagit-ip-capraz-canta-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/kagit-ip-capraz-canta-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/kagit-ip-capraz-canta-3.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=4</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/amigurumi-meyve-seti</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/amigurumi-meyve-seti-1.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=5</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/nostaljik-telefon-mavi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/nostaljik-telefon-mavi-1.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=6</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/kagit-ip-kol-cantasi-eflatun</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/kagit-ip-kol-cantasi-eflatun-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/kagit-ip-kol-cantasi-eflatun-2.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=7</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/amigurumi-sebze-seti</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/amigurumi-sebze-seti-1.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=8</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/nostaljik-telefon-turuncu</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/nostaljik-telefon-turuncu-1.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=9</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/barbie-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/barbie-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/barbie-amigurumi-2.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=10</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/elsa-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/elsa-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/elsa-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/elsa-amigurumi-3.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=11</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/olaf-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/olaf-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/olaf-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/olaf-amigurumi-3.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=12</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/moana-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/moana-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/moana-amigurumi-2.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=13</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/maui-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/maui-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/maui-amigurumi-2.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=14</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/harry-potter-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/harry-potter-amigurumi-1.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=15</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/hermione-granger-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/hermione-granger-amigurumi-1.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=16</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/malefiz-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/malefiz-amigurumi-1.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=17</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/ron-weasley-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/ron-weasley-amigurumi-1.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=18</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/wednesday-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/wednesday-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/wednesday-amigurumi-2.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=19</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/thing-el-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/thing-el-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/thing-el-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/thing-el-amigurumi-3.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=20</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/pugsley-addams-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/pugsley-addams-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/pugsley-addams-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/pugsley-addams-amigurumi-3.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=21</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/enid-sinclair-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/enid-sinclair-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/enid-sinclair-amigurumi-2.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=22</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/kuromi-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/kuromi-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/kuromi-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/kuromi-amigurumi-3.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=23</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/my-melody-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/my-melody-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/my-melody-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/my-melody-amigurumi-3.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=24</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/sonic-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/sonic-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/sonic-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/sonic-amigurumi-3.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=25</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/knuckles-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/knuckles-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/knuckles-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/knuckles-amigurumi-3.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=26</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/shadow-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/shadow-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/shadow-amigurumi-2.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=27</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/tails-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/tails-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/tails-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/tails-amigurumi-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/tails-amigurumi-4.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.amigurumirem.com.tr/urun?id=28</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://www.amigurumirem.com.tr/urun/lol-bebek-amigurumi</loc>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/lol-bebek-amigurumi-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/lol-bebek-amigurumi-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.amigurumirem.com.tr/assets/img/lol-bebek-amigurumi-3.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.amigurumirem.com.tr/kvkk-gizlilik</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://www.amigurumirem.com.tr/iade-sartlari</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
   </url>
 </urlset>

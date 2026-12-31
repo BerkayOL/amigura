@@ -1,456 +1,166 @@
 /**
- * Amigura — Theme, home sections, products orchestration
+ * Amigurumirem - Shared by every page: theme, menu, language, cookie notice.
+ * The page itself is finished HTML (scripts/build-pages.mjs); this only adds behaviour.
  */
-(function () {
+(function (global) {
   "use strict";
 
-  const STORAGE_KEY = "amigura-theme";
-  const THEME_LIGHT = "light";
-  const THEME_DARK = "dark";
+  var THEME_KEY = "amigura-theme";
+  var CONSENT_KEY = "amigura-consent";
+  var THEME_COLORS = { light: "#9ed8c0", dark: "#1f4d42" };
 
-  const root = document.documentElement;
-  const body = document.body;
+  var root = document.documentElement;
+  var header = document.getElementById("siteHeader");
+  var nav = document.getElementById("siteNav");
+  var navToggle = document.getElementById("navToggle");
+  var main = document.getElementById("main");
+  var cookieRoot = document.getElementById("cookieRoot");
+  var systemDark = global.matchMedia("(prefers-color-scheme: dark)");
+  var menuLayout = global.matchMedia("(max-width: 899px)");
 
-  const Utils = function () {
-    return window.Irem && window.Irem.Utils;
-  };
-
-  function t(key, vars) {
-    const u = Utils();
-    return u ? u.t(key, vars) : key;
+  function t(key) {
+    return global.Irem.I18n.t(key);
   }
 
-  function escapeHtml(str) {
-    const u = Utils();
-    return u ? u.escapeHtml(str) : String(str);
+  function load(key) {
+    try {
+      return localStorage.getItem(key);
+    } catch {
+      return null;
+    }
   }
 
-  function getConfig() {
-    return window.Amigura && window.Amigura.Config;
+  function save(key, value) {
+    try {
+      localStorage.setItem(key, value);
+    } catch {
+      // Private mode: the choice lasts until the page is closed.
+    }
   }
 
-  /** @type {ReturnType<typeof cacheElements>} */
-  let els = null;
-
-  let initialized = false;
-  let globalHandlersBound = false;
-  /** @type {MediaQueryList | null} */
-  let mqDark = null;
-  /** @type {MediaQueryList | null} */
-  let mqDesktop = null;
-
-  function cacheElements() {
-    return {
-      toggle: document.querySelector(".theme-toggle"),
-      productContainer: document.getElementById("product-container"),
-      siteHeader: document.getElementById("siteHeader"),
-      navToggle: document.getElementById("navToggle"),
-      siteNav: document.getElementById("siteNav"),
-      navBackdrop: document.getElementById("navBackdrop"),
-      main: document.getElementById("main"),
-      modalRoot: document.getElementById("irem-modal-root"),
-      cookieRoot: document.getElementById("irem-cookie-root"),
-    };
-  }
-
-  function refreshElements() {
-    els = cacheElements();
-  }
-
-  function getEls() {
-    if (!els) refreshElements();
-    return els;
-  }
-
-  function initModules() {
-    const deps = {
-      refreshElements: refreshElements,
-      getEls: getEls,
-      t: t,
-      escapeHtml: escapeHtml,
-    };
-    if (window.Irem.Nav) window.Irem.Nav.init(deps);
-    if (window.Irem.Modal) window.Irem.Modal.init(deps);
-    if (window.Irem.Cookie) window.Irem.Cookie.init(deps);
-  }
-
-  function updateThemeColorMeta(theme) {
-    const color = theme === THEME_DARK ? "#141820" : "#f8f6f3";
-    document.querySelectorAll('meta[name="theme-color"]').forEach(function (meta) {
-      meta.setAttribute("content", color);
-    });
-  }
-
+  // ---- theme
   function applyTheme(theme) {
-    const isDark = theme === THEME_DARK;
+    var dark = theme === "dark";
     root.setAttribute("data-theme", theme);
-    updateThemeColorMeta(theme);
-    refreshElements();
-
-    document.querySelectorAll(".theme-toggle").forEach(function (toggle) {
-      if (!(toggle instanceof HTMLButtonElement)) return;
-      toggle.setAttribute("aria-pressed", String(isDark));
-      toggle.setAttribute("aria-label", isDark ? t("theme.toLight") : t("theme.toDark"));
-      const label = toggle.querySelector(".theme-toggle__label");
-      if (label) label.textContent = isDark ? t("theme.dark") : t("theme.light");
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", THEME_COLORS[theme]);
+    document.querySelectorAll(".theme-toggle").forEach(function (button) {
+      button.setAttribute("aria-pressed", String(dark));
+      button.setAttribute("aria-label", t(dark ? "theme.toLight" : "theme.toDark"));
     });
   }
 
-  function getPreferredTheme() {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored === THEME_LIGHT || stored === THEME_DARK) return stored;
-    return window.matchMedia("(prefers-color-scheme: dark)").matches ? THEME_DARK : THEME_LIGHT;
+  function currentTheme() {
+    return root.getAttribute("data-theme") === "dark" ? "dark" : "light";
   }
 
-  function onThemeToggleClick() {
-    const current = root.getAttribute("data-theme") || THEME_LIGHT;
-    const next = current === THEME_DARK ? THEME_LIGHT : THEME_DARK;
-    localStorage.setItem(STORAGE_KEY, next);
+  function toggleTheme() {
+    var next = currentTheme() === "dark" ? "light" : "dark";
+    save(THEME_KEY, next);
     applyTheme(next);
   }
 
-  function onSystemThemeChange(e) {
-    if (!localStorage.getItem(STORAGE_KEY)) {
-      applyTheme(e.matches ? THEME_DARK : THEME_LIGHT);
-    }
+  // ---- menu (a panel under the header on small screens)
+  function isMenuOpen() {
+    return header.classList.contains("is-open");
   }
 
-  function onDesktopBreakpoint(e) {
-    if (e.matches && window.Irem.Nav) window.Irem.Nav.setNavOpen(false);
+  function setMenu(open) {
+    header.classList.toggle("is-open", open);
+    root.classList.toggle("has-open-menu", open);
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.setAttribute("aria-label", t(open ? "nav.closeMenu" : "nav.openMenu"));
+    nav.inert = menuLayout.matches && !open;
+    main.inert = open;
   }
 
-  function renderProducts() {
-    refreshElements();
-    if (!els.productContainer || !window.Irem.ProductCard) return;
-    window.Irem.ProductCard.renderInto(els.productContainer);
+  function onKeydown(e) {
+    if (e.key !== "Escape" || !isMenuOpen()) return;
+    setMenu(false);
+    navToggle.focus();
   }
 
-  function onLangChange() {
-    refreshElements();
-    if (window.Irem.I18n) window.Irem.I18n.apply(document);
-    applyTheme(root.getAttribute("data-theme") === THEME_DARK ? THEME_DARK : THEME_LIGHT);
-
-    const soundToggle = document.getElementById("soundToggle");
-    if (soundToggle) {
-      const on = soundToggle.classList.contains("is-sound-on");
-      soundToggle.setAttribute("aria-label", t(on ? "sound.on" : "sound.off"));
-      soundToggle.setAttribute("title", t(on ? "sound.on" : "sound.off"));
-    }
-
-    if (els.productContainer && window.Irem.ProductCard) {
-      window.Irem.ProductCard.updateTextsInPlace(els.productContainer);
-    }
-    const closeBtn = document.querySelector(".modal-panel__close");
-    if (closeBtn) closeBtn.setAttribute("aria-label", t("modal.close"));
-    if (window.Irem.Cookie) window.Irem.Cookie.ensureCookieBanner();
-  }
-
-  function buildWhatsappLink() {
-    const cfg = getConfig();
-    if (cfg && typeof cfg.buildWhatsappLink === "function") return cfg.buildWhatsappLink();
-    const parts = cfg && cfg.whatsappParts ? cfg.whatsappParts : null;
-    const digits = parts && parts.length ? parts.join("") : "";
-    return digits ? "https://wa.me/" + digits : "https://wa.me/";
-  }
-
-  function initProcessTimeline() {
-    const track = document.getElementById("process-timeline");
-    if (!track) return;
-    const steps = track.querySelectorAll("[data-process-step]");
-    const lineFill = document.getElementById("process-line-fill");
-    const stepCount = steps.length;
-    if (!stepCount) return;
-
-    function setLineProgress() {
-      let visible = 0;
-      for (let i = 0; i < steps.length; i++) {
-        if (steps[i].classList.contains("is-visible")) visible++;
-      }
-      const pct = Math.round((visible / stepCount) * 100);
-      if (lineFill instanceof HTMLElement) {
-        lineFill.style.setProperty("--line-progress", pct + "%");
-      }
-      if (visible >= stepCount) track.classList.add("is-complete");
-    }
-
-    function revealAll() {
-      track.classList.add("is-complete");
-      for (let i = 0; i < steps.length; i++) steps[i].classList.add("is-visible");
-      if (lineFill instanceof HTMLElement) lineFill.style.setProperty("--line-progress", "100%");
-    }
-
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      revealAll();
+  // ---- cookie notice
+  function showCookieNotice() {
+    var choice = load(CONSENT_KEY);
+    if (choice === "all" || choice === "essential") {
+      global.Amigura.Config.applyAnalyticsConsent(choice === "all");
       return;
     }
-    if (!("IntersectionObserver" in window)) {
-      revealAll();
-      return;
-    }
-
-    const observer = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        });
-        setLineProgress();
-      },
-      { root: null, rootMargin: "0px 0px -6% 0px", threshold: 0.25 }
-    );
-
-    for (let j = 0; j < steps.length; j++) observer.observe(steps[j]);
-
-    requestAnimationFrame(function () {
-      const vh = window.innerHeight || document.documentElement.clientHeight;
-      for (let k = 0; k < steps.length; k++) {
-        const rect = steps[k].getBoundingClientRect();
-        if (rect.top < vh * 0.88 && rect.bottom > 0) {
-          steps[k].classList.add("is-visible");
-          observer.unobserve(steps[k]);
-        }
-      }
-      setLineProgress();
-    });
+    cookieRoot.innerHTML =
+      '<section class="cookie" aria-labelledby="cookieTitle">' +
+      '<h2 id="cookieTitle" class="visually-hidden" data-i18n="cookie.title"></h2>' +
+      '<p><span data-i18n="cookie.text"></span> <a href="/kvkk-gizlilik" data-i18n="cookie.link"></a></p>' +
+      '<div class="cookie__actions">' +
+      '<button type="button" class="btn btn--small btn--line" data-consent="essential" data-i18n="cookie.essential"></button>' +
+      '<button type="button" class="btn btn--small btn--ink" data-consent="all" data-i18n="cookie.accept"></button>' +
+      "</div></section>";
+    global.Irem.I18n.apply(cookieRoot);
+    cookieRoot.hidden = false;
   }
 
-  function ensureStickyConversionBar() {
-    if (document.body.dataset.page !== "home") return;
-    if (document.querySelector(".sticky-convert")) return;
-
-    const bar = document.createElement("div");
-    bar.className = "sticky-convert";
-    bar.innerHTML =
-      '<div class="sticky-convert__inner glass-surface">' +
-      '<a class="sticky-convert__cta btn-primary" href="/ozel-siparis">' +
-      '<span data-i18n="sticky_order">Özel Sipariş</span>' +
-      "</a>" +
-      '<a class="sticky-convert__support" href="' +
-      buildWhatsappLink() +
-      '" target="_blank" rel="noopener noreferrer" data-i18n-aria="sticky_whatsapp" data-i18n-title="sticky_whatsapp" aria-label="WhatsApp Destek" title="WhatsApp Destek">' +
-      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">' +
-      '<path d="M21 11.5a8.5 8.5 0 1 1-4.1-7.3"/>' +
-      '<path d="M22 4 12 14l-3-3"/>' +
-      '</svg><span class="visually-hidden" data-i18n="sticky_whatsapp">WhatsApp Destek</span></a>' +
-      "</div>";
-    document.body.appendChild(bar);
-    if (window.Irem && window.Irem.I18n) window.Irem.I18n.apply(bar);
-
-    const hero = document.getElementById("hero");
-    if (!hero) return;
-
-    if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver(
-        function (entries) {
-          const entry = entries[0];
-          const show = !!entry && entry.isIntersecting === false;
-          document.body.classList.toggle("is-sticky-convert-visible", show);
-        },
-        { root: null, threshold: 0, rootMargin: "-12% 0px 0px 0px" }
-      );
-      io.observe(hero);
-      return;
-    }
-
-    function onScroll() {
-      const rect = hero.getBoundingClientRect();
-      const show = rect.bottom < (window.innerHeight || document.documentElement.clientHeight) * 0.88;
-      document.body.classList.toggle("is-sticky-convert-visible", show);
-    }
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
+  function setConsent(choice) {
+    save(CONSENT_KEY, choice);
+    global.Amigura.Config.applyAnalyticsConsent(choice === "all");
+    cookieRoot.hidden = true;
+    cookieRoot.textContent = "";
   }
 
-  function ensureMainVisible() {
-    if (window.Irem.Nav && window.Irem.Nav.resetNav) {
-      window.Irem.Nav.resetNav();
-    } else {
-      const main = document.getElementById("main");
-      if (main) main.removeAttribute("inert");
-      body.classList.remove("is-modal-open", "is-nav-open");
-      document.documentElement.classList.remove("is-modal-open", "is-nav-open");
-      body.style.overflow = "";
-      body.style.removeProperty("overflow");
-      document.documentElement.style.overflow = "";
-      document.documentElement.style.removeProperty("overflow");
-      const header = document.getElementById("siteHeader");
-      if (header) header.classList.remove("is-nav-open");
-      const backdrop = document.getElementById("navBackdrop");
-      if (backdrop) backdrop.hidden = true;
-    }
-    if (!window.Irem.Nav && window.Irem.Modal && window.Irem.Modal.forceReset) {
-      window.Irem.Modal.forceReset();
-    } else if (window.Irem.Modal && window.Irem.Modal.isActive && window.Irem.Modal.isActive()) {
-      window.Irem.Modal.close();
-    }
-  }
+  // ---- events
+  function onClick(e) {
+    var target = e.target;
 
-  function onDocumentClick(e) {
-    const target = /** @type {HTMLElement} */ (e.target);
-
-    const langBtn = target.closest(".lang-switch__btn");
-    if (langBtn instanceof HTMLButtonElement) {
-      const lang = langBtn.getAttribute("data-lang");
-      if ((lang === "tr" || lang === "en") && window.Irem.I18n) {
-        window.Irem.I18n.setLang(lang);
-      }
+    var langButton = target.closest("[data-lang].lang__btn");
+    if (langButton) {
+      global.Irem.I18n.setLang(langButton.getAttribute("data-lang"));
       return;
     }
-
     if (target.closest(".theme-toggle")) {
-      onThemeToggleClick();
+      toggleTheme();
       return;
     }
-
     if (target.closest("#navToggle")) {
-      refreshElements();
-      const isOpen = els.siteHeader?.classList.contains("is-nav-open");
-      if (window.Irem.Nav) window.Irem.Nav.setNavOpen(!isOpen);
+      setMenu(!isMenuOpen());
       return;
     }
-
-    if (target.closest("#navBackdrop")) {
-      if (window.Irem.Nav) window.Irem.Nav.setNavOpen(false);
+    var consent = target.closest("[data-consent]");
+    if (consent) {
+      setConsent(consent.getAttribute("data-consent"));
       return;
     }
-
-    const navPageLink = target.closest(".glass-nav a[href]");
-    if (navPageLink instanceof HTMLAnchorElement) {
-      if (window.Irem.Nav) window.Irem.Nav.resetNav();
-    }
-
-    if (window.Irem.Cookie && window.Irem.Cookie.handleConsentClick(target)) return;
-    if (window.Irem.Modal && window.Irem.Modal.handleClick(target)) {
-      e.preventDefault();
-      return;
-    }
-
-    const careBtn = target.closest(".product-card__care");
-    if (careBtn instanceof HTMLElement && window.Irem.Products && window.Irem.Modal) {
-      e.preventDefault();
-      const card = careBtn.closest(".product-card");
-      const id = card?.getAttribute("data-product-id");
-      const product = window.Irem.Products.getById(Number(id));
-      if (product) window.Irem.Modal.openCare(product, careBtn);
-      return;
-    }
-
-    const intentBtn = target.closest(".product-card__intent-btn");
-    if (intentBtn instanceof HTMLButtonElement && window.Irem.ProductCard) {
-      const card = intentBtn.closest(".product-card");
-      const intent = intentBtn.getAttribute("data-intent");
-      if (card instanceof HTMLElement && (intent === "self" || intent === "gift")) {
-        window.Irem.ProductCard.setIntent(card, intent);
-      }
-      return;
+    // A link in the menu, or a click outside it, closes the menu.
+    if (isMenuOpen() && (target.closest("#siteHeader a") || !target.closest("#siteHeader"))) {
+      setMenu(false);
     }
   }
 
-  function onDocumentKeydown(e) {
-    refreshElements();
-    if (e.key === "Escape") {
-      if (window.Irem.Modal && window.Irem.Modal.isActive()) {
-        window.Irem.Modal.close();
-        return;
-      }
-      if (els.siteHeader?.classList.contains("is-nav-open")) {
-        if (window.Irem.Nav) window.Irem.Nav.setNavOpen(false);
-        els.navToggle?.focus();
-      }
-      return;
-    }
-    if (window.Irem.Modal && window.Irem.Modal.isActive()) {
-      window.Irem.Modal.trapFocus(e);
-      return;
-    }
-    if (window.Irem.Nav) window.Irem.Nav.trapNavFocus(e);
-  }
-
-  function bindGlobalHandlers() {
-    if (globalHandlersBound) return;
-    globalHandlersBound = true;
-    document.addEventListener("click", onDocumentClick);
-    document.addEventListener("keydown", onDocumentKeydown);
-
-    // Outbound performance hint: warm up the handoff origin on intent.
-    const warmed = new Set();
-    function warmOriginFromLink(el) {
-      if (!(el instanceof HTMLAnchorElement)) return;
-      const href = el.getAttribute("href");
-      if (!href) return;
-      try {
-        const u = new URL(href, window.location.href);
-        if (u.protocol !== "https:") return;
-        const origin = u.origin;
-        if (warmed.has(origin)) return;
-        warmed.add(origin);
-
-        const preconnect = document.createElement("link");
-        preconnect.rel = "preconnect";
-        preconnect.href = origin;
-        preconnect.crossOrigin = "";
-
-        const dns = document.createElement("link");
-        dns.rel = "dns-prefetch";
-        dns.href = origin;
-
-        document.head && document.head.appendChild(dns);
-        document.head && document.head.appendChild(preconnect);
-      } catch {
-        return;
-      }
-    }
-
-    document.addEventListener(
-      "mouseover",
-      function (e) {
-        const a = e.target && e.target.closest ? e.target.closest(".product-card__buy") : null;
-        if (a instanceof HTMLAnchorElement) warmOriginFromLink(a);
-      },
-      { passive: true, capture: true }
-    );
-    document.addEventListener(
-      "focusin",
-      function (e) {
-        const a = e.target && e.target.closest ? e.target.closest(".product-card__buy") : null;
-        if (a instanceof HTMLAnchorElement) warmOriginFromLink(a);
-      },
-      true
-    );
-
-    mqDark = window.matchMedia("(prefers-color-scheme: dark)");
-    mqDark.addEventListener("change", onSystemThemeChange);
-    mqDesktop = window.matchMedia("(min-width: 769px)");
-    mqDesktop.addEventListener("change", onDesktopBreakpoint);
-    window.addEventListener("pageshow", function () {
-      ensureMainVisible();
-      if (window.Irem.Modal && window.Irem.Modal.isActive()) window.Irem.Modal.close();
+  function start() {
+    document.addEventListener("click", onClick);
+    document.addEventListener("keydown", onKeydown);
+    document.addEventListener("amigura:langchange", function () {
+      applyTheme(currentTheme());
     });
+    systemDark.addEventListener("change", function (e) {
+      if (!load(THEME_KEY)) applyTheme(e.matches ? "dark" : "light");
+    });
+    menuLayout.addEventListener("change", function () {
+      setMenu(false);
+    });
+    // Coming back with the browser's back button must not show an open menu.
+    global.addEventListener("pageshow", function (e) {
+      if (e.persisted) setMenu(false);
+    });
+
+    setMenu(false);
+    applyTheme(currentTheme());
+    showCookieNotice();
+    document.dispatchEvent(new CustomEvent("amigura:ready"));
   }
 
-  function init() {
-    if (initialized) return;
-    initialized = true;
-    initModules();
-    ensureMainVisible();
-    refreshElements();
-    bindGlobalHandlers();
-    if (window.Irem.I18n) window.Irem.I18n.apply(document);
-    applyTheme(getPreferredTheme());
-    if (window.Irem.Cookie) window.Irem.Cookie.ensureCookieBanner();
-    document.addEventListener("amigura:langchange", onLangChange);
-
-    if (els.productContainer) {
-      renderProducts();
-      initProcessTimeline();
-      ensureStickyConversionBar();
-    }
-  }
-
-  function boot() {
-    document.addEventListener("amigura:ready", init, { once: true });
-  }
-
-  boot();
-})();
+  // Wait for the page's other scripts too: they listen for "amigura:ready".
+  var scriptsReady = new Promise(function (resolve) {
+    if (document.readyState === "complete") resolve();
+    else document.addEventListener("DOMContentLoaded", resolve, { once: true });
+  });
+  Promise.all([global.Irem.I18n.whenReady(), scriptsReady]).then(start);
+})(window);

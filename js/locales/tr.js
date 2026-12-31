@@ -1,348 +1,303 @@
-﻿(function (g) {
+(function (g) {
   "use strict";
   g.Irem = g.Irem || {};
   g.Irem.locales = g.Irem.locales || {};
   g.Irem.locales.tr = {
   "meta": {
-    "homeTitle": "Amigurumirem | El Yapımı Amigurumi Koleksiyonu",
-    "homeDesc": "Amigurumirem — El yapımı, organik ipliklerle örülen lüks amigurumi koleksiyonu. Instagram üzerinden güvenle sipariş verin.",
-    "ozelTitle": "Özel Sipariş | Amigurumirem",
-    "ozelDesc": "Amigurumirem özel sipariş — Hayalindeki amigurumi figürü için 4 adımlı kişiselleştirme sihirbazı.",
+    "homeTitle": "El Yapımı Amigurumi ve Özel Sipariş | Amigurumirem",
+    "homeDesc": "El örgüsü bebekler, çantalar ve kişiye özel figürler. {count} model, {from}'den başlayan fiyatlar. Fotoğraflara bakın, Instagram veya WhatsApp'tan sipariş verin.",
+    "ozelTitle": "Kişiye Özel Amigurumi Siparişi | Amigurumirem",
+    "ozelDesc": "Hayalinizdeki amigurumi figürü elde örelim. Figürü, renkleri ve 10-40 cm arası boyu seçin, özeti Instagram veya WhatsApp'tan gönderin.",
     "thanksTitle": "Teşekkürler | Amigurumirem",
-    "thanksDesc": "Amigurumirem — Siparişiniz için teşekkürler. Bakım önerileri ve bizi takip edin.",
+    "thanksDesc": "Siparişiniz için teşekkürler. Amigurumi figürünüz için bakım önerileri.",
     "kvkkTitle": "KVKK ve Gizlilik Politikası | Amigurumirem",
     "iadeTitle": "İptal ve İade Koşulları | Amigurumirem",
     "kvkkDesc": "Amigurumirem KVKK ve Gizlilik Politikası - Kişisel verilerin korunması hakkında bilgilendirme.",
-    "iadeDesc": "Amigurumirem İptal ve İade Koşulları - Instagram satışları ve kişiye özel ürün istisnaları.",
-    "productTitle": "Ürün | Amigurumirem",
-    "productDesc": "El yapımı amigurumi ürün detayı — Instagram üzerinden güvenle sipariş verin."
+    "iadeDesc": "Amigurumirem İptal ve İade Koşulları - Instagram satışları ve kişiye özel ürün istisnaları."
   },
   "nav": {
-    "collection": "Koleksiyon",
-    "custom": "Özel Sipariş",
+    "collection": "Modeller",
+    "custom": "Özel sipariş",
     "about": "Hakkımızda",
     "contact": "İletişim",
-    "home": "Amigurumirem — Ana sayfa",
-    "brandTagline": "El Yapımı Atölye",
+    "home": "Amigurumirem ana sayfa",
     "openMenu": "Ana menüyü aç",
     "closeMenu": "Ana menüyü kapat",
     "menuLabel": "Ana menü",
-    "menuMobile": "Ana menü mobil",
-    "instagram": "Instagram'da takip et",
-    "drawerPrefs": "Tercihler",
-    "drawerTheme": "Tema"
+    "instagram": "Instagram'da takip et"
   },
   "theme": {
     "toDark": "Koyu tema",
-    "toLight": "Açık tema",
-    "light": "Açık",
-    "dark": "Koyu"
+    "toLight": "Açık tema"
   },
   "lang": {
-    "label": "Dil seçimi",
-    "tr": "Türkçe",
-    "en": "English"
+    "label": "Dil seçimi"
   },
   "a11y": {
     "skip": "İçeriğe atla"
   },
   "hero": {
-    "eyebrow": "Amigurumirem · El Yapımı Sanat",
-    "title": "İlmek İlmek İşlenen Sevgi",
-    "subtitle": "Her figür, sabırla örülmüş sıcak bir dokunuş. Özel tasarım amigurumi koleksiyonumuzda el işçiliğinin en zarif hâlini keşfedin.",
-    "cta": "Koleksiyonu İncele",
-    "ctaAria": "Amigurumi koleksiyonunu incele"
-  },
-  "trust": {
-    "label": "Güven ve kalite göstergeleri",
-    "handmade": "El yapımı",
-    "organic": "Organik iplik",
-    "instagram": "Instagram'da sipariş",
-    "kvkk": "KVKK uyumlu"
+    "title": "Elde örülmüş oyuncaklar ve çantalar",
+    "subtitle": "İrem'in tek tek ördüğü amigurumi oyuncaklar, kağıt ip çantalar ve kişiye özel figürler.",
+    "cta": "Modelleri gör",
+    "custom": "Özel sipariş ver"
   },
   "products": {
-    "sectionLabel": "Ürün koleksiyonu",
-    "eyebrow": "Koleksiyon",
-    "title": "Özenle Örülen Parçalar",
-    "lead": "Barbie'den Sonic'e, el örgüsü çantalardan nostaljik telefonlara — ilmek ilmek el emeği. Favorinizi seçin ve Instagram'da keşfedin.",
+    "title": "Modeller ve fiyatlar",
     "barbie": {
       "name": "Barbie Amigurumi",
-      "desc": "İkonik pembe tonları, özenli saç detayı ve zarif elbise işlemesiyle klasik Barbie silüeti.",
+      "desc": "Pembe takımı, beyaz kovboy şapkası ve sarı saçlarıyla el örgüsü Barbie amigurumi bebek.",
       "price": "1.150 ₺",
       "careWash": "Soğuk yıkama (30°C), yumuşak deterjan.",
       "careSize": "Yaklaşık 20 cm oturur pozisyon.",
-      "careSafety": "Güvenli göz işleme; organik pamuk iplik."
+      "seoTitle": "Barbie Amigurumi, El Örgüsü Bebek"
     },
     "elsa": {
       "name": "Elsa Amigurumi",
-      "desc": "Buz mavisi elbise, örgü saç örgüsü ve kar tanesi detaylarıyla Arendelle prensesi.",
+      "desc": "Mavi elbisesi, pelerini, tacı ve uzun örgülü saçıyla el örgüsü Elsa amigurumi bebek.",
       "price": "1.190 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 19 cm oturur pozisyon.",
-      "careSafety": "El nakışı detaylar; yumuşak dokulu iplik."
+      "seoTitle": "Elsa Amigurumi, El Örgüsü Bebek"
     },
     "olaf": {
       "name": "Olaf Amigurumi",
-      "desc": "Sevimli havuç burun, dal kollar ve sıcak gülümsemeyle kışın en sevilen kardan adamı.",
+      "desc": "Havuç burnu, dal kolları ve mavi atkısıyla yaklaşık 30 cm boyunda el örgüsü Olaf amigurumi kardan adam.",
       "price": "890 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 30 cm.",
-      "careSafety": "Çocuklar için güvenli dikiş ve göz işleme."
+      "seoTitle": "Olaf Amigurumi 30 cm, El Örgüsü"
     },
     "moana": {
       "name": "Moana Amigurumi",
-      "desc": "Tropikal renkler, özgür ruhlu ifade ve el işi aksesuar detaylarıyla cesur denizci kızı.",
+      "desc": "Çiçek tacı, dalgalı saçları ve küreğiyle el örgüsü Moana amigurumi bebek.",
       "price": "950 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 18 cm oturur pozisyon.",
-      "careSafety": "Organik pamuk iplik; el emeği kalite kontrolü."
+      "seoTitle": "Moana Amigurumi, El Örgüsü Bebek"
     },
     "maui": {
       "name": "Maui Amigurumi",
-      "desc": "Güçlü silüet, karakteristik saç/topuz işçiliğiyle efsanevi yarı tanrı.",
+      "desc": "Uzun saçları, dövme işlemeleri ve kancasıyla el örgüsü Maui amigurumi figür.",
       "price": "1.150 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 20 cm oturur pozisyon.",
-      "careSafety": "Sınırlı üretim; özenli el nakışı."
+      "seoTitle": "Maui Amigurumi, El Örgüsü Figür"
     },
     "harryPotter": {
       "name": "Harry Potter Amigurumi",
-      "desc": "Yuvarlak gözlük, Gryffindor atkısı ve yıldız işlemeli şapka ile sevilen büyücü.",
+      "desc": "Yuvarlak gözlüğü, siyah cübbesi, şapkası ve çizgili atkısıyla el örgüsü Harry Potter amigurumi bebek.",
       "price": "990 ₺",
       "careWash": "Soğuk yıkama (30°C), yumuşak deterjan.",
       "careSize": "Yaklaşık 18 cm oturur pozisyon.",
-      "careSafety": "Güvenli göz işleme."
+      "seoTitle": "Harry Potter Amigurumi, El Örgüsü"
     },
     "hermione": {
       "name": "Hermione Granger Amigurumi",
-      "desc": "Kahverengi bukle saç, Hogwarts uniforması ve asa detayıyla zeki kahraman.",
+      "desc": "Kıvırcık kahverengi saçları, cübbesi ve çizgili atkısıyla el örgüsü Hermione Granger amigurumi bebek.",
       "price": "990 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 17 cm oturur pozisyon.",
-      "careSafety": "Organik pamuk iplik; el nakışı detaylar."
+      "seoTitle": "Hermione Granger Amigurumi Bebek"
     },
     "malefiz": {
       "name": "Malefiz Amigurumi",
-      "desc": "Siyah pelerin, boynuzlu başlık ve mor aksesuarlarla görkemli kötü karakter.",
+      "desc": "Boynuzlu başlığı, uzun siyah elbisesi ve asasıyla el örgüsü Malefiz amigurumi bebek.",
       "price": "1.290 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 19 cm (başlık detayıyla).",
-      "careSafety": "Sınırlı seri; kalite kontrollü el işçiliği."
+      "seoTitle": "Malefiz Amigurumi, El Örgüsü Bebek"
     },
     "ronald": {
       "name": "Ronald Weasley Amigurumi",
-      "desc": "Turuncu saç, Gryffindor kazak ve sevimli ifadeyle sadık arkadaş.",
+      "desc": "Turuncu saçları, siyah cübbesi ve çizgili atkısıyla el örgüsü Ron Weasley amigurumi bebek.",
       "price": "890 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 17 cm oturur pozisyon.",
-      "careSafety": "Güvenli dikiş ve göz işleme."
+      "seoTitle": "Ron Weasley Amigurumi, El Örgüsü"
     },
     "wednesday": {
       "name": "Wednesday Amigurumi",
-      "desc": "Siyah elbise, örgülü saç ve karakteristik ciddi ifadeyle Addams ailesinin ikonik kızı.",
+      "desc": "Siyah tül etekli elbisesi ve uzun siyah saçlarıyla el örgüsü Wednesday Addams amigurumi bebek.",
       "price": "990 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 18 cm oturur pozisyon.",
-      "careSafety": "Koleksiyon parçası; el işçiliği detaylar."
+      "seoTitle": "Wednesday Amigurumi, El Örgüsü Bebek"
     },
     "thing": {
       "name": "Thing Amigurumi",
-      "desc": "Wednesday evreninden sevimli el figürü — ifadeli parmak detayları ve yumuşak dokulu.",
+      "desc": "Dikiş izi işlemeleriyle Wednesday'in yardımcısı Thing, el örgüsü amigurumi el figürü.",
       "price": "690 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 12 cm.",
-      "careSafety": "Dekoratif ve oyun amaçlı; güvenli dikiş."
+      "seoTitle": "Thing (El) Amigurumi, El Örgüsü Figür"
     },
     "pugsleyAddams": {
       "name": "Pugsley Addams Amigurumi",
-      "desc": "Çizgili kazağı ve sevimli ifadesiyle Addams ailesinin neşeli üyesi.",
+      "desc": "Siyah beyaz çizgili kazağı ve siyah pantolonuyla el örgüsü Pugsley Addams amigurumi bebek.",
       "price": "890 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 17 cm oturur pozisyon.",
-      "careSafety": "Organik pamuk iplik; el nakışı göz detayı."
+      "seoTitle": "Pugsley Addams Amigurumi Bebek"
     },
     "enidSinclair": {
       "name": "Enid Sinclair Amigurumi",
-      "desc": "Pastel renkler, canlı ifade ve özenli saç detayıyla Wednesday evreninin renkli karakteri.",
+      "desc": "Pembe saçları, krem elbisesi ve çizmeleriyle el örgüsü Enid Sinclair amigurumi bebek.",
       "price": "950 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 18 cm oturur pozisyon.",
-      "careSafety": "Yumuşak dokulu iplik; el emeği aksesuarlar."
+      "seoTitle": "Enid Sinclair Amigurumi Bebek"
     },
     "kuromi": {
       "name": "Kuromi Amigurumi",
-      "desc": "Siyah-pembe palet, ikonik kukuleta ve sevimli asi ifadeyle Sanrio favorisi.",
+      "desc": "Siyah kukuletası, lila detayları ve kuyruğuyla el örgüsü Kuromi amigurumi.",
       "price": "890 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 16 cm oturur pozisyon.",
-      "careSafety": "Güvenli göz işleme; organik iplik."
+      "seoTitle": "Kuromi Amigurumi, El Örgüsü Oyuncak"
     },
     "myMelody": {
       "name": "My Melody Amigurumi",
-      "desc": "Pembe kukuleta, yumuşak kulak detayları ve tatlı pastel tonlarla Sanrio klasiği.",
+      "desc": "Pembe kukuletası ve uzun kulaklarıyla el örgüsü My Melody amigurumi.",
       "price": "890 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 16 cm oturur pozisyon.",
-      "careSafety": "El nakışı detaylar; yumuşak pamuk iplik."
+      "seoTitle": "My Melody Amigurumi, El Örgüsü"
     },
     "sonicBlue": {
-      "name": "Mavi Sonic Amigurumi",
-      "desc": "Canlı mavi tonlar, hızlı duruş ve ikonik ayakkabı detaylarıyla efsanevi kirpi.",
+      "name": "Sonic Amigurumi",
+      "desc": "Mavi dikenleri, beyaz eldivenleri ve kırmızı ayakkabılarıyla el örgüsü Sonic amigurumi.",
       "price": "850 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 17 cm oturur pozisyon.",
-      "careSafety": "Güvenli dikiş; koleksiyon oyuncağı."
+      "seoTitle": "Sonic Amigurumi, El Örgüsü Oyuncak"
     },
     "sonicRed": {
-      "name": "Kırmızı Sonic Amigurumi",
-      "desc": "Kırmızı renk varyantı, enerjik ifade ve özenli aksesuar işçiliğiyle özel seri kirpi.",
+      "name": "Knuckles Amigurumi",
+      "desc": "Kırmızı rengi, iri beyaz eldivenleri ve renkli ayakkabılarıyla el örgüsü Knuckles amigurumi.",
       "price": "850 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 17 cm oturur pozisyon.",
-      "careSafety": "Sınırlı seri; kalite kontrollü el işçiliği."
+      "seoTitle": "Knuckles Amigurumi, El Örgüsü Oyuncak"
     },
     "sonicBlack": {
-      "name": "Siyah Sonic Amigurumi",
-      "desc": "Koyu tonlar, şık silüet ve karakteristik hız çizgisi detaylarıyla modern varyant.",
+      "name": "Shadow Amigurumi",
+      "desc": "Siyah kırmızı dikenleri ve beyaz eldivenleriyle el örgüsü Shadow amigurumi.",
       "price": "850 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 17 cm oturur pozisyon.",
-      "careSafety": "Organik pamuk iplik; güvenli göz işleme."
+      "seoTitle": "Shadow Amigurumi, El Örgüsü Oyuncak"
     },
     "tails": {
       "name": "Tails Amigurumi",
-      "desc": "Turuncu tüyler, çift kuyruk ve meraklı ifadeyle Sonic'in sadık arkadaşı Miles.",
+      "desc": "Sarı beyaz rengi, iri kulakları ve kırmızı ayakkabılarıyla el örgüsü Tails amigurumi.",
       "price": "950 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 16 cm oturur pozisyon.",
-      "careSafety": "El emeği kuyruk detayı; yumuşak dokulu iplik."
+      "seoTitle": "Tails Amigurumi, El Örgüsü Oyuncak"
     },
     "lolSurpriseDoll": {
       "name": "LoL Bebek Amigurumi",
-      "desc": "Parlak renkler, moda aksesuarları ve koleksiyonluk ifadeyle LoL tarzı bebek figürü.",
+      "desc": "Renkli saçları ve tek boynuzuyla, boynuz dahil yaklaşık 50 cm boyunda el örgüsü LoL bebek amigurumi.",
       "price": "990 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Ayakta, boynuz dahil yaklaşık 50 cm.",
-      "careSafety": "Güvenli göz işleme; hediye paketine uygun."
+      "seoTitle": "LoL Bebek Amigurumi 50 cm"
     },
     "crossbodyPaperBag": {
       "name": "Çapraz Askılı Kağıt İp Çanta",
-      "desc": "El örgüsü kağıt iplik, çapraz askı ve günlük kullanıma uygun şık silüet.",
+      "desc": "Hardal sarısı kağıt ipten, kapaklı ve uzun askılı el örgüsü çapraz çanta. Yazlık kombinler için el emeği.",
       "price": "1.290 ₺",
       "careWash": "Nemli bezle silin; yıkamayın.",
       "careSize": "Yaklaşık 22 × 18 cm gövde.",
-      "careSafety": "Dayanıklı kağıt iplik; metal aksesuar detayı."
+      "seoTitle": "Kağıt İp Çapraz Çanta, El Örgüsü"
     },
     "lavenderClutch": {
       "name": "Eflatun Kağıt İp Kol Çantası",
-      "desc": "Eflatun tonlarında el örgüsü kol çantası — kağıt iplik dokusu ve minimal tasarım.",
+      "desc": "Eflatun kağıt ipten, motifli kapaklı el örgüsü kol çantası.",
       "price": "1.150 ₺",
       "careWash": "Nemli bezle silin; yıkamayın.",
       "careSize": "Yaklaşık 20 × 14 cm.",
-      "careSafety": "Hafif ve dayanıklı; özel günler için ideal."
+      "seoTitle": "Eflatun Kağıt İp Kol Çantası"
     },
     "nostalgicPhoneBlue": {
       "name": "Nostaljik Mavi Telefon",
-      "desc": "Ankesörlü retro telefon formu, mavi pastel tonlar ve dekoratif el örgüsü detay.",
+      "desc": "Ahizeli, tuşlu eski ev telefonu görünümünde mavi el örgüsü dekoratif telefon. Raf ve oda dekoru için.",
       "price": "590 ₺",
       "careWash": "Kuru bezle temizleyin.",
       "careSize": "Yaklaşık 18 cm yükseklik.",
-      "careSafety": "Dekoratif parça; gerçek telefon değildir."
+      "seoTitle": "Örgü Nostaljik Telefon Mavi"
     },
     "nostalgicPhonePink": {
       "name": "Nostaljik Pembe Telefon",
-      "desc": "Pembe tonlarda ankesörlü telefon figürü — vintage dekor ve koleksiyon parçası.",
+      "desc": "Ahizeli, tuşlu eski ev telefonu görünümünde pembe el örgüsü dekoratif telefon. Raf ve oda dekoru için.",
       "price": "590 ₺",
       "careWash": "Kuru bezle temizleyin.",
       "careSize": "Yaklaşık 18 cm yükseklik.",
-      "careSafety": "Dekoratif parça; çocuk odası için sevimli aksesuar."
+      "seoTitle": "Örgü Nostaljik Telefon Pembe"
     },
     "nostalgicPhoneOrange": {
       "name": "Nostaljik Turuncu Telefon",
-      "desc": "Turuncu retro telefon tasarımı, ankesör detayı ve el örgüsü nostalji dokusu.",
+      "desc": "Ahizeli, tuşlu eski ev telefonu görünümünde turuncu el örgüsü dekoratif telefon. Raf ve oda dekoru için.",
       "price": "590 ₺",
       "careWash": "Kuru bezle temizleyin.",
       "careSize": "Yaklaşık 18 cm yükseklik.",
-      "careSafety": "Dekoratif parça; raflarda vitrin görünümü."
+      "seoTitle": "Örgü Nostaljik Telefon Turuncu"
     },
     "fruitSet": {
       "name": "Meyve Seti Amigurumi",
-      "desc": "Elma, armut ve daha fazlası — oyun ve dekor için renkli meyve figürleri seti.",
+      "desc": "Elma, armut, kiraz ve portakal gibi el örgüsü amigurumi meyveler. Set içeriğini bize sorun.",
       "price": "750 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Parça başına yaklaşık 8–12 cm.",
-      "careSafety": "Oyun mutfağı ve öğretici oyun için uygun."
+      "seoTitle": "Amigurumi Meyve Seti Örgü Oyuncak"
     },
     "vegetableSet": {
       "name": "Sebze Seti Amigurumi",
-      "desc": "Taze renklerde sebze figürleri — mutfak oyunu ve dekoratif sunum için set.",
+      "desc": "Patlıcan, domates, balkabağı ve lahana gibi el örgüsü amigurumi sebzeler. Set içeriğini bize sorun.",
       "price": "690 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Parça başına yaklaşık 8–14 cm.",
-      "careSafety": "Yumuşak iplik; güvenli el işçiliği."
+      "seoTitle": "Amigurumi Sebze Seti Örgü Oyuncak"
     },
     "trexDinosaur": {
       "name": "T-Rex Dinozor Amigurumi",
-      "desc": "Yeşil tonlar, güçlü duruş ve sevimli ifadeyle çocukların favori dinozor figürü.",
+      "desc": "Turuncu gövdesi ve iri gözleriyle el örgüsü T-Rex dinozor amigurumi.",
       "price": "950 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "careSize": "Yaklaşık 20 cm oturur pozisyon.",
-      "careSafety": "Sınırlı seri; güvenli göz işleme."
+      "seoTitle": "T-Rex Dinozor Amigurumi, El Örgüsü"
     }
   },
-  "product": {
-    "buy": "Instagram'da Gör",
-    "buyGift": "Hediye Gönder",
-    "care": "Bakım & Boyut",
-    "intentLabel": "Satın alma amacı",
-    "intentSelf": "Kendim İçin",
-    "intentGift": "Hediye",
-    "giftTip": "Özenli hediye paketi imkânı",
-    "buyAria": "Instagram'da {name} satın al",
-    "buyGiftAria": "{name} — Instagram'da hediye olarak gönder",
-    "careAria": "{name} bakım ve boyut rehberi",
-    "alt": "{name} — el yapımı Amigurumirem amigurumi",
-    "viewAria": "{name} ürün detayını görüntüle"
-  },
   "pdp": {
-    "breadcrumb": "Koleksiyon",
+    "breadcrumb": "Modeller",
+    "crumbs": "Sayfa yolu",
     "notFoundTitle": "Ürün bulunamadı",
-    "notFoundLead": "Lütfen koleksiyona dönüp tekrar deneyin.",
-    "notFoundCta": "Koleksiyona dön",
-    "galleryLabel": "Ürün görselleri",
-    "highlights": "Öne çıkanlar",
-    "careTab": "Bakım",
-    "returnsTab": "İade ve süreç",
+    "notFoundLead": "Bu ürün kaldırılmış veya adresi değişmiş olabilir.",
+    "notFoundCta": "Modellere dön",
+    "photos": "{name} fotoğrafları",
+    "photo": "{n}. fotoğrafı göster",
+    "alt": "{name}, el örgüsü, {n}. fotoğraf",
+    "gift": "WhatsApp mesajıma hediye paketi isteğini ekle",
+    "instagram": "Instagram'dan sipariş ver",
+    "whatsapp": "WhatsApp'tan yaz",
+    "order": "Sipariş ver",
+    "waMessage": "Merhaba, {name} için sipariş vermek istiyorum. {url}",
+    "waGift": "Hediye paketi de istiyorum.",
+    "size": "Boyut",
+    "washing": "Bakım",
+    "material": "Malzeme",
+    "paper": "Kağıt ip",
+    "customHint": "Farklı renk veya boy mu istiyorsunuz?",
+    "customLink": "Özel sipariş verin",
+    "returns": "İptal ve iade",
     "returnsBody": "Hazır koleksiyon ürünlerinde teslimattan itibaren 14 gün içinde cayma hakkınız vardır. Kişiye özel üretilen siparişlerde cayma hakkı kullanılamaz. Ürün hasarlı veya eksik geldiyse 48 saat içinde fotoğrafıyla birlikte bize yazın.",
     "returnsLink": "İptal ve iade koşullarının tamamı",
-    "similarTitle": "Bunları da beğenebilirsiniz",
-    "similarLead": "Aynı atölyeden, aynı özenle örülen parçalar.",
-    "stickyBuy": "Instagram'da satın al",
-    "trustHeading": "Güvenle alışveriş",
-    "trustSub": "Atölyeden çıkan her parça güvenceyle yola çıkar.",
-    "checkoutHeading": "Satın alma",
-    "checkoutSub": "Instagram gönderisinden sipariş",
-    "verifiedNote": "Instagram DM ile hızlı iletişim",
-    "deliveryNote": "El yapımı ürünlerde özenli paketleme",
-    "handmadeNote": "Her parça tek tek, el emeği ile tamamlanır"
-  },
-  "status": {
-    "inStock": "Stokta",
-    "custom7": "Özel Sipariş — 7 Gün",
-    "limited": "Sınırlı Seri — 2 Kaldı"
-  },
-  "atelier": {
-    "eyebrow": "Atölyeden Canlı",
-    "title": "Son Atölye Paylaşımları",
-    "region": "Atölye fotoğraf galerisi",
-    "cta": "Instagram'da Takip Et",
-    "viewOnIg": "{alt} — Instagram'da görüntüle",
-    "post1": "Atölyede organik iplik yumağı",
-    "post2": "El örgüsü amigurumi işi devam ediyor",
-    "post3": "Tığ ve iplik detayı",
-    "post4": "Hediye paketi hazırlığı",
-    "post5": "Pastel iplik renk paleti",
-    "post6": "Tamamlanmış amigurumi figür"
+    "share": "Bu modeli paylaş",
+    "shareCopied": "Bağlantı kopyalandı",
+    "similarTitle": "Bunlara da bakın",
+    "metaSuffix": "Instagram veya WhatsApp'tan sipariş verin.",
+    "independent": "Bağımsız bir atölyede elde örülür. Karakterin hak sahibi markayla resmi bir bağlantısı yoktur."
   },
   "reviews": {
     "eyebrow": "Mutlu Eller",
@@ -381,90 +336,48 @@
       "product": "Maui Amigurumi"
     }
   },
-  "quickview": {
-    "scarcityLimited": "Sınırlı seri — bugün tükenebilir",
-    "scarcityCustom": "Özel üretim — kapasite sınırlı",
-    "socialProofLabel": "Doğrulanmış alıcı yorumu",
-    "socialProofCta": "Daha fazla yorumu gör"
-  },
   "process": {
-    "eyebrow": "İlmek İlmek",
-    "title": "Atölyeden Hikâyenize",
-    "lead": "Her figür, dört özenli aşamadan geçer. Aşağıda el emeğinin yolculuğunu keşfedin.",
-    "s1title": "İplik Seçimi",
-    "s1text": "Birinci sınıf organik pamuk iplikler tek tek seçilir; renk ve doku figürünüzün karakterine göre belirlenir.",
+    "title": "Bir figür nasıl ortaya çıkıyor?",
+    "s1title": "İplik seçimi",
+    "s1text": "Renk ve doku, örülecek figüre göre seçilir.",
     "s2title": "Örgü",
-    "s2text": "Magic ring ile başlayan her parça, İrem'in elinde ilmek ilmek şekillenir — sabır ve ritim burada hayat bulur.",
+    "s2text": "Her parça küçük bir halkayla başlar, İrem'in elinde ilmek ilmek büyür.",
     "s3title": "Detaylar",
-    "s3text": "Güvenli göz işleme, burun ve aksesuarlar; her dikiş kalite kontrolünden geçer, kusursuz bir ifade yakalanır.",
+    "s3text": "Göz, burun, saç ve aksesuarlar tek tek işlenir.",
     "s4title": "Paketleme",
-    "s4text": "Figürünüz özenli hediye paketine sarılır; kargo öncesi son bir kez sevgiyle kontrol edilir."
+    "s4text": "Figür son kez kontrol edilir ve özenle paketlenir."
   },
   "about": {
-    "eyebrow": "Amigurumirem",
-    "titleLine1": "Her İlmekte Bir Hayal,",
-    "titleAccent": "Her Dokunuşta Sevgi",
-    "lead": "Amigurumirem, seri üretimin soğukluğuna karşı, el emeğinin ve organik dokuların sıcaklığını savunan bir tasarım atölyesidir.",
-    "text": "Kurucumuz İrem'in kendi elleriyle, birinci sınıf organik pamuk iplikler kullanarak ürettiği her bir amigurumi, sadece bir oyuncak değil; çocuklarınız için güvenli, sizin için ise anılarla dolu bir hatıradır. Plastikleşen dünyaya inat, doğallığı ve göz nurunu evinize getiriyoruz.",
-    "imgAlt": "Amigurumirem atölye — el yapımı amigurumi"
-  },
-  "newsletter": {
-    "eyebrow": "Atölyeden Haberler",
-    "title": "Yeni koleksiyonları ilk siz keşfedin",
-    "lead": "Yeni figürleri Instagram hesabımızda paylaşıyoruz. Sorularınız için WhatsApp'tan da yazabilirsiniz.",
-    "follow": "Instagram'da takip et",
-    "whatsapp": "WhatsApp'tan yaz"
+    "title": "İrem'in atölyesi",
+    "text": "Amigurumirem, seri üretimin karşısına el emeğini koyan küçük bir atölye. Buradaki her bebeği, çantayı ve figürü İrem kendi elleriyle örüyor.",
+    "text2": "Yeni işleri ilk olarak Instagram'da paylaşıyoruz.",
+    "link": "Instagram'da takip et",
+    "imgAlt": "Eflatun kağıt ip çantanın dalgalı kapağı ve çiçek motifleri, yakından"
   },
   "contact": {
-    "heading": "İletişim",
-    "eyebrow": "Bize Ulaşın",
-    "lead": "Koleksiyon, özel sipariş veya iş birliği hakkında sorularınız için bizimle iletişime geçin.",
-    "phone": "+90\u00a0534\u00a0017\u00a052\u00a072"
+    "heading": "Bize yazın",
+    "lead": "Sipariş, fiyat ve teslimat sorularınız için ulaşabilirsiniz.",
+    "whatsapp": "WhatsApp'tan yaz"
   },
   "footer": {
     "socialNav": "Sosyal ve iletişim bağlantıları",
     "legalNav": "Yasal bilgilendirme",
     "email": "E-posta",
     "whatsapp": "WhatsApp",
-    "kvkk": "KVKK ve Gizlilik",
-    "returns": "İptal ve İade Koşulları",
+    "kvkk": "KVKK ve gizlilik",
+    "returns": "İptal ve iade koşulları",
     "copy": "2026 Amigurumirem. Tüm hakları saklıdır."
-  },
-  "modal": {
-    "close": "Pencereyi kapat",
-    "handoffTitle": "Instagram'a yönlendiriliyorsunuz",
-    "handoffLoading": "Ürün gönderisine yönlendiriliyorsunuz…",
-    "handoffLead": "Sipariş ve iletişim için ürünün Instagram gönderisine yönlendiriliyorsunuz. Amigurumirem atölyesinden özenle hazırlanmış parçalar.",
-    "handoffLi1": "@amigurumi__rem resmi Instagram hesabı",
-    "handoffLi2": "DM ile hızlı iletişim ve sipariş",
-    "handoffLi3": "El yapımı ürünlerde özenli paketleme",
-    "handoffLi4": "Atölyeden doğrudan, kişisel hizmet",
-    "handoffGo": "Hemen Git",
-    "careTitle": "{name} — Bakım & Boyut",
-    "careLead": "El yapımı parçanızı yıllarca sevgiyle kullanmanız için önerilerimiz.",
-    "careWash": "Bakım",
-    "careSize": "Boyut referansı",
-    "careSafety": "Güvenlik",
-    "ok": "Tamam",
-    "quickViewCta": "Instagram'da Gör",
-    "quickViewOrganic": "Organik Pamuk",
-    "quickViewCareTitle": "Bakım & Boyut",
-    "quickViewTrust1": "Instagram üzerinden güvenli iletişim",
-    "quickViewTrust2": "Özenli paketleme ve teslimat",
-    "quickViewTrust3": "%100 el yapımı kalite"
   },
   "cookie": {
     "title": "Çerez tercihleri",
-    "text": "Sitemizin güvenli çalışması için zorunlu çerezler kullanılır. Tercihinizi kaydetmek için bir seçenek belirleyin; üçüncü taraf analitik araçları şu anda devre dışıdır.",
-    "link": "KVKK ve Gizlilik Politikası",
-    "linkSuffix": "metnini inceleyebilirsiniz.",
-    "essential": "Yalnızca Zorunlu",
-    "accept": "Kabul Et"
+    "text": "Bu site yalnızca dil, tema ve çerez tercihinizi hatırlar. Üçüncü taraf analitik araçları kapalıdır.",
+    "link": "Gizlilik politikası",
+    "essential": "Yalnızca zorunlu",
+    "accept": "Kabul et"
   },
   "sound": {
     "on": "Sesleri kapat",
-    "off": "Sesleri aç",
-    "label": "Ses"
+    "off": "Sesleri aç"
   },
   "palette": {
     "peach": "Şeftali",
@@ -653,8 +566,8 @@
         "corn": "Mısır sarısı"
       },
       "trexDinosaur": {
-        "green": "Orman yeşili",
-        "belly": "Açık yeşil karın",
+        "green": "Kiremit turuncu",
+        "belly": "Açık turuncu benek",
         "teeth": "Beyaz diş",
         "eyes": "Siyah göz",
         "tongue": "Kırmızı dil"
@@ -662,16 +575,15 @@
     }
   },
   "wizard": {
-    "eyebrow": "Hayalindeki Figür",
-    "title": "Özel Sipariş Sihirbazı",
-    "lead": "Dört adımda figürünüzü tasarlayın. Özeti Instagram DM veya WhatsApp üzerinden doğrudan atölyemize iletebilirsiniz.",
+    "title": "Kişiye özel amigurumi siparişi",
+    "lead": "Figürü, renkleri ve boyu seçin. Hazırlanan özeti Instagram, WhatsApp veya e-postayla bize gönderin.",
     "stepsLabel": "Sipariş adımları",
     "stepFigure": "Figür",
     "stepColor": "Renk",
     "stepSize": "Boyut",
     "stepSummary": "Özet",
-    "figureTitle": "Figür tipini seçin",
-    "figureLead": "Koleksiyonumuzdaki karakterlerden ilham alarak özel figür tasarlayın.",
+    "figureTitle": "Hangi figür?",
+    "figureLead": "Size en yakın modeli seçin. Değiştirmek istediklerinizi son adımda yazabilirsiniz.",
     "figureGroup": "Figür tipi",
     "barbie": "Barbie",
     "elsa": "Elsa",
@@ -688,9 +600,9 @@
     "enidSinclair": "Enid Sinclair",
     "kuromi": "Kuromi",
     "myMelody": "My Melody",
-    "sonicBlue": "Mavi Sonic",
-    "sonicRed": "Kırmızı Sonic",
-    "sonicBlack": "Siyah Sonic",
+    "sonicBlue": "Sonic",
+    "sonicRed": "Knuckles",
+    "sonicBlack": "Shadow",
     "tails": "Tails",
     "lolSurpriseDoll": "LoL Bebek",
     "crossbodyPaperBag": "Çapraz Askılı Çanta",
@@ -701,30 +613,30 @@
     "fruitSet": "Meyve Seti",
     "vegetableSet": "Sebze Seti",
     "trexDinosaur": "T-Rex Dinozor",
-    "colorTitle": "Renk paletiniz",
-    "colorTitleCharacter": "{figure} — karakter renkleri",
-    "colorLeadCharacter": "{figure} için özgün karakter tonları. Vurgulamak istediğiniz renkleri seçin (en fazla 4).",
-    "colorLead": "Genel renk paletinden en fazla 4 ton seçebilirsiniz.",
+    "colorTitle": "Hangi renkler?",
+    "colorTitleCharacter": "{figure} için renkler",
+    "colorLeadCharacter": "Vurgulamak istediğiniz renkleri seçin, en fazla 4.",
+    "colorLead": "En fazla 4 renk seçebilirsiniz.",
     "colorGroup": "Renk seçimi",
     "colorSelected": "Seçili: {value}",
-    "colorNone": "Seçili: —",
+    "colorNone": "Henüz renk seçmediniz",
     "colorMax": "En fazla 4 renk seçebilirsiniz. Yeni bir renk için önce seçili olanlardan birini kaldırın.",
-    "sizeTitle": "Boyut",
+    "sizeTitle": "Ne kadar büyük olsun?",
     "sizeLead": "Oturur pozisyonda yaklaşık yükseklik (10–40 cm).",
     "sizeLabel": "Boyut:",
-    "notesTitle": "Notlar & özet",
+    "notesTitle": "Son kontrol",
     "notesLead": "İsim, tarih veya özel detaylarınızı ekleyin.",
     "notesLabel": "Ek notlarınız",
     "notesPlaceholder": "Örn: pembe kurdele, isim nakışı…",
     "disclaimer": "Özel siparişler kişiye özel üretildiği için standart iade koşullarından farklı olabilir.",
-    "mailSend": "E-posta ile Gönder",
-    "waSend": "WhatsApp ile Gönder",
-    "igSend": "Instagram DM ile Gönder",
+    "mailSend": "E-postayla gönder",
+    "waSend": "WhatsApp'tan gönder",
+    "igSend": "Instagram'dan gönder",
     "igCopied": "Sipariş özeti panoya kopyalandı. Instagram mesajına yapıştırabilirsiniz.",
     "igCopyFailed": "Özet otomatik kopyalanamadı. Yukarıdaki özeti elle kopyalayıp Instagram mesajına yapıştırabilirsiniz.",
     "back": "Geri",
     "next": "İleri",
-    "finish": "Talebi Tamamla",
+    "finish": "Özeti hazırla",
     "errFigure": "Lütfen bir figür tipi seçin.",
     "errColor": "En az bir renk seçin.",
     "ref": "Referans",
@@ -740,25 +652,34 @@
     "msgFigure": "Figür",
     "msgColors": "Renkler",
     "msgSize": "Boyut",
-    "msgNotes": "Notlar"
+    "msgNotes": "Notlar",
+    "how": "Sonra ne oluyor?",
+    "how1": "Hazırladığınız özeti bize gönderiyorsunuz.",
+    "how2": "Fiyatı ve teslim süresini yazışarak netleştiriyoruz.",
+    "how3": "Onayınızdan sonra İrem örmeye başlıyor.",
+    "faq": "Sık sorulanlar",
+    "q1": "Boyu ne kadar olabilir?",
+    "a1": "Formdan 10 ile 40 cm arasında seçebilirsiniz. Farklı bir boy için notlar bölümüne yazın.",
+    "q2": "Kaç renk seçebilirim?",
+    "a2": "Formda en fazla 4 renk seçiliyor. Diğer ayrıntıları notlara ekleyebilirsiniz.",
+    "q3": "Özel siparişi iade edebilir miyim?",
+    "a3": "Kişiye özel üretilen ürünlerde cayma hakkı kullanılamaz. Ürün hasarlı veya eksik gelirse 48 saat içinde bize yazın."
   },
   "thanks": {
     "email": "E-posta",
-    "eyebrow": "Amigurumirem",
     "title": "Siparişiniz için teşekkürler",
-    "lead": "Paketiniz özenle hazırlandı. Bu küçük figür, atölyemizden sevgiyle çıktı — yıllarca sıcak bir hatıra olsun.",
+    "lead": "Paketiniz özenle hazırlandı. Bu küçük figür uzun yıllar güzel bir hatıra olsun.",
     "careTitle": "Bakım önerileri",
     "care1": "Soğuk yıkama (30°C) veya hassas program; yumuşak deterjan kullanın.",
     "care2": "Sererek kurutun; kurutma makinesinden kaçının.",
     "care3": "Güneşte uzun süre bırakmayın; renkler canlı kalsın.",
     "care4": "Küçük lekeler için hafif nemli bez yeterlidir.",
     "socialTitle": "Bizi takip edin",
-    "socialLead": "Atölyeden anlar, yeni koleksiyonlar ve özel sipariş duyuruları için sosyal medyada bize katılın.",
+    "socialLead": "Yeni figürleri ve özel sipariş duyurularını Instagram'da paylaşıyoruz.",
     "socialNav": "Sosyal medya bağlantıları",
-    "home": "Koleksiyona Dön"
+    "home": "Modellere dön"
   },
   "legal": {
-    "eyebrow": "Yasal Bilgilendirme",
     "contactHeading": "İletişim",
     "emailCta": "E-posta ile iletişime geç",
     "privacy": {
@@ -774,7 +695,26 @@
       "contactLead": "İade soruları için:"
     }
   },
-  "sticky_order": "Özel Sipariş",
-  "sticky_whatsapp": "WhatsApp Destek"
+  "filter": {
+    "label": "Modelleri süz",
+    "all": "Hepsi",
+    "film": "Masal ve film",
+    "potter": "Harry Potter",
+    "wednesday": "Wednesday",
+    "sonic": "Sonic",
+    "sanrio": "Kuromi ve My Melody",
+    "canta": "Çanta ve telefon",
+    "oyuncak": "Meyve, sebze, dinozor",
+    "count": "{n} model"
+  },
+  "custom": {
+    "title": "Aklınızdaki figürü örelim",
+    "text": "Figürü, renkleri ve boyunu seçin. Hazırladığınız özeti WhatsApp veya Instagram'dan gönderin, fiyatı ve teslim süresini birlikte konuşalım.",
+    "cta": "Özel sipariş hazırla"
+  },
+  "error": {
+    "title": "Sayfa bulunamadı",
+    "lead": "Bu sayfa kaldırılmış veya adresi değişmiş olabilir."
+  }
 };
 })(typeof window !== "undefined" ? window : globalThis);

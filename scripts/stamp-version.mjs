@@ -20,7 +20,8 @@ for (const file of assets) {
 }
 const version = hash.digest("hex").slice(0, 10);
 
-for (const page of readdirSync(root).filter((name) => name.endsWith(".html"))) {
+const pages = ["", "urun/"].flatMap((dir) => readdirSync(path.join(root, dir)).map((name) => dir + name));
+for (const page of pages.filter((name) => name.endsWith(".html"))) {
   const file = path.join(root, page);
   const before = readFileSync(file, "utf8");
   const after = before.replace(

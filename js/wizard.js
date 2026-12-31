@@ -92,65 +92,42 @@
     });
   }
 
-  function getFigureThumb(slug) {
-    var item = getFigureItem(slug);
-    if (!item) return "assets/images/placeholder.svg";
-    return "assets/images/products/" + item.folder + "/thumb-01.webp";
-  }
-
-  function getFigureThumbFallback(slug) {
-    var item = getFigureItem(slug);
-    if (!item) return "";
-    var paths = global.Irem.Products.galleryPaths(item.folder, 1)[0];
-    if (!paths) return "";
-    return paths.webp || paths.jpg || "";
-  }
-
   function renderFigureGrid() {
     var grid = document.querySelector(".wizard__figure-grid");
     if (!grid) return;
-    var keys = getFigureKeys();
-    grid.innerHTML = keys
+    grid.innerHTML = getFigureKeys()
       .map(function (key, index) {
-        var thumb = getFigureThumb(key);
-        var thumbFb = getFigureThumbFallback(key);
-        var loading = index < 12 ? "eager" : "lazy";
+        var item = getFigureItem(key);
         var selected = key === state.figureKey;
         return (
           '<button type="button" class="wizard__figure-card' +
           (selected ? " is-selected" : "") +
           '" data-figure-key="' +
-          escapeHtml(key) +
+          key +
           '" aria-pressed="' +
           selected +
-          '">' +
-          '<img class="wizard__figure-thumb" src="' +
-          escapeHtml(thumb) +
-          '"' +
-          (thumbFb ? ' data-fallback="' + escapeHtml(thumbFb) + '"' : "") +
-          ' alt="" width="72" height="72" loading="' +
-          loading +
-          '" decoding="async">' +
-          '<span class="wizard__figure-name" data-i18n="wizard.' +
-          escapeHtml(key) +
-          '"></span></button>'
+          '"><span class="wizard__figure-thumb g-' +
+          item.ground +
+          '"><img src="' +
+          global.Irem.Products.photoUrl(item, 1, "s") +
+          '" alt="" width="72" height="72" loading="' +
+          (index < 12 ? "eager" : "lazy") +
+          '" decoding="async"></span>' +
+          '<span class="wizard__figure-name">' +
+          escapeHtml(getFigureLabel(key)) +
+          "</span></button>"
         );
       })
       .join("");
-    if (global.Irem && global.Irem.I18n) global.Irem.I18n.apply(grid);
-    grid.querySelectorAll(".wizard__figure-thumb").forEach(function (img) {
-      if (!(img instanceof HTMLImageElement)) return;
-      img.addEventListener(
-        "error",
-        function onThumbError() {
-          var fb = img.getAttribute("data-fallback");
-          if (!fb || img.src.endsWith(fb)) return;
-          img.removeEventListener("error", onThumbError);
-          img.src = fb;
-        },
-        { once: true }
-      );
+  }
+
+  /** /ozel-siparis?figur=elsa-amigurumi (from a product page) starts with that figure. */
+  function selectFigureFromUrl() {
+    var wanted = new URLSearchParams(global.location.search).get("figur");
+    var item = global.Irem.Products.catalog.find(function (p) {
+      return p.url === wanted;
     });
+    if (item) state.figureKey = item.slug;
   }
 
   function getColorNames() {
@@ -159,8 +136,7 @@
       const found = palette.find(function (p) {
         return p.hex.toLowerCase() === hex.toLowerCase();
       });
-      const name = found ? t(found.nameKey) : hex;
-      return name + " (" + hex + ")";
+      return found ? t(found.nameKey) : hex;
     });
   }
 
@@ -305,8 +281,6 @@
           selected +
           '" aria-label="' +
           escapeHtml(name) +
-          " \u2014 " +
-          hex +
           '" title="' +
           escapeHtml(name) +
           '">' +
@@ -322,11 +296,15 @@
       .join("");
   }
 
+  /** The chosen figure grows on a 40 cm scale while the slider moves. */
   function updateSizeVisual() {
     const figure = document.getElementById("wizard-size-figure");
     const output = document.getElementById("wizard-size-output");
-    const pct = ((state.sizeCm - 10) / 30) * 100;
-    if (figure) figure.style.height = pct + "%";
+    const item = getFigureItem(state.figureKey);
+    if (figure) {
+      if (item) figure.src = global.Irem.Products.photoUrl(item, 1, "m");
+      figure.style.height = (state.sizeCm / 40) * 100 + "%";
+    }
     if (output) output.textContent = state.sizeCm + " cm";
   }
 
@@ -363,9 +341,7 @@
     const back = document.getElementById("wizard-back");
     const next = document.getElementById("wizard-next");
     if (back) back.hidden = state.step === 1;
-    if (next) {
-      next.textContent = state.step === TOTAL_STEPS ? t("wizard.finish") : t("wizard.next");
-    }
+    if (next) next.hidden = state.step === TOTAL_STEPS;
 
     if (state.step === 2) {
       updateColorStepCopy();
@@ -373,10 +349,17 @@
       updatePaletteLabel();
     }
 
+    if (state.step === 3) updateSizeVisual();
+
     if (state.step === 4) {
       if (!state.orderRef) state.orderRef = generateOrderRef();
       renderSummary();
     }
+  }
+
+  /** A new step starts at its title, not where the last one was scrolled to. */
+  function showWizardTop() {
+    if (wizardEl.getBoundingClientRect().top < 0) wizardEl.scrollIntoView();
   }
 
   function validateCurrentStep() {
@@ -435,20 +418,15 @@
 
     if (target.id === "wizard-next") {
       if (!validateCurrentStep()) return;
-      if (state.step < TOTAL_STEPS) goToStep(state.step + 1);
-      else {
-        const notesEl = document.getElementById("wizard-notes");
-        if (notesEl instanceof HTMLTextAreaElement) state.notes = notesEl.value;
-        renderSummary();
-        var sendActions = document.getElementById("wizard-send-actions");
-        if (sendActions && sendActions.scrollIntoView) {
-          sendActions.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        }
-      }
+      goToStep(state.step + 1);
+      showWizardTop();
       return;
     }
 
-    if (target.id === "wizard-back") goToStep(state.step - 1);
+    if (target.id === "wizard-back") {
+      goToStep(state.step - 1);
+      showWizardTop();
+    }
   }
 
   function onWizardInput(e) {
@@ -458,29 +436,21 @@
     updateSizeVisual();
   }
 
-  function ensurePageUsable() {
-    if (global.Irem && global.Irem.Nav && global.Irem.Nav.resetNav) {
-      global.Irem.Nav.resetNav();
-    }
-  }
-
   function bindWizard() {
     if (wizardBound || document.body.dataset.page !== "ozel") return;
 
     wizardEl = document.querySelector("[data-wizard]");
     if (!wizardEl) return;
 
-    ensurePageUsable();
     wizardBound = true;
     state.orderRef = generateOrderRef();
 
+    selectFigureFromUrl();
     renderFigureGrid();
     renderPalette();
     updateColorStepCopy();
     updateSizeVisual();
     goToStep(1);
-
-    if (global.Irem && global.Irem.I18n) global.Irem.I18n.apply(wizardEl);
 
     wizardEl.addEventListener("click", onWizardClick);
     wizardEl.addEventListener("input", onWizardInput);
@@ -529,16 +499,5 @@
     });
   }
 
-  function boot() {
-    function tryBind() {
-      if (document.body.dataset.page === "ozel") bindWizard();
-    }
-
-    document.addEventListener("amigura:ready", tryBind, { once: true });
-    window.addEventListener("pageshow", function () {
-      if (document.body.dataset.page === "ozel") ensurePageUsable();
-    });
-  }
-
-  boot();
+  document.addEventListener("amigura:ready", bindWizard, { once: true });
 })(typeof window !== "undefined" ? window : globalThis);

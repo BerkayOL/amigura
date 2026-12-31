@@ -1,348 +1,275 @@
-﻿(function (g) {
+(function (g) {
   "use strict";
   g.Irem = g.Irem || {};
   g.Irem.locales = g.Irem.locales || {};
   g.Irem.locales.en = {
   "meta": {
-    "homeTitle": "Amigurumirem | Handmade Amigurumi Collection",
-    "homeDesc": "Amigurumirem — Luxury handmade amigurumi crafted in organic yarn. Discover the collection and order via Instagram.",
-    "ozelTitle": "Custom Order | Amigurumirem",
-    "ozelDesc": "Amigurumirem custom orders — design your dream amigurumi figure in our four-step personalisation wizard.",
+    "homeTitle": "Handmade Amigurumi and Custom Orders | Amigurumirem",
+    "homeDesc": "Crocheted dolls, bags and made-to-order figures. See models and prices, then order on Instagram or WhatsApp.",
+    "ozelTitle": "Custom Amigurumi Order | Amigurumirem",
+    "ozelDesc": "Choose the figure, colours and size, then send your custom amigurumi request on Instagram or WhatsApp.",
     "thanksTitle": "Thank You | Amigurumirem",
     "thanksDesc": "Thank you for your order. Care tips, studio updates, and ways to stay in touch.",
     "kvkkTitle": "Privacy Policy | Amigurumirem",
     "iadeTitle": "Returns & Cancellation | Amigurumirem",
     "kvkkDesc": "Amigurumirem Privacy Policy — how we collect, use, and protect personal data on our showcase website.",
-    "iadeDesc": "Amigurumirem returns and cancellation policy — Instagram orders and made-to-order exceptions.",
-    "productTitle": "Product | Amigurumirem",
-    "productDesc": "Handmade amigurumi product details — explore and order through Instagram."
+    "iadeDesc": "Amigurumirem returns and cancellation policy — Instagram orders and made-to-order exceptions."
   },
   "nav": {
-    "collection": "Collection",
-    "custom": "Custom Order",
+    "collection": "Models",
+    "custom": "Custom order",
     "about": "About",
     "contact": "Contact",
-    "home": "Amigurumirem — Home",
-    "brandTagline": "Handmade Atelier",
+    "home": "Amigurumirem home page",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "menuLabel": "Main menu",
-    "menuMobile": "Mobile menu",
-    "instagram": "Follow on Instagram",
-    "drawerPrefs": "Preferences",
-    "drawerTheme": "Theme"
+    "instagram": "Follow on Instagram"
   },
   "theme": {
     "toDark": "Dark theme",
-    "toLight": "Light theme",
-    "light": "Light",
-    "dark": "Dark"
+    "toLight": "Light theme"
   },
   "lang": {
-    "label": "Language",
-    "tr": "Turkish",
-    "en": "English"
+    "label": "Language"
   },
   "a11y": {
     "skip": "Skip to content"
   },
   "hero": {
-    "eyebrow": "Amigurumirem · Handmade Art",
-    "title": "Love, Stitch by Stitch",
-    "subtitle": "Every figure is patiently crocheted with warmth and care. Discover the finest handcraft in our signature amigurumi collection.",
-    "cta": "Explore Collection",
-    "ctaAria": "Browse the amigurumi collection"
-  },
-  "trust": {
-    "label": "Trust and quality",
-    "handmade": "Handmade",
-    "organic": "Organic yarn",
-    "instagram": "Order on Instagram",
-    "kvkk": "Privacy compliant"
+    "title": "Toys and bags, crocheted by hand",
+    "subtitle": "Amigurumi toys, paper yarn bags and made-to-order figures, each one crocheted by İrem.",
+    "cta": "See the models",
+    "custom": "Order a custom one"
   },
   "products": {
-    "sectionLabel": "Product collection",
-    "eyebrow": "Collection",
-    "title": "Carefully Crocheted Pieces",
-    "lead": "From Barbie to Sonic, crochet bags to nostalgic phones — each piece is made stitch by stitch. Find your favourite and order on Instagram.",
+    "title": "Models and prices",
     "barbie": {
       "name": "Barbie Amigurumi",
-      "desc": "Classic Barbie silhouette with signature pink tones, detailed hair and a delicate dress finish.",
+      "desc": "Crocheted Barbie doll with a pink outfit, white cowboy hat and curly blonde hair.",
       "price": "₺1,150",
       "careWash": "Cold wash (30°C), mild detergent.",
-      "careSize": "Approx. 20 cm sitting.",
-      "careSafety": "Safe embroidered eyes; organic cotton yarn."
+      "careSize": "Approx. 20 cm sitting."
     },
     "elsa": {
       "name": "Elsa Amigurumi",
-      "desc": "Arendelle princess with ice-blue gown, braided hair and snowflake accents.",
+      "desc": "Crocheted Elsa doll with a blue dress, cape, crown and long braided hair.",
       "price": "₺1,190",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 19 cm sitting.",
-      "careSafety": "Hand-embroidered details; soft-touch yarn."
+      "careSize": "Approx. 19 cm sitting."
     },
     "olaf": {
       "name": "Olaf Amigurumi",
-      "desc": "Beloved snowman with carrot nose, twig arms and a warm cheerful smile.",
+      "desc": "Crocheted Olaf with a carrot nose, twig arms and a blue scarf, about 30 cm tall.",
       "price": "₺890",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 30 cm.",
-      "careSafety": "Child-safe stitching and embroidered eyes."
+      "careSize": "Approx. 30 cm."
     },
     "moana": {
       "name": "Moana Amigurumi",
-      "desc": "Brave wayfinder with tropical colours, spirited expression and hand-finished accessories.",
+      "desc": "Crocheted Moana doll with a flower crown, wavy hair and her oar.",
       "price": "₺950",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 18 cm sitting.",
-      "careSafety": "Organic cotton yarn; hand-finished quality check."
+      "careSize": "Approx. 18 cm sitting."
     },
     "maui": {
       "name": "Maui Amigurumi",
-      "desc": "Legendary demigod with bold silhouette, tattoo-style details and signature topknot.",
+      "desc": "Crocheted Maui figure with long hair, stitched tattoos and his hook.",
       "price": "₺1,150",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 20 cm sitting.",
-      "careSafety": "Limited run; careful hand embroidery."
+      "careSize": "Approx. 20 cm sitting."
     },
     "harryPotter": {
       "name": "Harry Potter Amigurumi",
-      "desc": "The beloved wizard with round glasses, a Gryffindor scarf, and a star-embroidered hat.",
+      "desc": "Crocheted Harry Potter doll with round glasses, black robe, hat and striped scarf.",
       "price": "₺990",
       "careWash": "Cold wash (30°C), mild detergent.",
-      "careSize": "Approx. 18 cm in a seated pose.",
-      "careSafety": "Secure embroidered eyes."
+      "careSize": "Approx. 18 cm in a seated pose."
     },
     "hermione": {
       "name": "Hermione Granger Amigurumi",
-      "desc": "Brown curly hair, Hogwarts uniform, and wand detail — the clever hero of the trio.",
+      "desc": "Crocheted Hermione Granger doll with curly brown hair, robe and striped scarf.",
       "price": "₺990",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm in a seated pose.",
-      "careSafety": "Organic cotton yarn with hand-embroidered details."
+      "careSize": "Approx. 17 cm in a seated pose."
     },
     "malefiz": {
       "name": "Maleficent Amigurumi",
-      "desc": "A striking villain in black cape, horned headpiece, and rich purple accents.",
+      "desc": "Crocheted Maleficent doll with a horned headpiece, long black dress and staff.",
       "price": "₺1,290",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 19 cm tall (including headpiece).",
-      "careSafety": "Limited edition; quality-checked handcraft."
+      "careSize": "Approx. 19 cm tall (including headpiece)."
     },
     "ronald": {
       "name": "Ron Weasley Amigurumi",
-      "desc": "Ginger hair, Gryffindor jumper, and a warm loyal smile — Harry's steadfast friend.",
+      "desc": "Crocheted Ron Weasley doll with ginger hair, black robe and striped scarf.",
       "price": "₺890",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm in a seated pose.",
-      "careSafety": "Secure stitching and embroidered eyes."
+      "careSize": "Approx. 17 cm in a seated pose."
     },
     "wednesday": {
       "name": "Wednesday Amigurumi",
-      "desc": "Iconic Addams daughter with black dress, braided hair and signature solemn expression.",
+      "desc": "Crocheted Wednesday Addams doll with a black tulle dress and long black hair.",
       "price": "₺990",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 18 cm sitting.",
-      "careSafety": "Collector piece; handcrafted details."
+      "careSize": "Approx. 18 cm sitting."
     },
     "thing": {
       "name": "Thing Amigurumi",
-      "desc": "Charming hand figure from the Wednesday universe with expressive finger details.",
+      "desc": "Crocheted Thing, Wednesday's helping hand, with stitched scars.",
       "price": "₺690",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 12 cm.",
-      "careSafety": "Decorative and play-friendly; secure stitching."
+      "careSize": "Approx. 12 cm."
     },
     "pugsleyAddams": {
       "name": "Pugsley Addams Amigurumi",
-      "desc": "Cheerful Addams family member with striped jumper and playful expression.",
+      "desc": "Crocheted Pugsley Addams doll with a black and white striped jumper and black trousers.",
       "price": "₺890",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm sitting.",
-      "careSafety": "Organic cotton yarn; embroidered eyes."
+      "careSize": "Approx. 17 cm sitting."
     },
     "enidSinclair": {
       "name": "Enid Sinclair Amigurumi",
-      "desc": "Colourful Wednesday character with pastel tones, bright expression and detailed hair.",
+      "desc": "Crocheted Enid Sinclair doll with pink hair, a cream dress and boots.",
       "price": "₺950",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 18 cm sitting.",
-      "careSafety": "Soft-touch yarn; hand-finished accessories."
+      "careSize": "Approx. 18 cm sitting."
     },
     "kuromi": {
       "name": "Kuromi Amigurumi",
-      "desc": "Sanrio favourite with black-pink palette, iconic hood and mischievous charm.",
+      "desc": "Crocheted Kuromi with a black hood, lilac details and a tail.",
       "price": "₺890",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 16 cm sitting.",
-      "careSafety": "Safe embroidered eyes; organic yarn."
+      "careSize": "Approx. 16 cm sitting."
     },
     "myMelody": {
       "name": "My Melody Amigurumi",
-      "desc": "Sanrio classic with pink hood, soft ear details and sweet pastel tones.",
+      "desc": "Crocheted My Melody with a pink hood and long ears.",
       "price": "₺890",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 16 cm sitting.",
-      "careSafety": "Hand-embroidered details; soft cotton yarn."
+      "careSize": "Approx. 16 cm sitting."
     },
     "sonicBlue": {
-      "name": "Blue Sonic Amigurumi",
-      "desc": "Legendary hedgehog in vivid blue with dynamic pose and iconic shoe details.",
+      "name": "Sonic Amigurumi",
+      "desc": "Crocheted Sonic with blue spikes, white gloves and red shoes.",
       "price": "₺850",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm sitting.",
-      "careSafety": "Secure stitching; collector-friendly toy."
+      "careSize": "Approx. 17 cm sitting."
     },
     "sonicRed": {
-      "name": "Red Sonic Amigurumi",
-      "desc": "Special-series hedgehog in bold red with energetic expression and detailed accessories.",
+      "name": "Knuckles Amigurumi",
+      "desc": "Crocheted Knuckles in red, with big white gloves and colourful shoes.",
       "price": "₺850",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm sitting.",
-      "careSafety": "Limited edition; quality-controlled handcraft."
+      "careSize": "Approx. 17 cm sitting."
     },
     "sonicBlack": {
-      "name": "Black Sonic Amigurumi",
-      "desc": "Modern variant in deep tones with sleek silhouette and speed-line accents.",
+      "name": "Shadow Amigurumi",
+      "desc": "Crocheted Shadow with black and red spikes and white gloves.",
       "price": "₺850",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 17 cm sitting.",
-      "careSafety": "Organic cotton yarn; safe embroidered eyes."
+      "careSize": "Approx. 17 cm sitting."
     },
     "tails": {
       "name": "Tails Amigurumi",
-      "desc": "Sonic's loyal friend Miles with orange fur, twin tails and curious expression.",
+      "desc": "Crocheted Tails in yellow and white, with big ears and red shoes.",
       "price": "₺950",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 16 cm sitting.",
-      "careSafety": "Hand-finished tail detail; soft-touch yarn."
+      "careSize": "Approx. 16 cm sitting."
     },
     "lolSurpriseDoll": {
       "name": "LOL Surprise Doll Amigurumi",
-      "desc": "LOL-inspired doll figure with bold colours, fashion accessories and collector appeal.",
+      "desc": "Crocheted LOL doll with colourful hair and a unicorn horn, about 50 cm tall including the horn.",
       "price": "₺990",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 50 cm standing, including the horn.",
-      "careSafety": "Safe embroidered eyes; gift-ready finish."
+      "careSize": "Approx. 50 cm standing, including the horn."
     },
     "crossbodyPaperBag": {
       "name": "Crossbody Paper Rope Bag",
-      "desc": "Hand-crocheted paper yarn crossbody with everyday-ready elegant silhouette.",
+      "desc": "Crossbody bag crocheted from mustard paper yarn, with a flap and a long strap.",
       "price": "₺1,290",
       "careWash": "Spot clean with a damp cloth; do not machine wash.",
-      "careSize": "Approx. 22 x 18 cm body.",
-      "careSafety": "Durable paper yarn; metal hardware detail."
+      "careSize": "Approx. 22 x 18 cm body."
     },
     "lavenderClutch": {
       "name": "Lavender Paper Rope Clutch",
-      "desc": "Hand-crocheted lavender clutch in paper yarn with a minimal refined design.",
+      "desc": "Shoulder bag crocheted from lavender paper yarn, with a scalloped flap.",
       "price": "₺1,150",
       "careWash": "Spot clean with a damp cloth; do not machine wash.",
-      "careSize": "Approx. 20 x 14 cm.",
-      "careSafety": "Lightweight and durable; ideal for special occasions."
+      "careSize": "Approx. 20 x 14 cm."
     },
     "nostalgicPhoneBlue": {
       "name": "Nostalgic Blue Cord Phone",
-      "desc": "Retro corded phone shape in blue pastel tones — decorative crochet piece.",
+      "desc": "Decorative blue crocheted phone, shaped like an old home telephone with handset and keypad.",
       "price": "₺590",
       "careWash": "Clean with a dry cloth.",
-      "careSize": "Approx. 18 cm tall.",
-      "careSafety": "Decorative item; not a functional phone."
+      "careSize": "Approx. 18 cm tall."
     },
     "nostalgicPhonePink": {
       "name": "Nostalgic Pink Cord Phone",
-      "desc": "Corded phone figure in pink tones — vintage decor and collector piece.",
+      "desc": "Decorative pink crocheted phone, shaped like an old home telephone with handset and keypad.",
       "price": "₺590",
       "careWash": "Clean with a dry cloth.",
-      "careSize": "Approx. 18 cm tall.",
-      "careSafety": "Decorative item; charming nursery accent."
+      "careSize": "Approx. 18 cm tall."
     },
     "nostalgicPhoneOrange": {
       "name": "Nostalgic Orange Cord Phone",
-      "desc": "Orange retro phone design with cord detail and nostalgic crochet texture.",
+      "desc": "Decorative orange crocheted phone, shaped like an old home telephone with handset and keypad.",
       "price": "₺590",
       "careWash": "Clean with a dry cloth.",
-      "careSize": "Approx. 18 cm tall.",
-      "careSafety": "Decorative item; display-shelf ready."
+      "careSize": "Approx. 18 cm tall."
     },
     "fruitSet": {
       "name": "Fruit Set Amigurumi",
-      "desc": "Apples, pears and more — colourful fruit figures for play and decor.",
+      "desc": "Crocheted fruit such as apples, pears, cherries and oranges. Ask us what the set includes.",
       "price": "₺750",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 8-12 cm per piece.",
-      "careSafety": "Suitable for play kitchens and learning play."
+      "careSize": "Approx. 8-12 cm per piece."
     },
     "vegetableSet": {
       "name": "Vegetable Set Amigurumi",
-      "desc": "Vegetable figures in fresh colours — set for kitchen play and decorative display.",
+      "desc": "Crocheted vegetables such as aubergine, tomato and pumpkin. Ask us what the set includes.",
       "price": "₺690",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 8-14 cm per piece.",
-      "careSafety": "Soft yarn; safe handcraft finish."
+      "careSize": "Approx. 8-14 cm per piece."
     },
     "trexDinosaur": {
       "name": "T-Rex Dinosaur Amigurumi",
-      "desc": "Children's favourite dinosaur in green tones with bold stance and cute expression.",
+      "desc": "Crocheted T-Rex dinosaur with an orange body and big eyes.",
       "price": "₺950",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 20 cm sitting.",
-      "careSafety": "Limited edition; safe embroidered eyes."
+      "careSize": "Approx. 20 cm sitting."
     }
   },
-  "product": {
-    "buy": "View on Instagram",
-    "buyGift": "Send as a Gift",
-    "care": "Care & sizing",
-    "intentLabel": "How are you ordering?",
-    "intentSelf": "For myself",
-    "intentGift": "As a gift",
-    "giftTip": "Complimentary gift wrapping on request",
-    "buyAria": "Buy {name} on Instagram",
-    "buyGiftAria": "Order {name} as a gift on Instagram",
-    "careAria": "{name} care and size guide",
-    "alt": "{name} — handmade Amigurumirem amigurumi",
-    "viewAria": "View {name} product details"
-  },
   "pdp": {
-    "breadcrumb": "Collection",
+    "breadcrumb": "Models",
+    "crumbs": "Breadcrumb",
     "notFoundTitle": "Product not found",
-    "notFoundLead": "Please return to the collection and try again.",
-    "notFoundCta": "Back to collection",
-    "galleryLabel": "Product images",
-    "highlights": "Highlights",
-    "careTab": "Care",
-    "returnsTab": "Returns and process",
+    "notFoundLead": "This product may have been removed or its address may have changed.",
+    "notFoundCta": "Back to models",
+    "photos": "Photos of {name}",
+    "photo": "Show photo {n}",
+    "alt": "{name}, crocheted by hand, photo {n}",
+    "gift": "Add a gift wrapping request to my WhatsApp message",
+    "instagram": "Order on Instagram",
+    "whatsapp": "Message on WhatsApp",
+    "order": "Order",
+    "waMessage": "Hello, I would like to order {name}. {url}",
+    "waGift": "I would also like gift wrapping.",
+    "size": "Size",
+    "washing": "Care",
+    "material": "Material",
+    "paper": "Paper yarn",
+    "customHint": "Need another colour or size?",
+    "customLink": "Order a custom one",
+    "returns": "Cancellation and returns",
     "returnsBody": "Ready-made collection pieces can be returned within 14 days of delivery. Custom-made orders cannot be returned. If your item arrives damaged or incomplete, send us a photo within 48 hours.",
     "returnsLink": "Read the full cancellation and return terms",
+    "share": "Share this model",
+    "shareCopied": "Link copied",
     "similarTitle": "You may also like",
-    "similarLead": "More lovingly crocheted pieces from the same studio.",
-    "stickyBuy": "View on Instagram",
-    "trustHeading": "Shop with confidence",
-    "trustSub": "Every piece leaves our studio with the same care we put into every stitch.",
-    "checkoutHeading": "Order",
-    "checkoutSub": "Order via the Instagram post",
-    "verifiedNote": "Fast, personal contact via Instagram DM",
-    "deliveryNote": "Careful packaging for handmade pieces",
-    "handmadeNote": "Finished by hand, one stitch at a time"
-  },
-  "status": {
-    "inStock": "In stock",
-    "custom7": "Made to order — 7 days",
-    "limited": "Limited edition — 2 left"
-  },
-  "atelier": {
-    "eyebrow": "From the Studio",
-    "title": "Latest Studio Posts",
-    "region": "Studio photo gallery",
-    "cta": "Follow on Instagram",
-    "viewOnIg": "{alt} — view on Instagram",
-    "post1": "Organic yarn skein in the studio",
-    "post2": "Hand-crocheted amigurumi work in progress",
-    "post3": "Hook and yarn detail",
-    "post4": "Gift wrap preparation",
-    "post5": "Pastel yarn colour palette",
-    "post6": "Finished amigurumi figure"
+    "metaSuffix": "Order on Instagram or WhatsApp.",
+    "independent": "Crocheted by hand in an independent workshop, with no official connection to the brand that owns the character."
   },
   "reviews": {
     "eyebrow": "Happy Hands",
@@ -381,90 +308,48 @@
       "product": "Maui Amigurumi"
     }
   },
-  "quickview": {
-    "scarcityLimited": "Limited series — may sell out today",
-    "scarcityCustom": "Made to order — limited capacity",
-    "socialProofLabel": "Verified buyer review",
-    "socialProofCta": "See more reviews"
-  },
   "process": {
-    "eyebrow": "Stitch by Stitch",
-    "title": "From Studio to Your Story",
-    "lead": "Every figure goes through four careful stages. Follow the journey of handcraft below.",
-    "s1title": "Yarn Selection",
-    "s1text": "Premium organic cotton yarns are chosen one by one; colour and texture match your figure's character.",
+    "title": "How is a figure made?",
+    "s1title": "Choosing yarn",
+    "s1text": "Colour and texture are picked to suit the figure.",
     "s2title": "Crocheting",
-    "s2text": "Each piece starts with a magic ring and takes shape stitch by stitch in Irem's hands - patience and rhythm come alive.",
+    "s2text": "Every piece starts as a small ring and grows stitch by stitch in İrem's hands.",
     "s3title": "Details",
-    "s3text": "Safe eyes, nose and accessories; every seam is quality-checked for a flawless expression.",
-    "s4title": "Packaging",
-    "s4text": "Your figure is wrapped in careful gift packaging and checked with love once more before shipping."
+    "s3text": "Eyes, nose, hair and accessories are worked one by one.",
+    "s4title": "Packing",
+    "s4text": "The figure is checked one last time and packed with care."
   },
   "about": {
-    "eyebrow": "Amigurumirem",
-    "titleLine1": "A Dream in Every Stitch,",
-    "titleAccent": "Love in Every Touch",
-    "lead": "Amigurumirem is a design studio that champions the warmth of handcraft and organic fibres against mass production.",
-    "text": "Every amigurumi crocheted by founder Irem with premium organic cotton is more than a toy - safe for your children and a memory for you. We bring nature and wonder home.",
-    "imgAlt": "Amigurumirem studio — handmade amigurumi"
-  },
-  "newsletter": {
-    "eyebrow": "News from the Studio",
-    "title": "Be first to discover new collections",
-    "lead": "We share new figures on our Instagram account. You can also message us on WhatsApp with any questions.",
-    "follow": "Follow on Instagram",
-    "whatsapp": "Message on WhatsApp"
+    "title": "İrem's workshop",
+    "text": "Amigurumirem is a small workshop that chooses handwork over mass production. İrem crochets every doll, bag and figure here with her own hands.",
+    "text2": "New pieces appear on Instagram first.",
+    "link": "Follow on Instagram",
+    "imgAlt": "Close-up of the scalloped flap and flower motifs on the lavender paper yarn bag"
   },
   "contact": {
-    "heading": "Contact",
-    "eyebrow": "Get in Touch",
-    "lead": "Questions about the collection, custom orders or collaborations - we'd love to hear from you.",
-    "phone": "+90\u00a0534\u00a0017\u00a052\u00a072"
+    "heading": "Write to us",
+    "lead": "Get in touch with any question about orders, prices or delivery.",
+    "whatsapp": "Message on WhatsApp"
   },
   "footer": {
     "socialNav": "Social and contact links",
     "legalNav": "Legal information",
     "email": "Email",
     "whatsapp": "WhatsApp",
-    "kvkk": "Privacy Policy",
-    "returns": "Returns & Cancellation",
+    "kvkk": "Privacy",
+    "returns": "Cancellation and returns",
     "copy": "2026 Amigurumirem. All rights reserved."
-  },
-  "modal": {
-    "close": "Close dialog",
-    "handoffTitle": "Redirecting to Instagram",
-    "handoffLoading": "Redirecting you to the product post on Instagram…",
-    "handoffLead": "You are being redirected to the product post on Instagram to place your order or send a message. Each piece is handmade with care in the Amigurumirem studio.",
-    "handoffLi1": "Official @amigurumi__rem Instagram account",
-    "handoffLi2": "Quick contact and orders via DM",
-    "handoffLi3": "Careful packaging for handmade items",
-    "handoffLi4": "Direct service from our studio",
-    "handoffGo": "Go Now",
-    "careTitle": "{name} — Care & Size",
-    "careLead": "Tips to enjoy your handmade piece for years.",
-    "careWash": "Care",
-    "careSize": "Size reference",
-    "careSafety": "Safety",
-    "ok": "OK",
-    "quickViewCta": "View on Instagram",
-    "quickViewOrganic": "Organic Cotton",
-    "quickViewCareTitle": "Care & Size",
-    "quickViewTrust1": "Secure contact via Instagram",
-    "quickViewTrust2": "Careful packaging and attentive delivery",
-    "quickViewTrust3": "100% handmade quality"
   },
   "cookie": {
     "title": "Cookie preferences",
-    "text": "We use essential cookies so the site works securely. Choose an option to save your preference; third-party analytics are currently disabled.",
-    "link": "Privacy Policy",
-    "linkSuffix": "for full details.",
-    "essential": "Essential Only",
-    "accept": "Accept All"
+    "text": "This site only remembers your language, theme and cookie choice. Third-party analytics are off.",
+    "link": "Privacy policy",
+    "essential": "Essential only",
+    "accept": "Accept"
   },
   "sound": {
-    "on": "Mute sounds",
-    "off": "Enable sounds",
-    "label": "Sound"
+    "on": "Turn sounds off",
+    "off": "Turn sounds on"
   },
   "palette": {
     "peach": "Peach",
@@ -653,8 +538,8 @@
         "corn": "Corn yellow"
       },
       "trexDinosaur": {
-        "green": "Jungle green",
-        "belly": "Light green belly",
+        "green": "Brick orange",
+        "belly": "Light orange spots",
         "teeth": "White teeth",
         "eyes": "Black eyes",
         "tongue": "Red tongue"
@@ -662,16 +547,15 @@
     }
   },
   "wizard": {
-    "eyebrow": "Your Dream Figure",
-    "title": "Custom Order Wizard",
-    "lead": "Design your figure in four steps. Send the summary to our studio via Instagram DM or WhatsApp.",
+    "title": "Custom amigurumi order",
+    "lead": "Choose the figure, colours and size, then send us the summary on Instagram, WhatsApp or by e-mail.",
     "stepsLabel": "Order steps",
     "stepFigure": "Figure",
     "stepColor": "Color",
     "stepSize": "Size",
     "stepSummary": "Summary",
-    "figureTitle": "Choose figure type",
-    "figureLead": "Design a custom figure inspired by our collection characters.",
+    "figureTitle": "Which figure?",
+    "figureLead": "Pick the closest model. You can describe your changes in the last step.",
     "figureGroup": "Figure type",
     "barbie": "Barbie",
     "elsa": "Elsa",
@@ -688,9 +572,9 @@
     "enidSinclair": "Enid Sinclair",
     "kuromi": "Kuromi",
     "myMelody": "My Melody",
-    "sonicBlue": "Blue Sonic",
-    "sonicRed": "Red Sonic",
-    "sonicBlack": "Black Sonic",
+    "sonicBlue": "Sonic",
+    "sonicRed": "Knuckles",
+    "sonicBlack": "Shadow",
     "tails": "Tails",
     "lolSurpriseDoll": "LOL Doll",
     "crossbodyPaperBag": "Crossbody Bag",
@@ -701,30 +585,30 @@
     "fruitSet": "Fruit Set",
     "vegetableSet": "Vegetable Set",
     "trexDinosaur": "T-Rex Dinosaur",
-    "colorTitle": "Your colour palette",
-    "colorTitleCharacter": "{figure} — character colours",
-    "colorLeadCharacter": "Authentic tones for {figure}. Select the colours you want to emphasise (up to 4).",
-    "colorLead": "Choose up to 4 tones from the general palette.",
+    "colorTitle": "Which colours?",
+    "colorTitleCharacter": "Colours for {figure}",
+    "colorLeadCharacter": "Pick the colours you want to stand out, up to 4.",
+    "colorLead": "You can pick up to 4 colours.",
     "colorGroup": "Colour selection",
     "colorSelected": "Selected: {value}",
-    "colorNone": "Selected: -",
+    "colorNone": "No colour selected yet",
     "colorMax": "You can choose up to 4 colours. Remove one of your selected colours to add another.",
-    "sizeTitle": "Size",
+    "sizeTitle": "How big should it be?",
     "sizeLead": "Approximate sitting height (10-40 cm).",
     "sizeLabel": "Size:",
-    "notesTitle": "Notes & summary",
+    "notesTitle": "Final check",
     "notesLead": "Add name, date or special details.",
     "notesLabel": "Additional notes",
     "notesPlaceholder": "E.g. pink ribbon, name embroidery...",
     "disclaimer": "Custom orders may have different return terms as they are made to order.",
-    "mailSend": "Send via Email",
-    "waSend": "Send via WhatsApp",
-    "igSend": "Send via Instagram DM",
+    "mailSend": "Send by e-mail",
+    "waSend": "Send on WhatsApp",
+    "igSend": "Send on Instagram",
     "igCopied": "Order summary copied. Paste it into your Instagram message.",
     "igCopyFailed": "The summary could not be copied automatically. Copy the summary above and paste it into your Instagram message.",
     "back": "Back",
     "next": "Next",
-    "finish": "Complete Request",
+    "finish": "Prepare summary",
     "errFigure": "Please select a figure type.",
     "errColor": "Select at least one colour.",
     "ref": "Reference",
@@ -740,25 +624,34 @@
     "msgFigure": "Figure",
     "msgColors": "Colours",
     "msgSize": "Size",
-    "msgNotes": "Notes"
+    "msgNotes": "Notes",
+    "how": "What happens next?",
+    "how1": "You send us the summary.",
+    "how2": "We agree on price and delivery time by message.",
+    "how3": "İrem starts crocheting once you confirm.",
+    "faq": "Common questions",
+    "q1": "What sizes are possible?",
+    "a1": "The form covers 10 to 40 cm. For another size, tell us in the notes.",
+    "q2": "How many colours can I choose?",
+    "a2": "The form takes up to 4 colours. Add any other details in the notes.",
+    "q3": "Can I return a custom order?",
+    "a3": "Made-to-order items cannot be returned under the right of withdrawal. If yours arrives damaged or incomplete, write to us within 48 hours."
   },
   "thanks": {
     "email": "Email",
-    "eyebrow": "Amigurumirem",
     "title": "Thank you for your order",
-    "lead": "Your package was prepared with care. This little figure left our studio with love - may it warm your memories for years.",
+    "lead": "Your parcel was packed with care. We hope this little figure stays a happy memory for years.",
     "careTitle": "Care tips",
     "care1": "Cold wash (30C) or delicate cycle; use mild detergent.",
     "care2": "Lay flat to dry; avoid tumble dryers.",
     "care3": "Avoid prolonged direct sun to keep colours vibrant.",
     "care4": "For small marks, a lightly damp cloth is enough.",
     "socialTitle": "Follow us",
-    "socialLead": "Join us on social media for studio moments, new collections and custom order news.",
+    "socialLead": "We share new figures and custom order news on Instagram.",
     "socialNav": "Social media links",
-    "home": "Back to Collection"
+    "home": "Back to models"
   },
   "legal": {
-    "eyebrow": "Legal Information",
     "contactHeading": "Contact",
     "emailCta": "Contact us by email",
     "privacy": {
@@ -774,7 +667,26 @@
       "contactLead": "For return questions:"
     }
   },
-  "sticky_order": "Custom Order",
-  "sticky_whatsapp": "WhatsApp Support"
+  "filter": {
+    "label": "Filter models",
+    "all": "All",
+    "film": "Tales and films",
+    "potter": "Harry Potter",
+    "wednesday": "Wednesday",
+    "sonic": "Sonic",
+    "sanrio": "Kuromi and My Melody",
+    "canta": "Bags and phones",
+    "oyuncak": "Fruit, veg, dinosaur",
+    "count": "{n} models"
+  },
+  "custom": {
+    "title": "Let's crochet the figure you have in mind",
+    "text": "Pick the figure, colours and size. Send us the summary on WhatsApp or Instagram and we will agree on price and delivery together.",
+    "cta": "Prepare a custom order"
+  },
+  "error": {
+    "title": "Page not found",
+    "lead": "This page may have been removed or its address may have changed."
+  }
 };
 })(typeof window !== "undefined" ? window : globalThis);

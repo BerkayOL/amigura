@@ -5,22 +5,13 @@
   "use strict";
 
   const SOUND_STORAGE_KEY = "amigura-sound";
-  const SOUND_CLICK_WAV = "assets/sounds/click.wav";
-  const SOUND_CLICK_MP3 = "assets/sounds/click.mp3";
-  const SOUND_RUSTLE_WAV = "assets/sounds/rustle.wav";
-  const SOUND_RUSTLE_MP3 = "assets/sounds/rustle.mp3";
   const SOUND_VOLUME = 0.05;
   const RUSTLE_VOLUME = 0.04;
   const RUSTLE_DEBOUNCE_MS = 400;
 
   /** @type {AudioContext | null} */
   let audioCtx = null;
-  /** @type {AudioBuffer | null} */
-  let clickBuffer = null;
-  /** @type {AudioBuffer | null} */
-  let rustleBuffer = null;
   let soundEnabled = false;
-  let soundAssetsLoading = false;
   let lastRustleAt = 0;
   let delightBound = false;
   let delightInitialized = false;
@@ -43,9 +34,7 @@
             return k;
           };
     toggle.setAttribute("aria-pressed", String(soundEnabled));
-    toggle.setAttribute("aria-label", soundEnabled ? t("sound.on") : t("sound.off"));
-    toggle.setAttribute("title", soundEnabled ? t("sound.on") : t("sound.off"));
-    toggle.classList.toggle("is-sound-on", soundEnabled);
+    toggle.textContent = t(soundEnabled ? "sound.on" : "sound.off");
   }
 
   function ensureAudioContext() {
@@ -54,46 +43,6 @@
     if (!Ctx) return null;
     audioCtx = new Ctx();
     return audioCtx;
-  }
-
-  /**
-   * @param {string} url
-   * @returns {Promise<AudioBuffer | null>}
-   */
-  function loadAudioBuffer(url) {
-    const actx = ensureAudioContext();
-    if (!actx) return Promise.resolve(null);
-
-    return fetch(url)
-      .then(function (res) {
-        if (!res.ok) return null;
-        return res.arrayBuffer();
-      })
-      .then(function (buf) {
-        if (!buf || !audioCtx) return null;
-        return audioCtx.decodeAudioData(buf);
-      })
-      .catch(function () {
-        return null;
-      });
-  }
-
-  function loadSoundAssets() {
-    if (soundAssetsLoading || (clickBuffer && rustleBuffer)) return;
-    soundAssetsLoading = true;
-
-    Promise.all([
-      loadAudioBuffer(SOUND_CLICK_WAV).then(function (b) {
-        return b || loadAudioBuffer(SOUND_CLICK_MP3);
-      }),
-      loadAudioBuffer(SOUND_RUSTLE_WAV).then(function (b) {
-        return b || loadAudioBuffer(SOUND_RUSTLE_MP3);
-      }),
-    ]).then(function (buffers) {
-      if (buffers[0]) clickBuffer = buffers[0];
-      if (buffers[1]) rustleBuffer = buffers[1];
-      soundAssetsLoading = false;
-    });
   }
 
   /**
@@ -109,20 +58,7 @@
       actx.resume();
     }
 
-    const buffer = type === "click" ? clickBuffer : rustleBuffer;
     const volume = type === "click" ? SOUND_VOLUME : RUSTLE_VOLUME;
-
-    if (buffer) {
-      const source = actx.createBufferSource();
-      const gain = actx.createGain();
-      source.buffer = buffer;
-      gain.gain.value = volume;
-      source.connect(gain);
-      gain.connect(actx.destination);
-      source.start(0);
-      return;
-    }
-
     playSynthSound(type, volume);
   }
 
@@ -178,7 +114,6 @@
 
     if (on) {
       ensureAudioContext();
-      loadSoundAssets();
       if (audioCtx && audioCtx.state === "suspended") {
         audioCtx.resume();
       }
@@ -192,9 +127,7 @@
     if (!soundEnabled) return;
     const target = /** @type {HTMLElement} */ (e.target);
     if (
-      target.closest(
-        "button, .hero__cta, .product-card__buy, .wizard__btn--next, .wizard__btn, .newsletter__submit, .modal-panel__cta, .atelier-strip__cta, .cookie-banner__btn"
-      )
+      target.closest("button, .btn")
     ) {
       playSound("click");
     }
@@ -206,7 +139,7 @@
   function onDelightMouseOver(e) {
     if (!soundEnabled) return;
     const target = /** @type {HTMLElement} */ (e.target);
-    const card = target.closest(".product-card");
+    const card = target.closest(".card");
     if (!card) return;
 
     const now = Date.now();
@@ -238,16 +171,6 @@
     setSoundEnabled(readSoundPreference());
   }
 
-  function boot() {
-    document.addEventListener("amigura:ready", initDelight, { once: true });
-    document.addEventListener(
-      "DOMContentLoaded",
-      function () {
-        initDelight();
-      },
-      { once: true }
-    );
-  }
-
-  boot();
+  document.addEventListener("amigura:ready", initDelight, { once: true });
+  document.addEventListener("amigura:langchange", updateSoundToggleUi);
 })();

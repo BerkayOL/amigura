@@ -3,59 +3,95 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Ürün bulunamadı | Amigurumirem</title>
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#f8f6f3">
-  <title>Ürün | Amigurumirem</title>
-  <meta name="description" content="El yapımı amigurumi ürün detayı — Instagram üzerinden keşfedin ve sipariş verin.">
-  <meta property="og:title" content="Ürün | Amigurumirem">
-  <meta property="og:description" content="El yapımı amigurumi ürün detayı — Instagram üzerinden keşfedin ve sipariş verin.">
-  <meta property="og:type" content="product">
-  <meta property="og:image" content="https://www.amigurumirem.com.tr/assets/og-cover.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://www.amigurumirem.com.tr/assets/og-cover.jpg">
-  <link rel="icon" href="assets/logo.png" type="image/png">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; media-src 'self'; upgrade-insecure-requests; block-all-mixed-content;">
-  <link rel="stylesheet" href="css/fonts.generated.css?v=7c843d6fb0">
-  <link rel="stylesheet" href="css/style.css?v=7c843d6fb0">
-  <link rel="stylesheet" href="css/mobile.css?v=7c843d6fb0">
-  <link rel="stylesheet" href="css/desktop.css?v=7c843d6fb0">
-  <link rel="stylesheet" href="css/performance.css?v=7c843d6fb0">
-  <script src="js/theme-init.js?v=7c843d6fb0"></script>
-  <script src="js/products-data.js?v=7c843d6fb0"></script>
-  <script src="js/pdp-preload.js?v=7c843d6fb0"></script>
+  <!-- head -->
+  <meta name="theme-color" content="#9ed8c0">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/favicon-48x48.png" sizes="48x48">
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; media-src 'self'; upgrade-insecure-requests">
+  <link rel="preload" href="/assets/fonts/dynapuff-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.css?v=b731e6e6ad">
+  <link rel="stylesheet" href="/css/site.css?v=b731e6e6ad">
+  <script src="/js/theme-init.js?v=b731e6e6ad"></script>
+  <!-- /head -->
+  <script src="/js/products-data.js?v=b731e6e6ad"></script>
+  <script src="/js/product-redirect.js?v=b731e6e6ad"></script>
 </head>
-<body data-page="product">
+<body data-page="missing">
   <a class="skip-link" href="#main" data-i18n="a11y.skip">İçeriğe atla</a>
-
-  <div id="site-header"></div>
-
-  <main id="main" class="pdp" aria-live="polite">
-    <div class="pdp__inner">
-      <nav class="pdp__crumbs" aria-label="Breadcrumb">
-        <a class="pdp__crumb" href="/#products" data-i18n="pdp.breadcrumb">Koleksiyon</a>
-        <span class="pdp__crumb-sep" aria-hidden="true">/</span>
-        <span class="pdp__crumb-current" id="pdp-crumb-current">Ürün</span>
+  <!-- header -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__bar">
+      <a href="/" class="brand" data-i18n-aria="nav.home" aria-label="Amigurumirem ana sayfa">
+        <picture>
+          <source srcset="/assets/logo.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" width="48" height="48">
+        </picture>
+        <span class="brand__name">Amigurum<span>İrem</span></span>
+      </a>
+      <nav class="site-nav" id="siteNav" data-i18n-aria="nav.menuLabel" aria-label="Ana menü">
+        <ul class="site-nav__links">
+            <li><a href="/#products" data-i18n="nav.collection">Modeller</a></li>
+            <li><a href="/ozel-siparis" data-i18n="nav.custom">Özel sipariş</a></li>
+            <li><a href="/#about" data-i18n="nav.about">Hakkımızda</a></li>
+            <li><a href="/#contact" data-i18n="nav.contact">İletişim</a></li>
+        </ul>
+        <div class="site-nav__tools">
+            <a class="icon-btn" href="https://www.instagram.com/amigurumi__rem" target="_blank" rel="noopener noreferrer" data-i18n-aria="nav.instagram" aria-label="Instagram'da takip et"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></a>
+            <div class="lang" role="group" data-i18n-aria="lang.label" aria-label="Dil seçimi">
+              <button type="button" class="lang__btn" data-lang="tr" lang="tr" aria-pressed="true">TR</button>
+              <button type="button" class="lang__btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
+            </div>
+            <button type="button" class="icon-btn theme-toggle" aria-pressed="false" data-i18n-aria="theme.toDark" aria-label="Koyu tema">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+            </button>
+        </div>
       </nav>
-
-      <div id="pdp-root" class="pdp__grid"></div>
+      <button type="button" class="icon-btn nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false" data-i18n-aria="nav.openMenu" aria-label="Ana menüyü aç">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="nav-toggle__open" d="M4 7h16M4 12h16M4 17h16"/><path class="nav-toggle__close" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
     </div>
+  </header>
+  <!-- /header -->
+
+  <main id="main" class="wrap missing">
+    <h1 data-i18n="pdp.notFoundTitle">Ürün bulunamadı</h1>
+    <p data-i18n="pdp.notFoundLead">Bu ürün kaldırılmış veya adresi değişmiş olabilir.</p>
+    <a class="btn btn--primary" href="/#products" data-i18n="pdp.notFoundCta">Modellere dön</a>
   </main>
 
-  <div id="site-footer"></div>
-  <div id="irem-modal-root" class="modal-root" hidden></div>
-  <div id="irem-cookie-root" class="cookie-root" hidden></div>
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p class="site-footer__brand">Amigurum<span>İrem</span></p>
+      <nav data-i18n-aria="footer.socialNav" aria-label="Sosyal ve iletişim bağlantıları">
+        <ul class="site-footer__links">
+          <li><a href="https://www.instagram.com/amigurumi__rem" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://wa.me/905340175272" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+          <li><a href="tel:+905340175272">+90&nbsp;534&nbsp;017&nbsp;52&nbsp;72</a></li>
+          <li><a href="/#contact" data-contact-email data-i18n="footer.email">E-posta</a></li>
+        </ul>
+      </nav>
+      <nav data-i18n-aria="footer.legalNav" aria-label="Yasal bilgilendirme">
+        <ul class="site-footer__links">
+          <li><a href="/ozel-siparis" data-i18n="nav.custom">Özel sipariş</a></li>
+          <li><a href="/kvkk-gizlilik" data-i18n="footer.kvkk">KVKK ve gizlilik</a></li>
+          <li><a href="/iade-sartlari" data-i18n="footer.returns">İptal ve iade koşulları</a></li>
+          <li><button type="button" class="sound-toggle" id="soundToggle" aria-pressed="false" data-i18n="sound.off">Sesleri aç</button></li>
+        </ul>
+      </nav>
+      <p class="site-footer__copy">© <span data-i18n="footer.copy">2026 Amigurumirem. Tüm hakları saklıdır.</span></p>
+    </div>
+  </footer>
+  <div id="cookieRoot" hidden></div>
 
-  <script src="js/page-unlock.js?v=7c843d6fb0"></script>
-  <script src="js/amigura-config.js?v=7c843d6fb0" defer></script>
-  <script src="js/i18n.js?v=7c843d6fb0" defer></script>
-  <script src="js/irem-utils.js?v=7c843d6fb0" defer></script>
-  <script src="js/irem-nav.js?v=7c843d6fb0" defer></script>
-  <script src="js/irem-modal.js?v=7c843d6fb0" defer></script>
-  <script src="js/irem-cookie.js?v=7c843d6fb0" defer></script>
-  <script src="js/irem-brand.js?v=7c843d6fb0" defer></script>
-  <script src="js/partials.js?v=7c843d6fb0" defer></script>
-  <script src="js/app.js?v=7c843d6fb0" defer></script>
-  <script src="js/product-page.js?v=7c843d6fb0" defer></script>
-  <script src="js/delight.js?v=7c843d6fb0" defer></script>
+  <script src="/js/amigura-config.js?v=b731e6e6ad" defer></script>
+  <script src="/js/i18n.js?v=b731e6e6ad" defer></script>
+  <script src="/js/app.js?v=b731e6e6ad" defer></script>
+  <script src="/js/delight.js?v=b731e6e6ad" defer></script>
+  <!-- /footer -->
 </body>
 </html>

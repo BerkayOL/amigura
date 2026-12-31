@@ -3,6 +3,7 @@ module.exports = {
   rules: {
     "declaration-block-no-redundant-longhand-properties": null,
     "selector-class-pattern": null,
+    "no-descending-specificity": null,
     "color-hex-length": null,
     "color-function-notation": null,
     "alpha-value-notation": null,

@@ -33,7 +33,6 @@
       toggle: document.querySelector(".theme-toggle"),
       siteHeader: document.getElementById("siteHeader"),
       navToggle: document.getElementById("navToggle"),
-      navClose: document.getElementById("navClose"),
       siteNav: document.getElementById("siteNav"),
       navBackdrop: document.getElementById("navBackdrop"),
       main: document.getElementById("main"),
@@ -132,7 +131,7 @@
       return;
     }
 
-    if (target.closest("#navClose") || target.closest("#navBackdrop")) {
+    if (target.closest("#navBackdrop")) {
       if (window.Irem.Nav) window.Irem.Nav.setNavOpen(false);
       if (els.navToggle) els.navToggle.focus();
       return;

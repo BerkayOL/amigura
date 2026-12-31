@@ -10,6 +10,7 @@
     "lint:html": "html-validate \"*.html\"",
     "lighthouse:ci": "lhci autorun --config=./lighthouserc.json",
     "lighthouse:prod": "lhci autorun --config=./lighthouserc.prod.json",
+    "stamp": "node ./scripts/stamp-version.mjs",
     "images:optimize": "node ./scripts/optimize-images.mjs"
   },
   "devDependencies": {

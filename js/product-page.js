@@ -1,15 +1,14 @@
 /**
- * Amigura ? Product detail page (premium PDP)
+ * Amigura - Product detail page (premium PDP)
  */
 (function () {
   "use strict";
 
-  /** @type {{ product: object | null, stickyIo: IntersectionObserver | null, bound: boolean, ready: boolean }} */
+  /** @type {{ product: object | null, stickyIo: IntersectionObserver | null, bound: boolean }} */
   var pdpState = {
     product: null,
     stickyIo: null,
     bound: false,
-    ready: false,
   };
 
   function $(sel, root) {
@@ -69,7 +68,7 @@
 
   function pdpUrl(id, intent) {
     return (
-      "urun.html?id=" +
+      "/urun?id=" +
       encodeURIComponent(String(id)) +
       "&intent=" +
       encodeURIComponent(intent === "gift" ? "gift" : "self")
@@ -97,11 +96,12 @@
    */
   function updateProductMeta(product) {
     const origin = getSiteOrigin();
-    const url = origin + "/urun.html?id=" + encodeURIComponent(String(product.id));
+    const url = origin + "/urun?id=" + encodeURIComponent(String(product.id));
     const imagePath = product.imageFallback || product.image;
     const image = /^https?:\/\//i.test(imagePath) ? imagePath : origin + "/" + imagePath.replace(/^\//, "");
     const title = product.name + " | " + getBrandName();
 
+    document.body.dataset.productId = String(product.id);
     document.title = title;
     ensureMeta("name", "description", product.description);
     ensureMeta("property", "og:title", title);
@@ -129,6 +129,7 @@
       image: image,
       offers: {
         "@type": "Offer",
+        url: url,
         priceCurrency: "TRY",
         availability: "https://schema.org/InStock",
       },
@@ -184,7 +185,7 @@
   const ICON_GIFT =
     '<svg class="pdp-gift-banner__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13"/><path d="M3 12h18"/><path d="M12 8H7.5a2.5 2.5 0 1 1 0-5C11 3 12 8 12 8z"/><path d="M12 8h4.5a2.5 2.5 0 0 0 0-5C13 3 12 8 12 8z"/></svg>';
   const ICON_RULER =
-    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 12h20"/><path d="M6 12v4"/><path d="M10 12v2"/><path d="M14 12v4"/><path d="M18 12v2"/></svg>';
+    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M6 7v4M10 7v3M14 7v4M18 7v3"/></svg>';
   const ICON_SHIELD =
     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2 20 6v6c0 5-3.5 9.4-8 10-4.5-.6-8-5-8-10V6l8-4z"/><path d="m9 12 2 2 4-4"/></svg>';
 
@@ -226,13 +227,16 @@
     );
   }
 
-  function renderHighlightBullets() {
+  function renderHighlightBullets(product) {
     const rows = [
       { icon: ICON_HAND, text: t("trust.handmade") },
-      { icon: ICON_LEAF, text: t("trust.organic") },
       { icon: ICON_LOCK, text: t("trust.instagram") },
       { icon: ICON_DOC, text: t("trust.kvkk") },
     ];
+    // The bags are crocheted from paper yarn, not organic yarn.
+    if (product.material !== "paper") {
+      rows.splice(1, 0, { icon: ICON_LEAF, text: t("trust.organic") });
+    }
     return (
       '<ul class="pdp-bullets">' +
       rows
@@ -338,10 +342,14 @@
       '<p class="pdp-desc">' +
       escapeHtml(t("pdp.notFoundLead")) +
       "</p>" +
-      '<a class="btn-primary" href="index.html#products">' +
+      '<a class="btn-primary" href="/#products">' +
       escapeHtml(t("pdp.notFoundCta")) +
       "</a></section>";
+    document.body.dataset.productId = "none";
     document.title = t("pdp.notFoundTitle") + " | " + getBrandName();
+    ensureMeta("name", "robots", "noindex, follow");
+    const crumb = $("#pdp-crumb-current");
+    if (crumb) crumb.textContent = t("pdp.notFoundTitle");
   }
 
   /**
@@ -395,7 +403,7 @@
       '<div class="pdp-gallery__stage">' +
       buildHeroImageHtml(product, heroAlt) +
       "</div>" +
-      '<div class="pdp-gallery__thumbs" role="list">' +
+      '<div class="pdp-gallery__thumbs">' +
       thumbs +
       "</div>" +
       "</section>" +
@@ -471,7 +479,7 @@
       "</a>" +
       "</div>" +
       '<section class="pdp-sections">' +
-      renderAccordion(t("pdp.highlights"), renderHighlightBullets(), true) +
+      renderAccordion(t("pdp.highlights"), renderHighlightBullets(product), true) +
       renderAccordion(
         t("pdp.careTab"),
         "<p><strong>" +
@@ -495,7 +503,11 @@
       ) +
       renderAccordion(
         t("pdp.returnsTab"),
-        "<p>" + escapeHtml(t("pdp.returnsBody")) + "</p>",
+        "<p>" +
+          escapeHtml(t("pdp.returnsBody")) +
+          '</p><p><a class="pdp-acc__link" href="/iade-sartlari">' +
+          escapeHtml(t("pdp.returnsLink")) +
+          "</a></p>",
         false
       ) +
       "</section>" +
@@ -762,7 +774,6 @@
     pdpState.product = product;
     renderProduct(root, product);
     initPdpSticky(root);
-    pdpState.ready = true;
   }
 
   function boot() {
@@ -776,25 +787,31 @@
   }
 
   function onLangChange() {
-    if (!$("#pdp-root")) return;
+    var root = $("#pdp-root");
+    if (!root) return;
+    // Remember the chosen photo and open sections; the markup is rebuilt below.
+    var photo = $$(".pdp-gallery__thumb", root).findIndex(function (el) {
+      return el.classList.contains("is-active");
+    });
+    var open = $$("details.pdp-acc", root).map(function (el) {
+      return el.open;
+    });
     var I = getI18n();
     if (I && I.apply) I.apply(document);
     loadPdp();
+    var thumb = photo > 0 ? $$(".pdp-gallery__thumb", root)[photo] : null;
+    if (thumb) thumb.click();
+    $$("details.pdp-acc", root).forEach(function (el, i) {
+      if (i in open) el.open = open[i];
+    });
   }
 
   function start() {
     document.addEventListener("amigura:ready", boot, { once: true });
     document.addEventListener("amigura:langchange", onLangChange);
-    window.addEventListener("pageshow", function () {
-      if (!$("#pdp-root")) return;
-      unlockPdpPage();
-      if (pdpState.ready) {
-        loadPdp();
-        return;
-      }
-      if (window.Irem && window.Irem.I18n) {
-        boot();
-      }
+    // Only when restored from the back/forward cache; the first load already rendered.
+    window.addEventListener("pageshow", function (e) {
+      if (e.persisted && $("#pdp-root")) unlockPdpPage();
     });
   }
 

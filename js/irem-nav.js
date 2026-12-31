@@ -95,13 +95,8 @@
       els.navBackdrop.setAttribute("aria-hidden", "false");
     }
 
-    const closeBtn = els.siteNav.querySelector("#navClose, .glass-nav__close");
-    if (closeBtn instanceof HTMLElement) {
-      closeBtn.focus();
-    } else {
-      const link = els.siteNav.querySelector(".glass-nav__drawer-link, .glass-nav__link");
-      if (link instanceof HTMLElement) link.focus();
-    }
+    // The toggle doubles as the close button and stays visible above the drawer.
+    els.navToggle.focus();
   }
 
   /**
@@ -113,10 +108,9 @@
     const els = deps.getEls();
     if (!els.siteHeader?.classList.contains("is-nav-open") || !els.siteNav) return;
 
-    const focusables = els.siteNav.querySelectorAll(
-      "a, button, .glass-nav__close, .glass-nav__drawer-link"
-    );
-    if (!focusables.length) return;
+    const inPanel = Array.from(els.siteNav.querySelectorAll("a, button"));
+    if (!inPanel.length || !els.navToggle) return;
+    const focusables = [els.navToggle].concat(inPanel);
 
     const first = focusables[0];
     const last = focusables[focusables.length - 1];

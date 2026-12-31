@@ -111,6 +111,11 @@
     display: none;
   }
 
+  .glass-nav__drawer-utils .lang-switch__btn {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+  }
+
   .nav-toggle {
     display: inline-flex;
     min-width: 2.75rem;
@@ -346,17 +351,8 @@
     padding: var(--space-section-y) var(--space-page-x);
   }
 
-  .newsletter__form {
-    flex-direction: column;
-    align-items: stretch;
+  .newsletter__link {
     width: 100%;
-  }
-
-  .newsletter__input,
-  .newsletter__submit {
-    width: 100%;
-    flex: none;
-    min-height: 3rem;
   }
 
   .contact {
@@ -612,7 +608,6 @@
 
   .hero__orb {
     opacity: 0.45;
-    filter: blur(36px);
   }
 }
 
@@ -626,10 +621,6 @@
   }
 
   .product-card:hover .product-card__image {
-    transform: none;
-  }
-
-  .products__item:has(.product-card.fade-in-up):hover {
     transform: none;
   }
 }

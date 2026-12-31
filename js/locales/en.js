@@ -86,7 +86,7 @@
       "desc": "Beloved snowman with carrot nose, twig arms and a warm cheerful smile.",
       "price": "₺890",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 16 cm sitting.",
+      "careSize": "Approx. 30 cm.",
       "careSafety": "Child-safe stitching and embroidered eyes."
     },
     "moana": {
@@ -111,7 +111,7 @@
       "price": "₺990",
       "careWash": "Cold wash (30°C), mild detergent.",
       "careSize": "Approx. 18 cm in a seated pose.",
-      "careSafety": "Secure embroidered eyes; suitable for ages 3+ with supervision."
+      "careSafety": "Secure embroidered eyes."
     },
     "hermione": {
       "name": "Hermione Granger Amigurumi",
@@ -222,7 +222,7 @@
       "desc": "LOL-inspired doll figure with bold colours, fashion accessories and collector appeal.",
       "price": "₺990",
       "careWash": "Cold wash, lay flat to dry.",
-      "careSize": "Approx. 18 cm sitting.",
+      "careSize": "Approx. 50 cm standing, including the horn.",
       "careSafety": "Safe embroidered eyes; gift-ready finish."
     },
     "crossbodyPaperBag": {
@@ -313,6 +313,8 @@
     "highlights": "Highlights",
     "careTab": "Care",
     "returnsTab": "Returns and process",
+    "returnsBody": "Ready-made collection pieces can be returned within 14 days of delivery. Custom-made orders cannot be returned. If your item arrives damaged or incomplete, send us a photo within 48 hours.",
+    "returnsLink": "Read the full cancellation and return terms",
     "similarTitle": "You may also like",
     "similarLead": "More lovingly crocheted pieces from the same studio.",
     "stickyBuy": "View on Instagram",
@@ -407,21 +409,17 @@
     "imgAlt": "Amigurumirem studio — handmade amigurumi"
   },
   "newsletter": {
-    "eyebrow": "Stitch Newsletter",
+    "eyebrow": "News from the Studio",
     "title": "Be first to discover new collections",
-    "lead": "Studio stories, launches and custom order slots - once a month, simple and warm.",
-    "emailLabel": "Your email address",
-    "placeholder": "you@example.com",
-    "submit": "Subscribe",
-    "success": "Thank you! We'll be in your inbox with our first newsletter.",
-    "mailtoSubject": "Amigurumirem newsletter signup",
-    "mailtoBody": "Please add me to the newsletter list. Email: {email}"
+    "lead": "We share new figures on our Instagram account. You can also message us on WhatsApp with any questions.",
+    "follow": "Follow on Instagram",
+    "whatsapp": "Message on WhatsApp"
   },
   "contact": {
     "heading": "Contact",
     "eyebrow": "Get in Touch",
     "lead": "Questions about the collection, custom orders or collaborations - we'd love to hear from you.",
-    "phone": "+90 534 017 52 72"
+    "phone": "+90\u00a0534\u00a0017\u00a052\u00a072"
   },
   "footer": {
     "socialNav": "Social and contact links",
@@ -710,6 +708,7 @@
     "colorGroup": "Colour selection",
     "colorSelected": "Selected: {value}",
     "colorNone": "Selected: -",
+    "colorMax": "You can choose up to 4 colours. Remove one of your selected colours to add another.",
     "sizeTitle": "Size",
     "sizeLead": "Approximate sitting height (10-40 cm).",
     "sizeLabel": "Size:",
@@ -722,6 +721,7 @@
     "waSend": "Send via WhatsApp",
     "igSend": "Send via Instagram DM",
     "igCopied": "Order summary copied. Paste it into your Instagram message.",
+    "igCopyFailed": "The summary could not be copied automatically. Copy the summary above and paste it into your Instagram message.",
     "back": "Back",
     "next": "Next",
     "finish": "Complete Request",
@@ -764,7 +764,7 @@
     "privacy": {
       "title": "Privacy Policy",
       "updated": "Last updated: 8 June 2026",
-      "body": "<p>This Privacy Policy explains how <strong>Amigurumirem</strong> (\"we\", \"us\") collects and uses personal data when you visit <strong>amigurumirem.com.tr</strong>. We are a handmade amigurumi studio based in Türkiye. This website is a product showcase; checkout for collection items is completed on <strong>Instagram</strong>.</p>\n\n<h2>1. Data Controller</h2>\n<ul>\n<li><strong>Brand:</strong> Amigurumirem</li>\n<li><strong>Email:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Phone:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Website:</strong> <a href=\"https://www.amigurumirem.com.tr/\">amigurumirem.com.tr</a></li>\n<li><strong>Contact:</strong> <a href=\"index.html#contact\">Contact section</a> · <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>2. What This Website Does</h2>\n<p><strong>amigurumirem.com.tr</strong> is a product showcase only; no payments or orders are taken on this site. Ready-made purchases are completed on Instagram. Custom order requests are handled primarily via <strong>Instagram DM</strong> and <strong>WhatsApp</strong>; you may also contact us by email when needed.</p>\n\n<h2>3. Personal Data We Process</h2>\n<ul>\n<li><strong>Identity and contact:</strong> Name, email, phone (when you contact us).</li>\n<li><strong>Orders and custom requests:</strong> Figure choice, character colour palette, size, notes, reference number.</li>\n<li><strong>Security logs:</strong> IP address, browser/device data, access timestamps.</li>\n<li><strong>Cookies:</strong> Essential cookies; analytics cookies only with your consent.</li>\n<li><strong>Marketing:</strong> Newsletter email (only if you subscribe).</li>\n</ul>\n\n<h2>4. Purposes and Legal Bases</h2>\n<p>We process data to operate the website securely, respond to enquiries, fulfil orders, send newsletters (with consent), comply with law, and improve our service under applicable Turkish data protection rules including KVKK.</p>\n\n<h2>5. Recipients and Transfers</h2>\n<p>Data may be shared with hosting, email, analytics (with consent), shipping partners, legal advisers, and authorities when required. International transfers follow KVKK Article 9 safeguards.</p>\n\n<h2>6. Retention</h2>\n<p>Data is kept only as long as necessary for the stated purpose and legal retention periods. Custom order correspondence is typically retained for <strong>3 years</strong> after the last interaction.</p>\n\n<h2>7. Your Rights</h2>\n<p>Under KVKK you may request information, correction, deletion, objection to automated processing, and compensation where applicable. Contact <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a>. We respond within <strong>30 days</strong>.</p>\n\n<h2>8. Cookies and Children</h2>\n<p>Essential cookies are required for site function. Analytics cookies are optional. We do not knowingly collect data from children under 18.</p>\n\n<h2>9. Security and Updates</h2>\n<p>We apply appropriate technical and organisational measures. This policy may be updated; the current version is always published on this page.</p>\n\n<p class=\"legal-content__notice\">This text is for information only. Seek legal advice for your specific situation.</p>",
+      "body": "<p>This Privacy Policy explains how <strong>Amigurumirem</strong> (\"we\", \"us\") collects and uses personal data when you visit <strong>amigurumirem.com.tr</strong>. We are a handmade amigurumi studio based in Türkiye. This website is a product showcase; checkout for collection items is completed on <strong>Instagram</strong>.</p>\n\n<h2>1. Data Controller</h2>\n<ul>\n<li><strong>Brand:</strong> Amigurumirem</li>\n<li><strong>Email:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Phone:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Website:</strong> <a href=\"https://www.amigurumirem.com.tr/\">amigurumirem.com.tr</a></li>\n<li><strong>Contact:</strong> <a href=\"/#contact\">Contact section</a> · <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>2. What This Website Does</h2>\n<p><strong>amigurumirem.com.tr</strong> is a product showcase only; no payments or orders are taken on this site. Ready-made purchases are completed on Instagram. Custom order requests are handled primarily via <strong>Instagram DM</strong> and <strong>WhatsApp</strong>; you may also contact us by email when needed.</p>\n\n<h2>3. Personal Data We Process</h2>\n<ul>\n<li><strong>Identity and contact:</strong> Name, email, phone (when you contact us).</li>\n<li><strong>Orders and custom requests:</strong> Figure choice, character colour palette, size, notes, reference number.</li>\n<li><strong>Security logs:</strong> IP address, browser/device data, access timestamps.</li>\n<li><strong>Cookies:</strong> Essential cookies; analytics cookies only with your consent.</li>\n<li><strong>Marketing:</strong> Newsletter email (only if you subscribe).</li>\n</ul>\n\n<h2>4. Purposes and Legal Bases</h2>\n<p>We process data to operate the website securely, respond to enquiries, fulfil orders, send newsletters (with consent), comply with law, and improve our service under applicable Turkish data protection rules including KVKK.</p>\n\n<h2>5. Recipients and Transfers</h2>\n<p>Data may be shared with hosting, email, analytics (with consent), shipping partners, legal advisers, and authorities when required. International transfers follow KVKK Article 9 safeguards.</p>\n\n<h2>6. Retention</h2>\n<p>Data is kept only as long as necessary for the stated purpose and legal retention periods. Custom order correspondence is typically retained for <strong>3 years</strong> after the last interaction.</p>\n\n<h2>7. Your Rights</h2>\n<p>Under KVKK you may request information, correction, deletion, objection to automated processing, and compensation where applicable. Contact <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a>. We respond within <strong>30 days</strong>.</p>\n\n<h2>8. Cookies and Children</h2>\n<p>Essential cookies are required for site function. Analytics cookies are optional. We do not knowingly collect data from children under 18.</p>\n\n<h2>9. Security and Updates</h2>\n<p>We apply appropriate technical and organisational measures. This policy may be updated; the current version is always published on this page.</p>\n\n<p class=\"legal-content__notice\">This text is for information only. Seek legal advice for your specific situation.</p>",
       "contactLead": "For privacy requests:"
     },
     "returns": {

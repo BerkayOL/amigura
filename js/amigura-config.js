@@ -1,5 +1,5 @@
 /**
- * Amigura ? Site configuration (external links & feature flags).
+ * Amigura - Site configuration (external links & feature flags).
  */
 (function (global) {
   "use strict";
@@ -25,7 +25,7 @@
     myMelody: "https://www.instagram.com/p/DGdzBnEs9wV/",
     sonicBlue: "https://www.instagram.com/p/DGdxVeJMfOl/?img_index=1",
     sonicRed: "https://www.instagram.com/p/DUn_DWZDMg3/?img_index=1",
-    sonicBlack: "https://www.instagram.com/p/DUvsiVWjLB_/?img_index=1",
+    sonicBlack: "https://www.instagram.com/p/DXerVmYjOfo/?img_index=1",
     tails: "https://www.instagram.com/p/DNRHoOhsauo/?img_index=1",
     lolSurpriseDoll: "https://www.instagram.com/p/Clttxvetvof/?img_index=1",
     crossbodyPaperBag: "https://www.instagram.com/p/Ceo9fgCqodi/?img_index=1",
@@ -47,14 +47,9 @@
     siteOrigin: "https://www.amigurumirem.com.tr",
     instagramLinks: instagramLinks,
 
-    brandPhoneDisplay: "+90 534 017 52 72",
+    brandPhoneDisplay: "+90\u00a0534\u00a0017\u00a052\u00a072",
     whatsappParts: ["90", "534", "017", "5272"],
     orderRefPrefix: "AMG",
-
-    newsletter: {
-      mode: "mailto",
-      endpoint: "/api/newsletter",
-    },
 
     analytics: {
       enabled: false,
@@ -102,6 +97,23 @@
     return digits ? "https://wa.me/" + digits : "https://wa.me/";
   }
 
+  function getBrandEmail() {
+    if (Config.brandEmail) return Config.brandEmail;
+    var parts = Config.brandEmailParts || [];
+    return parts.length >= 3 ? parts[0] + "@" + parts[1] + "." + parts[2] : "";
+  }
+
+  /** E-mail links on every page; the address is only assembled on click. */
+  function onEmailLinkClick(e) {
+    var target = e.target;
+    if (!target || !target.closest) return;
+    var link = target.closest('[data-contact-email], [data-contact-type="email"].protected-contact');
+    if (!link) return;
+    e.preventDefault();
+    var address = getBrandEmail();
+    if (address) global.location.href = "mailto:" + address;
+  }
+
   function initContactLinks() {
     if (!global.document) return;
     var tel = getBrandPhoneTel();
@@ -118,6 +130,8 @@
       if (el instanceof HTMLAnchorElement) el.href = wa;
     });
   }
+
+  if (global.document) global.document.addEventListener("click", onEmailLinkClick, true);
 
   global.Amigura = global.Amigura || {};
   global.Amigura.Config = Config;

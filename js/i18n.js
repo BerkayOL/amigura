@@ -7,6 +7,8 @@
 
   const STORAGE_KEY = "amigura-lang";
   const DEFAULT_LANG = "tr";
+  // Same folder and ?v= as this file, so theme-init.js can preload the identical URL.
+  const SELF_SRC = document.currentScript ? document.currentScript.src : "";
   const PAGE_META = {
     home: { title: "meta.homeTitle", desc: "meta.homeDesc" },
     ozel: { title: "meta.ozelTitle", desc: "meta.ozelDesc" },
@@ -22,28 +24,14 @@
   let readyPromise = null;
   const loadingLangs = new Set();
 
-  function isTurkishTag(tag) {
-    return String(tag || "")
-      .toLowerCase()
-      .startsWith("tr");
-  }
-
-  /** First visit: TR if browser prefers Turkish, otherwise English for international visitors */
-  function detectBrowserLang() {
-    const list =
-      navigator.languages && navigator.languages.length
-        ? navigator.languages
-        : [navigator.language || ""];
-    for (let i = 0; i < list.length; i++) {
-      if (isTurkishTag(list[i])) return "tr";
-    }
-    return "en";
-  }
-
+  /** Turkish unless the visitor chose English with the language switch. */
   function resolveInitialLang() {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored === "tr" || stored === "en") return stored;
-    return detectBrowserLang();
+    return localStorage.getItem(STORAGE_KEY) === "en" ? "en" : DEFAULT_LANG;
+  }
+
+  function localeUrl(lang) {
+    if (!SELF_SRC) return "js/locales/" + lang + ".js";
+    return new URL("locales/" + lang + ".js" + new URL(SELF_SRC).search, SELF_SRC).href;
   }
 
   /**
@@ -69,7 +57,7 @@
     loadingLangs.add(lang);
     return new Promise(function (resolve) {
       const script = document.createElement("script");
-      script.src = "js/locales/" + lang + ".js";
+      script.src = localeUrl(lang);
       script.async = false;
       script.onload = function () {
         loadingLangs.delete(lang);
@@ -122,6 +110,8 @@
 
   function applyPageMeta() {
     const page = document.body && document.body.dataset.page;
+    // A loaded product sets its own title and description (product-page.js).
+    if (page === "product" && document.body.dataset.productId) return;
     const meta = PAGE_META[page];
     if (!meta) return;
     if (meta.title) document.title = t(meta.title);
@@ -166,7 +156,7 @@
       const h = String(href || "").trim();
       if (!h || h === "#") return "#";
       if (/^javascript:/i.test(h) || /^data:/i.test(h)) return "#";
-      if (/^https?:\/\//i.test(h)) return h;
+      if (/^(https?:\/\/|mailto:|tel:)/i.test(h)) return h;
       if (/^[a-z0-9./#?=&_%-]+$/i.test(h)) return h;
       return "#";
     }
@@ -280,12 +270,6 @@
       readyPromise = loadLocaleScript(currentLang).then(function () {
         document.documentElement.lang = currentLang;
         document.documentElement.setAttribute("data-lang", currentLang);
-        const other = currentLang === "tr" ? "en" : "tr";
-        if (typeof requestIdleCallback === "function") {
-          requestIdleCallback(function () {
-            loadLocaleScript(other);
-          });
-        }
       });
     }
     return readyPromise;
@@ -298,6 +282,5 @@
     setLang: setLang,
     apply: apply,
     whenReady: whenReady,
-    detectBrowserLang: detectBrowserLang,
   };
 })(typeof window !== "undefined" ? window : globalThis);

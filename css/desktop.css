@@ -82,50 +82,12 @@
     max-width: none;
   }
 
-  /* Trust bar — horizontal marquee (same rhythm as mobile) */
   .trust-bar {
     padding: var(--space-md) var(--space-page-x);
   }
 
-  .trust-bar__viewport {
-    overflow: hidden;
-  }
-
-  .trust-bar__list--clone {
-    display: flex;
-  }
-
-  .trust-bar__track {
-    display: flex;
-    width: max-content;
-    gap: 0;
-    animation: trustBarMarquee 38s linear infinite;
-    will-change: transform;
-  }
-
-  .trust-bar__list {
-    flex-wrap: nowrap;
-    width: auto;
-    justify-content: flex-start;
-    gap: clamp(2rem, 3.5vw, 3.5rem);
-    padding-right: clamp(2.5rem, 4vw, 4rem);
-  }
-
   .trust-bar__item {
     font-size: var(--text-sm);
-  }
-
-  .trust-bar__item::after {
-    content: "•";
-    margin-left: clamp(2rem, 3.5vw, 3.5rem);
-    color: var(--color-border);
-    font-size: 0.5rem;
-    vertical-align: middle;
-  }
-
-  .trust-bar__list .trust-bar__item:last-child::after {
-    content: none;
-    margin: 0;
   }
 
   /* Products — 3-column showcase on desktop */
@@ -251,23 +213,6 @@
   .contact__email {
     font-size: 1.35rem;
     max-width: none;
-  }
-
-  .newsletter__form {
-    flex-direction: row;
-    align-items: center;
-    max-width: 36rem;
-    margin-inline: auto;
-  }
-
-  .newsletter__input {
-    flex: 1;
-    min-width: 0;
-  }
-
-  .newsletter__submit {
-    flex-shrink: 0;
-    width: auto;
   }
 
   .site-footer {

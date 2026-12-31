@@ -33,7 +33,7 @@
     return paths;
   }
 
-  /** @type {Array<{ id: number, slug: string, folder: string, galleryCount: number, category: string }>} */
+  /** @type {Array<{ id: number, slug: string, folder: string, galleryCount: number, category: string, material?: string }>} */
   var catalog = [
     { id: 1, slug: "barbie", folder: "barbie", galleryCount: 3, category: "disney" },
     { id: 2, slug: "elsa", folder: "elsa", galleryCount: 3, category: "disney" },
@@ -55,8 +55,8 @@
     { id: 18, slug: "sonicBlack", folder: "sonic-black", galleryCount: 3, category: "sonic" },
     { id: 19, slug: "tails", folder: "tails", galleryCount: 4, category: "sonic" },
     { id: 20, slug: "lolSurpriseDoll", folder: "lol-surprise-doll", galleryCount: 3, category: "play" },
-    { id: 21, slug: "crossbodyPaperBag", folder: "crossbody-paper-bag", galleryCount: 3, category: "accessories" },
-    { id: 22, slug: "lavenderClutch", folder: "lavender-clutch", galleryCount: 3, category: "accessories" },
+    { id: 21, slug: "crossbodyPaperBag", folder: "crossbody-paper-bag", galleryCount: 3, category: "accessories", material: "paper" },
+    { id: 22, slug: "lavenderClutch", folder: "lavender-clutch", galleryCount: 3, category: "accessories", material: "paper" },
     { id: 23, slug: "nostalgicPhoneBlue", folder: "nostalgic-phone-blue", galleryCount: 1, category: "accessories" },
     { id: 24, slug: "nostalgicPhonePink", folder: "nostalgic-phone-pink", galleryCount: 1, category: "accessories" },
     { id: 25, slug: "nostalgicPhoneOrange", folder: "nostalgic-phone-orange", galleryCount: 1, category: "accessories" },
@@ -100,6 +100,7 @@
       slug: item.slug,
       folder: item.folder,
       category: item.category,
+      material: item.material || "yarn",
       price: t(base + ".price"),
       image: primary.webp || primary.jpg,
       imageFallback: primary.jpg || primary.webp,

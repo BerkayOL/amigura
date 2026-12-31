@@ -86,7 +86,7 @@
       "desc": "Sevimli havuç burun, dal kollar ve sıcak gülümsemeyle kışın en sevilen kardan adamı.",
       "price": "890 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 16 cm oturur pozisyon.",
+      "careSize": "Yaklaşık 30 cm.",
       "careSafety": "Çocuklar için güvenli dikiş ve göz işleme."
     },
     "moana": {
@@ -111,7 +111,7 @@
       "price": "990 ₺",
       "careWash": "Soğuk yıkama (30°C), yumuşak deterjan.",
       "careSize": "Yaklaşık 18 cm oturur pozisyon.",
-      "careSafety": "Güvenli göz işleme; 3 yaş altı için uygundur."
+      "careSafety": "Güvenli göz işleme."
     },
     "hermione": {
       "name": "Hermione Granger Amigurumi",
@@ -222,7 +222,7 @@
       "desc": "Parlak renkler, moda aksesuarları ve koleksiyonluk ifadeyle LoL tarzı bebek figürü.",
       "price": "990 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
-      "careSize": "Yaklaşık 18 cm oturur pozisyon.",
+      "careSize": "Ayakta, boynuz dahil yaklaşık 50 cm.",
       "careSafety": "Güvenli göz işleme; hediye paketine uygun."
     },
     "crossbodyPaperBag": {
@@ -313,6 +313,8 @@
     "highlights": "Öne çıkanlar",
     "careTab": "Bakım",
     "returnsTab": "İade ve süreç",
+    "returnsBody": "Hazır koleksiyon ürünlerinde teslimattan itibaren 14 gün içinde cayma hakkınız vardır. Kişiye özel üretilen siparişlerde cayma hakkı kullanılamaz. Ürün hasarlı veya eksik geldiyse 48 saat içinde fotoğrafıyla birlikte bize yazın.",
+    "returnsLink": "İptal ve iade koşullarının tamamı",
     "similarTitle": "Bunları da beğenebilirsiniz",
     "similarLead": "Aynı atölyeden, aynı özenle örülen parçalar.",
     "stickyBuy": "Instagram'da satın al",
@@ -407,21 +409,17 @@
     "imgAlt": "Amigurumirem atölye — el yapımı amigurumi"
   },
   "newsletter": {
-    "eyebrow": "İlmek Bülteni",
+    "eyebrow": "Atölyeden Haberler",
     "title": "Yeni koleksiyonları ilk siz keşfedin",
-    "lead": "Atölye hikayeleri, lansmanlar ve özel sipariş slotları — ayda bir, sade ve samimi.",
-    "emailLabel": "E-posta adresiniz",
-    "placeholder": "ornek@eposta.com",
-    "submit": "Abone Ol",
-    "success": "Teşekkürler! İlk bültenimizle birlikte kapınızda olacağız.",
-    "mailtoSubject": "Amigurumirem bülten kaydı",
-    "mailtoBody": "Bülten listesine eklenmek istiyorum. E-posta: {email}"
+    "lead": "Yeni figürleri Instagram hesabımızda paylaşıyoruz. Sorularınız için WhatsApp'tan da yazabilirsiniz.",
+    "follow": "Instagram'da takip et",
+    "whatsapp": "WhatsApp'tan yaz"
   },
   "contact": {
     "heading": "İletişim",
     "eyebrow": "Bize Ulaşın",
     "lead": "Koleksiyon, özel sipariş veya iş birliği hakkında sorularınız için bizimle iletişime geçin.",
-    "phone": "+90 534 017 52 72"
+    "phone": "+90\u00a0534\u00a0017\u00a052\u00a072"
   },
   "footer": {
     "socialNav": "Sosyal ve iletişim bağlantıları",
@@ -710,6 +708,7 @@
     "colorGroup": "Renk seçimi",
     "colorSelected": "Seçili: {value}",
     "colorNone": "Seçili: —",
+    "colorMax": "En fazla 4 renk seçebilirsiniz. Yeni bir renk için önce seçili olanlardan birini kaldırın.",
     "sizeTitle": "Boyut",
     "sizeLead": "Oturur pozisyonda yaklaşık yükseklik (10–40 cm).",
     "sizeLabel": "Boyut:",
@@ -722,6 +721,7 @@
     "waSend": "WhatsApp ile Gönder",
     "igSend": "Instagram DM ile Gönder",
     "igCopied": "Sipariş özeti panoya kopyalandı. Instagram mesajına yapıştırabilirsiniz.",
+    "igCopyFailed": "Özet otomatik kopyalanamadı. Yukarıdaki özeti elle kopyalayıp Instagram mesajına yapıştırabilirsiniz.",
     "back": "Geri",
     "next": "İleri",
     "finish": "Talebi Tamamla",
@@ -764,7 +764,7 @@
     "privacy": {
       "title": "KVKK ve Gizlilik Politikası",
       "updated": "Son güncelleme: 8 Haziran 2026",
-      "body": "<p>Bu Kişisel Verilerin Korunması ve Gizlilik Politikası (\"Politika\"), <strong>Amigurumirem</strong> el yapımı amigurumi atölyesinin işlettiği <strong>amigurumirem.com.tr</strong> vitrin sitesi kapsamında, 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") ve ilgili mevzuat uyarınca kişisel verilerinizin nasıl işlendiğine ilişkin sizi bilgilendirmek amacıyla hazırlanmıştır.</p>\n\n<h2>1. Veri Sorumlusu</h2>\n<p>KVKK kapsamında veri sorumlusu:</p>\n<ul>\n<li><strong>Ticari unvan / marka:</strong> Amigurumirem</li>\n<li><strong>E-posta:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Telefon:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Web sitesi:</strong> <a href=\"https://www.amigurumirem.com.tr/\">amigurumirem.com.tr</a></li>\n<li><strong>İletişim:</strong> <a href=\"index.html#contact\">İletişim bölümü</a> · <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>2. Hizmetin Niteliği</h2>\n<p><strong>amigurumirem.com.tr</strong> yalnızca ürün vitrini sunar; bu sitede ödeme veya sipariş alınmaz. Hazır koleksiyon ürünlerinin satış, ödeme ve kargo süreçleri <strong>Instagram</strong> üzerinden yürütülür. Özel sipariş talepleri öncelikle <strong>Instagram DM</strong> ve <strong>WhatsApp</strong> üzerinden değerlendirilir; gerektiğinde e-posta ile de iletişim kurabilirsiniz.</p>\n\n<h2>3. İşlenen Kişisel Veri Kategorileri</h2>\n<ul>\n<li><strong>Kimlik ve iletişim:</strong> Ad-soyad, e-posta adresi, telefon numarası (bizimle iletişime geçmeniz hâlinde).</li>\n<li><strong>Sipariş ve özel sipariş:</strong> Figür tercihi, karakter renk paleti, ölçü, notlar, referans numarası.</li>\n<li><strong>İşlem güvenliği:</strong> IP adresi, tarayıcı ve cihaz bilgisi, oturum logları, erişim tarihi/saati.</li>\n<li><strong>Çerez verileri:</strong> Zorunlu çerezler; analitik çerezler yalnızca açık rızanız ile.</li>\n<li><strong>Pazarlama:</strong> Bülten e-posta adresi (yalnızca abone olmanız hâlinde).</li>\n</ul>\n<p>Instagram üzerinden tamamlanan alışverişlerde ödeme kartı, teslimat adresi ve sipariş geçmişi verileri Instagram tarafından ayrı bir veri sorumlusu olarak işlenir.</p>\n\n<h2>4. İşleme Amaçları</h2>\n<ul>\n<li>Web sitesinin güvenli, hızlı ve kesintisiz sunulması</li>\n<li>İletişim taleplerinin ve özel sipariş başvurularının değerlendirilmesi</li>\n<li>Sipariş sürecinin yürütülmesi ve müşteri desteği</li>\n<li>Bülten gönderimi (açık onayınız dahilinde)</li>\n<li>Mevzuattan kaynaklanan yükümlülüklerin yerine getirilmesi</li>\n<li>Hakların tesisi, kullanılması veya korunması</li>\n<li>Hizmet kalitesinin ölçülmesi ve iyileştirilmesi (anonimleştirilmiş analitik)</li>\n</ul>\n\n<h2>5. Hukuki Sebepler</h2>\n<p>Kişisel verileriniz KVKK md. 5 kapsamında; bir sözleşmenin kurulması veya ifası, hukuki yükümlülük, ilgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla veri sorumlusunun meşru menfaati ve açık rızanız (analitik çerezler, bülten) hukuki sebeplerine dayanılarak işlenebilir.</p>\n\n<h2>6. Aktarım ve Alıcı Grupları</h2>\n<p>Verileriniz; barındırma (hosting) sağlayıcıları, e-posta hizmeti sağlayıcıları, analitik araç sağlayıcıları (yalnızca açık rızanız ile), kargo/lojistik iş ortakları (sipariş teslimatında), hukuk danışmanları ve yasal zorunluluk hâlinde yetkili kamu kurumları ile paylaşılabilir. Yurt dışına aktarım söz konusu olursa KVKK md. 9 hükümlerine uyulur.</p>\n\n<h2>7. Saklama Süreleri</h2>\n<p>Veriler, işleme amacı için gerekli süre boyunca ve ilgili mevzuattaki zamanaşımı süreleri kadar saklanır; süre sonunda silinir, yok edilir veya anonim hale getirilir. Özel sipariş yazışmaları genellikle son işlemden itibaren <strong>3 yıl</strong>; bülten kayıtları abonelik süresince saklanır.</p>\n\n<h2>8. KVKK Kapsamındaki Haklarınız</h2>\n<p>KVKK md. 11 uyarınca; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, işlenme amacını öğrenme, yurt içi/yurt dışı aktarılan üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme, otomatik sistemlerle analiz sonucuna itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde tazminat talep etme haklarına sahipsiniz.</p>\n<p>Başvurularınızı <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> adresine iletebilirsiniz. Başvurular ücretsiz olarak en geç <strong>30 gün</strong> içinde sonuçlandırılır.</p>\n\n<h2>9. Çerezler</h2>\n<p>Zorunlu çerezler site işlevselliği için gereklidir. Analitik çerezler yalnızca çerez banner üzerinden onay vermeniz hâlinde kullanılır. Tercihlerinizi banner veya tarayıcı ayarlarından değiştirebilirsiniz.</p>\n\n<h2>10. Çocukların Gizliliği</h2>\n<p>Sitemiz 18 yaş altındaki kişilerden bilerek kişisel veri toplamaz. Ebeveyn veya veli iseniz ve çocuğunuza ait veri işlendiğini düşünüyorsanız bizimle iletişime geçin.</p>\n\n<h2>11. Güvenlik</h2>\n<p>Kişisel verilerin korunması için uygun teknik ve idari tedbirler uygulanmaktadır; ancak internet üzerinden iletimin tamamen risksiz olduğu garanti edilemez.</p>\n\n<h2>12. Politika Değişiklikleri</h2>\n<p>Bu politika güncellenebilir. Güncel sürüm bu sayfada yayımlanır; önemli değişikliklerde \"son güncelleme\" tarihi revize edilir.</p>\n\n<p class=\"legal-content__notice\">Bu metin bilgilendirme amaçlıdır. Özel durumunuz için hukuk danışmanına başvurmanız önerilir.</p>",
+      "body": "<p>Bu Kişisel Verilerin Korunması ve Gizlilik Politikası (\"Politika\"), <strong>Amigurumirem</strong> el yapımı amigurumi atölyesinin işlettiği <strong>amigurumirem.com.tr</strong> vitrin sitesi kapsamında, 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") ve ilgili mevzuat uyarınca kişisel verilerinizin nasıl işlendiğine ilişkin sizi bilgilendirmek amacıyla hazırlanmıştır.</p>\n\n<h2>1. Veri Sorumlusu</h2>\n<p>KVKK kapsamında veri sorumlusu:</p>\n<ul>\n<li><strong>Ticari unvan / marka:</strong> Amigurumirem</li>\n<li><strong>E-posta:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Telefon:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Web sitesi:</strong> <a href=\"https://www.amigurumirem.com.tr/\">amigurumirem.com.tr</a></li>\n<li><strong>İletişim:</strong> <a href=\"/#contact\">İletişim bölümü</a> · <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>2. Hizmetin Niteliği</h2>\n<p><strong>amigurumirem.com.tr</strong> yalnızca ürün vitrini sunar; bu sitede ödeme veya sipariş alınmaz. Hazır koleksiyon ürünlerinin satış, ödeme ve kargo süreçleri <strong>Instagram</strong> üzerinden yürütülür. Özel sipariş talepleri öncelikle <strong>Instagram DM</strong> ve <strong>WhatsApp</strong> üzerinden değerlendirilir; gerektiğinde e-posta ile de iletişim kurabilirsiniz.</p>\n\n<h2>3. İşlenen Kişisel Veri Kategorileri</h2>\n<ul>\n<li><strong>Kimlik ve iletişim:</strong> Ad-soyad, e-posta adresi, telefon numarası (bizimle iletişime geçmeniz hâlinde).</li>\n<li><strong>Sipariş ve özel sipariş:</strong> Figür tercihi, karakter renk paleti, ölçü, notlar, referans numarası.</li>\n<li><strong>İşlem güvenliği:</strong> IP adresi, tarayıcı ve cihaz bilgisi, oturum logları, erişim tarihi/saati.</li>\n<li><strong>Çerez verileri:</strong> Zorunlu çerezler; analitik çerezler yalnızca açık rızanız ile.</li>\n<li><strong>Pazarlama:</strong> Bülten e-posta adresi (yalnızca abone olmanız hâlinde).</li>\n</ul>\n<p>Instagram üzerinden tamamlanan alışverişlerde ödeme kartı, teslimat adresi ve sipariş geçmişi verileri Instagram tarafından ayrı bir veri sorumlusu olarak işlenir.</p>\n\n<h2>4. İşleme Amaçları</h2>\n<ul>\n<li>Web sitesinin güvenli, hızlı ve kesintisiz sunulması</li>\n<li>İletişim taleplerinin ve özel sipariş başvurularının değerlendirilmesi</li>\n<li>Sipariş sürecinin yürütülmesi ve müşteri desteği</li>\n<li>Bülten gönderimi (açık onayınız dahilinde)</li>\n<li>Mevzuattan kaynaklanan yükümlülüklerin yerine getirilmesi</li>\n<li>Hakların tesisi, kullanılması veya korunması</li>\n<li>Hizmet kalitesinin ölçülmesi ve iyileştirilmesi (anonimleştirilmiş analitik)</li>\n</ul>\n\n<h2>5. Hukuki Sebepler</h2>\n<p>Kişisel verileriniz KVKK md. 5 kapsamında; bir sözleşmenin kurulması veya ifası, hukuki yükümlülük, ilgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla veri sorumlusunun meşru menfaati ve açık rızanız (analitik çerezler, bülten) hukuki sebeplerine dayanılarak işlenebilir.</p>\n\n<h2>6. Aktarım ve Alıcı Grupları</h2>\n<p>Verileriniz; barındırma (hosting) sağlayıcıları, e-posta hizmeti sağlayıcıları, analitik araç sağlayıcıları (yalnızca açık rızanız ile), kargo/lojistik iş ortakları (sipariş teslimatında), hukuk danışmanları ve yasal zorunluluk hâlinde yetkili kamu kurumları ile paylaşılabilir. Yurt dışına aktarım söz konusu olursa KVKK md. 9 hükümlerine uyulur.</p>\n\n<h2>7. Saklama Süreleri</h2>\n<p>Veriler, işleme amacı için gerekli süre boyunca ve ilgili mevzuattaki zamanaşımı süreleri kadar saklanır; süre sonunda silinir, yok edilir veya anonim hale getirilir. Özel sipariş yazışmaları genellikle son işlemden itibaren <strong>3 yıl</strong>; bülten kayıtları abonelik süresince saklanır.</p>\n\n<h2>8. KVKK Kapsamındaki Haklarınız</h2>\n<p>KVKK md. 11 uyarınca; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, işlenme amacını öğrenme, yurt içi/yurt dışı aktarılan üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme, otomatik sistemlerle analiz sonucuna itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde tazminat talep etme haklarına sahipsiniz.</p>\n<p>Başvurularınızı <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> adresine iletebilirsiniz. Başvurular ücretsiz olarak en geç <strong>30 gün</strong> içinde sonuçlandırılır.</p>\n\n<h2>9. Çerezler</h2>\n<p>Zorunlu çerezler site işlevselliği için gereklidir. Analitik çerezler yalnızca çerez banner üzerinden onay vermeniz hâlinde kullanılır. Tercihlerinizi banner veya tarayıcı ayarlarından değiştirebilirsiniz.</p>\n\n<h2>10. Çocukların Gizliliği</h2>\n<p>Sitemiz 18 yaş altındaki kişilerden bilerek kişisel veri toplamaz. Ebeveyn veya veli iseniz ve çocuğunuza ait veri işlendiğini düşünüyorsanız bizimle iletişime geçin.</p>\n\n<h2>11. Güvenlik</h2>\n<p>Kişisel verilerin korunması için uygun teknik ve idari tedbirler uygulanmaktadır; ancak internet üzerinden iletimin tamamen risksiz olduğu garanti edilemez.</p>\n\n<h2>12. Politika Değişiklikleri</h2>\n<p>Bu politika güncellenebilir. Güncel sürüm bu sayfada yayımlanır; önemli değişikliklerde \"son güncelleme\" tarihi revize edilir.</p>\n\n<p class=\"legal-content__notice\">Bu metin bilgilendirme amaçlıdır. Özel durumunuz için hukuk danışmanına başvurmanız önerilir.</p>",
       "contactLead": "KVKK başvuruları için:"
     },
     "returns": {

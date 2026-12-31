@@ -1,5 +1,5 @@
 /**
- * Amigurumirem P3 - Yarn cursor, opt-in micro-sound, idle-safe rAF
+ * Amigurumirem - Opt-in micro-sound
  */
 (function () {
   "use strict";
@@ -11,15 +11,7 @@
   const SOUND_RUSTLE_MP3 = "assets/sounds/rustle.mp3";
   const SOUND_VOLUME = 0.05;
   const RUSTLE_VOLUME = 0.04;
-  const TRAIL_LENGTH = 14;
-  const IDLE_MS = 2500;
   const RUSTLE_DEBOUNCE_MS = 400;
-  const CURSOR_SMOOTH_MS = 34;
-  const CURSOR_CATCHUP_MS = 16;
-  const CURSOR_CATCHUP_DISTANCE = 24;
-
-  const mqHover = window.matchMedia("(hover: hover) and (pointer: fine)");
-  const mqReduced = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   /** @type {AudioContext | null} */
   let audioCtx = null;
@@ -32,29 +24,6 @@
   let lastRustleAt = 0;
   let delightBound = false;
   let delightInitialized = false;
-
-  /** @type {HTMLCanvasElement | null} */
-  let canvas = null;
-  /** @type {CanvasRenderingContext2D | null} */
-  let ctx = null;
-  /** @type {Array<{ x: number, y: number }>} */
-  const trail = [];
-  let targetX = 0;
-  let targetY = 0;
-  let posX = 0;
-  let posY = 0;
-  let isInteractive = false;
-  /** @type {number | null} */
-  let rafId = null;
-  /** @type {ReturnType<typeof setTimeout> | null} */
-  let idleTimer = null;
-  let pointerInView = false;
-  let pointerInitialized = false;
-  let lastFrameTime = 0;
-
-  function canUseYarnCursor() {
-    return mqHover.matches && !mqReduced.matches;
-  }
 
   function readSoundPreference() {
     return localStorage.getItem(SOUND_STORAGE_KEY) === "on";
@@ -216,232 +185,6 @@
     }
   }
 
-  function getAccentColors() {
-    const style = getComputedStyle(document.documentElement);
-    return {
-      bright:
-        style.getPropertyValue("--color-accent-bright").trim() || "#c9a227",
-      peach: style.getPropertyValue("--color-peach").trim() || "#e8b89a",
-    };
-  }
-
-  function resizeCanvas() {
-    if (!canvas || !ctx) return;
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const w = window.innerWidth;
-    const h = window.innerHeight;
-    canvas.width = Math.floor(w * dpr);
-    canvas.height = Math.floor(h * dpr);
-    canvas.style.width = w + "px";
-    canvas.style.height = h + "px";
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  }
-
-  function stopCursorLoop() {
-    if (rafId !== null) {
-      cancelAnimationFrame(rafId);
-      rafId = null;
-    }
-    if (idleTimer !== null) {
-      clearTimeout(idleTimer);
-      idleTimer = null;
-    }
-  }
-
-  function scheduleIdleStop() {
-    if (idleTimer !== null) clearTimeout(idleTimer);
-    idleTimer = setTimeout(stopCursorLoop, IDLE_MS);
-  }
-
-  function getCursorSmoothFactor(dt) {
-    const dist = Math.hypot(targetX - posX, targetY - posY);
-    const tau = dist > CURSOR_CATCHUP_DISTANCE ? CURSOR_CATCHUP_MS : CURSOR_SMOOTH_MS;
-    return 1 - Math.exp(-dt / tau);
-  }
-
-  function drawCursor(now) {
-    if (!ctx || !canvas || !pointerInView) {
-      rafId = null;
-      lastFrameTime = 0;
-      return;
-    }
-
-    const frameTime = typeof now === "number" ? now : performance.now();
-    const dt = lastFrameTime ? Math.min(frameTime - lastFrameTime, 40) : 16;
-    lastFrameTime = frameTime;
-
-    const factor = getCursorSmoothFactor(dt);
-    posX += (targetX - posX) * factor;
-    posY += (targetY - posY) * factor;
-
-    trail.unshift({ x: posX, y: posY });
-    if (trail.length > TRAIL_LENGTH) trail.length = TRAIL_LENGTH;
-
-    const w = window.innerWidth;
-    const h = window.innerHeight;
-    ctx.clearRect(0, 0, w, h);
-
-    const colors = getAccentColors();
-    const stroke = isInteractive ? colors.bright : colors.peach;
-
-    if (trail.length > 1) {
-      ctx.lineCap = "round";
-      ctx.lineJoin = "round";
-      for (let i = 0; i < trail.length - 1; i++) {
-        const alpha = (1 - i / trail.length) * 0.55;
-        const width = 1.5 + (1 - i / trail.length) * 2.5;
-        ctx.globalAlpha = alpha;
-        ctx.strokeStyle = stroke;
-        ctx.lineWidth = width;
-        ctx.beginPath();
-        ctx.moveTo(trail[i].x, trail[i].y);
-        ctx.lineTo(trail[i + 1].x, trail[i + 1].y);
-        ctx.stroke();
-      }
-    }
-
-    ctx.globalAlpha = isInteractive ? 0.95 : 0.8;
-    ctx.fillStyle = stroke;
-    ctx.shadowBlur = isInteractive ? 14 : 0;
-    ctx.shadowColor = colors.bright;
-    ctx.beginPath();
-    ctx.arc(posX, posY, isInteractive ? 4.5 : 3.5, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.shadowBlur = 0;
-    ctx.globalAlpha = 1;
-
-    rafId = requestAnimationFrame(drawCursor);
-    scheduleIdleStop();
-  }
-
-  function startCursorLoop() {
-    if (rafId !== null) return;
-    rafId = requestAnimationFrame(drawCursor);
-  }
-
-  function initYarnCursor() {
-    if (!canUseYarnCursor() || canvas) return;
-
-    document.documentElement.classList.add("has-yarn-cursor");
-    canvas = document.createElement("canvas");
-    canvas.className = "yarn-cursor";
-    canvas.setAttribute("aria-hidden", "true");
-    document.body.appendChild(canvas);
-    ctx = canvas.getContext("2d", { alpha: true, desynchronized: true });
-    if (!ctx) return;
-
-    resizeCanvas();
-    document.addEventListener(
-      "mousemove",
-      function (e) {
-        targetX = e.clientX;
-        targetY = e.clientY;
-        pointerInView = true;
-        if (!pointerInitialized) {
-          posX = targetX;
-          posY = targetY;
-          pointerInitialized = true;
-          trail.length = 0;
-        }
-        startCursorLoop();
-      },
-      { passive: true }
-    );
-
-    document.addEventListener(
-      "mouseleave",
-      function () {
-        pointerInView = false;
-        isInteractive = false;
-        pointerInitialized = false;
-        lastFrameTime = 0;
-        trail.length = 0;
-        stopCursorLoop();
-        if (ctx) ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-      },
-      { passive: true }
-    );
-
-    document.addEventListener(
-      "mouseover",
-      function (e) {
-        const t = e.target;
-        if (!(t instanceof Element)) return;
-        if (
-          t.closest(
-            'a, button, .product-card, input, textarea, select, [role="button"], .wizard__figure-card, .wizard__swatch'
-          )
-        ) {
-          isInteractive = true;
-        }
-      },
-      { passive: true }
-    );
-
-    document.addEventListener(
-      "mouseout",
-      function (e) {
-        const t = e.target;
-        const related = e.relatedTarget;
-        if (!(t instanceof Element)) return;
-        if (
-          !t.closest(
-            'a, button, .product-card, input, textarea, select, [role="button"], .wizard__figure-card, .wizard__swatch'
-          )
-        ) {
-          return;
-        }
-        if (
-          related instanceof Element &&
-          related.closest(
-            'a, button, .product-card, input, textarea, select, [role="button"], .wizard__figure-card, .wizard__swatch'
-          )
-        ) {
-          return;
-        }
-        isInteractive = false;
-      },
-      { passive: true }
-    );
-
-    document.addEventListener("visibilitychange", function () {
-      if (document.hidden) {
-        stopCursorLoop();
-        if (ctx) ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-      }
-    });
-
-    window.addEventListener("resize", resizeCanvas, { passive: true });
-
-    function onMotionPreferenceChange() {
-      if (mqReduced.matches) destroyYarnCursor();
-    }
-
-    function onHoverCapabilityChange() {
-      if (!mqHover.matches) destroyYarnCursor();
-    }
-
-    if (mqReduced.addEventListener) {
-      mqReduced.addEventListener("change", onMotionPreferenceChange);
-    }
-    if (mqHover.addEventListener) {
-      mqHover.addEventListener("change", onHoverCapabilityChange);
-    }
-  }
-
-  function destroyYarnCursor() {
-    stopCursorLoop();
-    document.documentElement.classList.remove("has-yarn-cursor");
-    if (canvas && canvas.parentNode) {
-      canvas.parentNode.removeChild(canvas);
-    }
-    canvas = null;
-    ctx = null;
-    trail.length = 0;
-    pointerInitialized = false;
-    lastFrameTime = 0;
-  }
-
   /**
    * @param {Event} e
    */
@@ -487,22 +230,12 @@
     });
   }
 
-  function shouldUseYarnCursor() {
-    // Cursor effect is part of the site's global "feel" (not just the homepage).
-    // Keep it gated behind hover+fine pointer + reduced-motion checks via canUseYarnCursor().
-    return true;
-  }
-
   function initDelight() {
     if (delightInitialized) return;
     delightInitialized = true;
 
     bindDelightHandlers();
     setSoundEnabled(readSoundPreference());
-
-    if (canUseYarnCursor() && shouldUseYarnCursor()) {
-      initYarnCursor();
-    }
   }
 
   function boot() {

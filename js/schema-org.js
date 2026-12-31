@@ -20,7 +20,6 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "Amigurumirem",
-    alternateName: "Elsa Amigurumi",
     url: "https://www.amigurumirem.com.tr/",
   };
 

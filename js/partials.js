@@ -26,7 +26,7 @@
    * @param {"home" | "kvkk" | "iade" | "tesekkur" | "ozel"} page
    */
   function navHref(hash, page) {
-    return page === "home" ? hash : "index.html" + hash;
+    return page === "home" ? hash : "/" + hash;
   }
 
   function getInstagramUrl() {
@@ -97,7 +97,7 @@
     const about = navHref("#about", page);
     const contact = navHref("#contact", page);
     const ozelCurrent = page === "ozel" ? ' aria-current="page"' : "";
-    const brandHref = page === "home" ? "index.html#hero" : "index.html";
+    const brandHref = page === "home" ? "#hero" : "/";
     const brandMarkup =
       window.Irem && window.Irem.Brand
         ? window.Irem.Brand.renderNav(brandHref)
@@ -111,7 +111,7 @@
 
             <nav class="glass-nav__links glass-nav__links--desktop" data-i18n-aria="nav.menuLabel">
               <a href="${products}" class="glass-nav__link" data-i18n="nav.collection">Koleksiyon</a>
-              <a href="ozel-siparis.html" class="glass-nav__link"${ozelCurrent} data-i18n="nav.custom">Özel Sipariş</a>
+              <a href="/ozel-siparis" class="glass-nav__link"${ozelCurrent} data-i18n="nav.custom">Özel Sipariş</a>
               <a href="${about}" class="glass-nav__link" data-i18n="nav.about">Hakkımızda</a>
               <a href="${contact}" class="glass-nav__link" data-i18n="nav.contact">İletişim</a>
             </nav>
@@ -144,15 +144,9 @@
         <div class="glass-nav__backdrop glass-scrim" id="navBackdrop" hidden aria-hidden="true"></div>
 
         <nav class="glass-nav__panel glass-surface" id="siteNav" data-i18n-aria="nav.menuMobile" aria-hidden="true" inert>
-          <div class="glass-nav__drawer-head">
-            <p class="glass-nav__drawer-label" data-i18n="nav.menuLabel">Ana menü</p>
-            <button type="button" class="glass-nav__close" id="navClose" data-i18n-aria="nav.closeMenu">
-              <span aria-hidden="true">&times;</span>
-            </button>
-          </div>
           <div class="glass-nav__drawer-body">
             <a href="${products}" class="glass-nav__drawer-link glass-nav__link" data-i18n="nav.collection">Koleksiyon</a>
-            <a href="ozel-siparis.html" class="glass-nav__drawer-link glass-nav__link"${ozelCurrent} data-i18n="nav.custom">Özel Sipariş</a>
+            <a href="/ozel-siparis" class="glass-nav__drawer-link glass-nav__link"${ozelCurrent} data-i18n="nav.custom">Özel Sipariş</a>
             <a href="${about}" class="glass-nav__drawer-link glass-nav__link" data-i18n="nav.about">Hakkımızda</a>
             <a href="${contact}" class="glass-nav__drawer-link glass-nav__link" data-i18n="nav.contact">İletişim</a>
           </div>
@@ -192,8 +186,8 @@
             <a href="#" class="site-footer__link" data-contact-email data-i18n="footer.email">E-posta</a>
           </nav>
           <nav class="site-footer__legal" data-i18n-aria="footer.legalNav">
-            <a href="kvkk-gizlilik.html" class="site-footer__link"${kvkkCurrent} data-i18n="footer.kvkk">KVKK ve Gizlilik</a>
-            <a href="iade-sartlari.html" class="site-footer__link"${iadeCurrent} data-i18n="footer.returns">İptal ve İade Koşulları</a>
+            <a href="/kvkk-gizlilik" class="site-footer__link"${kvkkCurrent} data-i18n="footer.kvkk">KVKK ve Gizlilik</a>
+            <a href="/iade-sartlari" class="site-footer__link"${iadeCurrent} data-i18n="footer.returns">İptal ve İade Koşulları</a>
           </nav>
           <button
             type="button"

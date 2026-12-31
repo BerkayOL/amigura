@@ -29,7 +29,6 @@
     if (modal) {
       modal.hidden = true;
       modal.setAttribute("hidden", "");
-      modal.setAttribute("aria-hidden", "true");
     }
 
     var backdrop = doc.getElementById("navBackdrop");

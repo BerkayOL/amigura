@@ -33,7 +33,6 @@
   let els = null;
 
   let initialized = false;
-  let productsRendered = false;
   let globalHandlersBound = false;
   /** @type {MediaQueryList | null} */
   let mqDark = null;
@@ -46,15 +45,11 @@
       productContainer: document.getElementById("product-container"),
       siteHeader: document.getElementById("siteHeader"),
       navToggle: document.getElementById("navToggle"),
-      navClose: document.getElementById("navClose"),
       siteNav: document.getElementById("siteNav"),
       navBackdrop: document.getElementById("navBackdrop"),
       main: document.getElementById("main"),
       modalRoot: document.getElementById("irem-modal-root"),
       cookieRoot: document.getElementById("irem-cookie-root"),
-      newsletterForm: document.getElementById("newsletter-form"),
-      newsletterSuccess: document.getElementById("newsletter-success"),
-      newsletterSection: document.getElementById("newsletter"),
     };
   }
 
@@ -128,7 +123,6 @@
     refreshElements();
     if (!els.productContainer || !window.Irem.ProductCard) return;
     window.Irem.ProductCard.renderInto(els.productContainer);
-    productsRendered = true;
   }
 
   function onLangChange() {
@@ -144,130 +138,11 @@
     }
 
     if (els.productContainer && window.Irem.ProductCard) {
-      if (productsRendered) {
-        window.Irem.ProductCard.updateTextsInPlace(els.productContainer);
-      } else {
-        renderProducts();
-        document.addEventListener("amigura:products-complete", initProductScrollReveal, { once: true });
-      }
+      window.Irem.ProductCard.updateTextsInPlace(els.productContainer);
     }
     const closeBtn = document.querySelector(".modal-panel__close");
     if (closeBtn) closeBtn.setAttribute("aria-label", t("modal.close"));
     if (window.Irem.Cookie) window.Irem.Cookie.ensureCookieBanner();
-  }
-
-  function revealCardsAlreadyVisible(cards) {
-    const viewportH = window.innerHeight || document.documentElement.clientHeight;
-    for (let i = 0; i < cards.length; i++) {
-      const card = cards[i];
-      if (card.classList.contains("fade-in-up")) continue;
-      const rect = card.getBoundingClientRect();
-      if (rect.top < viewportH * 0.92 && rect.bottom > 0) {
-        card.classList.add("fade-in-up");
-      }
-    }
-  }
-
-  function observeProductCards(cards) {
-    if (!cards.length) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      cards.forEach(function (c) {
-        c.classList.add("fade-in-up");
-      });
-      return;
-    }
-    if (!("IntersectionObserver" in window)) {
-      cards.forEach(function (c) {
-        c.classList.add("fade-in-up");
-      });
-      return;
-    }
-    const observer = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add("fade-in-up");
-          observer.unobserve(entry.target);
-        });
-      },
-      { root: null, rootMargin: "0px 0px -4% 0px", threshold: 0.01 }
-    );
-    cards.forEach(function (c) {
-      observer.observe(c);
-    });
-    requestAnimationFrame(function () {
-      revealCardsAlreadyVisible(cards);
-    });
-  }
-
-  function initProductScrollReveal() {
-    refreshElements();
-    if (!els.productContainer) return;
-    const cards = Array.from(els.productContainer.querySelectorAll(".product-card"));
-    observeProductCards(cards);
-  }
-
-  /**
-   * @param {SubmitEvent} e
-   */
-  function onDocumentSubmit(e) {
-    const form = e.target;
-    if (!(form instanceof HTMLFormElement) || form.id !== "newsletter-form") return;
-    e.preventDefault();
-    refreshElements();
-
-    const emailInput = form.querySelector("#newsletter-email");
-    if (!(emailInput instanceof HTMLInputElement)) return;
-    if (!emailInput.checkValidity()) {
-      emailInput.reportValidity();
-      return;
-    }
-
-    const email = emailInput.value.trim();
-    const cfg = getConfig();
-    const newsletterCfg = (cfg && cfg.newsletter) || { mode: "mailto" };
-    const brandEmail = getBrandEmailAddress();
-
-    if (newsletterCfg.mode === "api" && typeof fetch === "function") {
-      const endpoint = newsletterCfg.endpoint || "/api/newsletter";
-      fetch(endpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: email, source: "amigura-vitrin" }),
-      })
-        .then(function (res) {
-          if (!res.ok) throw new Error("Newsletter API " + res.status);
-          showNewsletterSuccess();
-        })
-        .catch(function () {
-          openNewsletterMailto(brandEmail, email);
-          showNewsletterSuccess();
-        });
-      return;
-    }
-
-    openNewsletterMailto(brandEmail, email);
-    showNewsletterSuccess();
-  }
-
-  function showNewsletterSuccess() {
-    if (els.newsletterSection) els.newsletterSection.classList.add("is-submitted");
-    if (els.newsletterSuccess) els.newsletterSuccess.hidden = false;
-  }
-
-  function openNewsletterMailto(brandEmail, email) {
-    if (!brandEmail) return;
-    const subject = encodeURIComponent(t("newsletter.mailtoSubject"));
-    const body = encodeURIComponent(t("newsletter.mailtoBody", { email: email }));
-    window.location.href = "mailto:" + brandEmail + "?subject=" + subject + "&body=" + body;
-  }
-
-  function getBrandEmailAddress() {
-    const cfg = getConfig();
-    if (cfg && cfg.brandEmail) return cfg.brandEmail;
-    const parts = cfg && cfg.brandEmailParts ? cfg.brandEmailParts : null;
-    if (parts && parts.length >= 3) return parts[0] + "@" + parts[1] + "." + parts[2];
-    return "";
   }
 
   function buildWhatsappLink() {
@@ -276,23 +151,6 @@
     const parts = cfg && cfg.whatsappParts ? cfg.whatsappParts : null;
     const digits = parts && parts.length ? parts.join("") : "";
     return digits ? "https://wa.me/" + digits : "https://wa.me/";
-  }
-
-  function bindContactLinkAssembly() {
-    document.addEventListener(
-      "click",
-      function (e) {
-        const target = /** @type {HTMLElement} */ (e.target);
-        const emailLink = target.closest('[data-contact-email], [data-contact-type="email"].protected-contact');
-        if (emailLink instanceof HTMLAnchorElement) {
-          e.preventDefault();
-          const address = getBrandEmailAddress();
-          if (!address) return;
-          window.location.href = "mailto:" + address;
-        }
-      },
-      true
-    );
   }
 
   function initProcessTimeline() {
@@ -365,7 +223,7 @@
     bar.className = "sticky-convert";
     bar.innerHTML =
       '<div class="sticky-convert__inner glass-surface">' +
-      '<a class="sticky-convert__cta btn-primary" href="ozel-siparis.html">' +
+      '<a class="sticky-convert__cta btn-primary" href="/ozel-siparis">' +
       '<span data-i18n="sticky_order">Özel Sipariş</span>' +
       "</a>" +
       '<a class="sticky-convert__support" href="' +
@@ -452,12 +310,6 @@
       return;
     }
 
-    if (target.closest("#navClose")) {
-      if (window.Irem.Nav) window.Irem.Nav.setNavOpen(false);
-      els.navToggle?.focus();
-      return;
-    }
-
     if (target.closest("#navBackdrop")) {
       if (window.Irem.Nav) window.Irem.Nav.setNavOpen(false);
       return;
@@ -493,12 +345,6 @@
       }
       return;
     }
-
-    if (
-      target.closest(".product-card__open, .pdp-similar-card, a[href*='urun.html']")
-    ) {
-      return;
-    }
   }
 
   function onDocumentKeydown(e) {
@@ -526,7 +372,6 @@
     globalHandlersBound = true;
     document.addEventListener("click", onDocumentClick);
     document.addEventListener("keydown", onDocumentKeydown);
-    document.addEventListener("submit", onDocumentSubmit);
 
     // Outbound performance hint: warm up the handoff origin on intent.
     const warmed = new Set();
@@ -591,15 +436,13 @@
     ensureMainVisible();
     refreshElements();
     bindGlobalHandlers();
-    bindContactLinkAssembly();
     if (window.Irem.I18n) window.Irem.I18n.apply(document);
     applyTheme(getPreferredTheme());
     if (window.Irem.Cookie) window.Irem.Cookie.ensureCookieBanner();
     document.addEventListener("amigura:langchange", onLangChange);
 
-    if (els.productContainer && !productsRendered) renderProducts();
     if (els.productContainer) {
-      document.addEventListener("amigura:products-complete", initProductScrollReveal, { once: true });
+      renderProducts();
       initProcessTimeline();
       ensureStickyConversionBar();
     }

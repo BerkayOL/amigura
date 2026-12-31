@@ -54,6 +54,9 @@
       '<button type="button" class="modal-panel__close" data-modal-close data-i18n-aria="modal.close">&times;</button>' +
       '<div class="modal-panel__body" id="irem-modal-body"></div></div>';
 
+    const closeBtn = modalRoot.querySelector(".modal-panel__close");
+    if (closeBtn) closeBtn.setAttribute("aria-label", deps.t("modal.close"));
+
     rootBuilt = true;
   }
 

@@ -16,6 +16,11 @@
    */
   function init(d) {
     deps = d;
+    document.addEventListener("amigura:langchange", function () {
+      if (!bannerBuilt) return;
+      bannerBuilt = false;
+      ensureCookieBanner();
+    });
   }
 
   /**
@@ -87,7 +92,7 @@
       escapeHtml(t("cookie.title")) +
       "</span> " +
       escapeHtml(t("cookie.text")) +
-      ' <a href="kvkk-gizlilik.html">' +
+      ' <a href="/kvkk-gizlilik">' +
       escapeHtml(t("cookie.link")) +
       "</a> " +
       escapeHtml(t("cookie.linkSuffix")) +

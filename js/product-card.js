@@ -29,15 +29,12 @@
    * @param {string} [fallback]
    * @returns {string}
    */
-  function buildProductPictureHtml(src, alt, fallback, eager) {
+  function buildProductPictureHtml(src, alt, fallback) {
     var fb = fallback || src;
-    var loading = eager ? "eager" : "lazy";
     var imgAttrs =
       'alt="' +
       alt +
-      '" class="product-card__image" width="600" height="600" loading="' +
-      loading +
-      '" decoding="async" data-fallback="' +
+      '" class="product-card__image" width="600" height="600" loading="lazy" decoding="async" data-fallback="' +
       fb +
       '"';
 
@@ -47,7 +44,7 @@
   /**
    * @param {ReturnType<global.Irem.Products.resolve>} product
    */
-  function createHtml(product, eager) {
+  function createHtml(product) {
     const I = i18n();
     const t = I ? I.t.bind(I) : function (k) {
       return k;
@@ -64,7 +61,7 @@
     const careLabel = escapeHtml(t("product.careAria", { name: product.name }));
 
     const pdpHref =
-      "urun.html?id=" +
+      "/urun?id=" +
       encodeURIComponent(String(product.id)) +
       "&intent=self";
 
@@ -79,7 +76,7 @@
       escapeHtml(t("product.viewAria", { name: product.name })) +
       '"></a>' +
       '<div class="product-card__media">' +
-      buildProductPictureHtml(image, alt, fallback, eager) +
+      buildProductPictureHtml(image, alt, fallback) +
       "</div>" +
       '<div class="product-card__body">' +
       '<h3 class="product-card__title">' +
@@ -107,7 +104,7 @@
       '">' +
       '<span class="product-card__care-icon" aria-hidden="true">' +
       '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">' +
-      '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></span>' +
+      '<circle cx="12" cy="12" r="10"/><path d="M12 16.5V11M12 7.5h.01" stroke-linecap="round"/></svg></span>' +
       '<span class="product-card__care-text" data-i18n="product.care"></span>' +
       "</button>" +
       '<a href="' +
@@ -155,7 +152,7 @@
         : null;
     if (openLink instanceof HTMLAnchorElement && product) {
       openLink.href =
-        "urun.html?id=" +
+        "/urun?id=" +
         encodeURIComponent(String(product.id)) +
         "&intent=" +
         encodeURIComponent(isGift ? "gift" : "self");
@@ -198,41 +195,15 @@
   function renderInto(container) {
     if (!global.Irem || !global.Irem.Products) return;
     const products = global.Irem.Products.getAll();
-    const BATCH = 6;
-    let index = 0;
 
-    container.replaceChildren();
-
-    function appendBatch() {
-      const slice = products.slice(index, index + BATCH);
-      if (!slice.length) return;
-      const html = slice
-        .map(function (product, i) {
-          return createHtml(product, index + i < 6);
-        })
-        .join("");
-      const wrap = document.createElement("div");
-      wrap.innerHTML = html;
-      while (wrap.firstElementChild) {
-        container.appendChild(wrap.firstElementChild);
-      }
-      bindImageFallbacks(container);
-      if (i18n()) i18n().apply(container);
-      index += BATCH;
-      if (index < products.length) {
-        if (typeof requestIdleCallback === "function") {
-          requestIdleCallback(appendBatch, { timeout: 200 });
-        } else {
-          setTimeout(appendBatch, 0);
-        }
-      } else {
-        document.dispatchEvent(
-          new CustomEvent("amigura:products-complete", { bubbles: true })
-        );
-      }
-    }
-
-    appendBatch();
+    // One write: every card is visible at once and layout only runs a single time.
+    container.innerHTML = products
+      .map(function (product) {
+        return createHtml(product);
+      })
+      .join("");
+    bindImageFallbacks(container);
+    if (i18n()) i18n().apply(container);
   }
 
   /**
@@ -240,6 +211,9 @@
    */
   function updateTextsInPlace(container) {
     if (!global.Irem || !global.Irem.Products) return;
+
+    // Static labels first; setIntent() below then restores the gift wording.
+    if (i18n()) i18n().apply(container);
 
     container.querySelectorAll(".product-card").forEach(function (card) {
       if (!(card instanceof HTMLElement)) return;
@@ -270,10 +244,15 @@
         buyLink.href = product.instagramLink;
       }
 
+      if (i18n()) {
+        const care = card.querySelector(".product-card__care");
+        if (care) care.setAttribute("aria-label", i18n().t("product.careAria", { name: product.name }));
+        const open = card.querySelector(".product-card__open");
+        if (open) open.setAttribute("aria-label", i18n().t("product.viewAria", { name: product.name }));
+      }
+
       setIntent(card, intent);
     });
-
-    if (i18n()) i18n().apply(container);
   }
 
   global.Irem = global.Irem || {};

@@ -1,6 +1,7 @@
 {
   "hosting": {
     "public": ".",
+    "predeploy": ["node scripts/stamp-version.mjs"],
     "ignore": [
       "firebase.json",
       "**/.*",
@@ -22,7 +23,7 @@
     "trailingSlash": false,
     "headers": [
       {
-        "source": "**/*.@(jpg|jpeg|png|webp|gif|svg|ico|woff2|wav|mp3)",
+        "source": "**/*.woff2",
         "headers": [
           {
             "key": "Cache-Control",
@@ -31,16 +32,34 @@
         ]
       },
       {
-        "source": "**/*.@(css|js)",
+        "source": "**/*.@(jpg|jpeg|png|webp|gif|svg|ico|wav|mp3)",
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "public, max-age=86400, stale-while-revalidate=604800"
+            "value": "public, max-age=86400, stale-while-revalidate=2592000"
           }
         ]
       },
       {
-        "source": "**/*.html",
+        "source": "**/*.@(css|js)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=604800"
+          }
+        ]
+      },
+      {
+        "source": "/@(urun|ozel-siparis|kvkk-gizlilik|iade-sartlari|tesekkur)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=0, must-revalidate"
+          }
+        ]
+      },
+      {
+        "source": "/",
         "headers": [
           {
             "key": "Cache-Control",

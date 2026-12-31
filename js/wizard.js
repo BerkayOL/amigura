@@ -115,18 +115,20 @@
         var thumb = getFigureThumb(key);
         var thumbFb = getFigureThumbFallback(key);
         var loading = index < 12 ? "eager" : "lazy";
-        var alt = getFigureLabel(key) + " amigurumi özel sipariş görseli";
+        var selected = key === state.figureKey;
         return (
-          '<button type="button" class="wizard__figure-card" data-figure-key="' +
+          '<button type="button" class="wizard__figure-card' +
+          (selected ? " is-selected" : "") +
+          '" data-figure-key="' +
           escapeHtml(key) +
-          '" aria-pressed="false">' +
+          '" aria-pressed="' +
+          selected +
+          '">' +
           '<img class="wizard__figure-thumb" src="' +
           escapeHtml(thumb) +
           '"' +
           (thumbFb ? ' data-fallback="' + escapeHtml(thumbFb) + '"' : "") +
-          ' alt="' +
-          escapeHtml(alt) +
-          '" width="72" height="72" loading="' +
+          ' alt="" width="72" height="72" loading="' +
           loading +
           '" decoding="async">' +
           '<span class="wizard__figure-name" data-i18n="wizard.' +
@@ -205,9 +207,14 @@
   function copyOrderMessage() {
     var message = buildOrderMessage();
     if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
-      return navigator.clipboard.writeText(message).catch(function () {
-        return false;
-      });
+      return navigator.clipboard.writeText(message).then(
+        function () {
+          return true;
+        },
+        function () {
+          return false;
+        }
+      );
     }
     return Promise.resolve(false);
   }
@@ -412,7 +419,15 @@
       const idx = state.colors.indexOf(hex);
       if (idx >= 0) state.colors.splice(idx, 1);
       else if (state.colors.length < MAX_COLORS) state.colors.push(hex);
-      renderPalette();
+      else {
+        const label = document.getElementById("wizard-palette-label");
+        if (label) label.textContent = t("wizard.colorMax");
+        return;
+      }
+      // Update the button in place; rebuilding the palette would drop keyboard focus.
+      const isSelected = state.colors.includes(hex);
+      swatch.classList.toggle("is-selected", isSelected);
+      swatch.setAttribute("aria-pressed", String(isSelected));
       updatePaletteLabel();
       showStepError(2, state.colors.length === 0);
       return;
@@ -473,7 +488,7 @@
     var instagramBtn = document.getElementById("wizard-instagram");
     if (instagramBtn) {
       instagramBtn.addEventListener("click", function () {
-        copyOrderMessage();
+        var copied = copyOrderMessage();
         var hint = document.getElementById("wizard-ig-hint");
         if (!hint) {
           hint = document.createElement("p");
@@ -484,11 +499,13 @@
           if (actions && actions.parentNode) actions.parentNode.insertBefore(hint, actions.nextSibling);
         }
         if (hint) {
-          hint.textContent = t("wizard.igCopied");
-          hint.hidden = false;
-          window.setTimeout(function () {
-            hint.hidden = true;
-          }, 5000);
+          copied.then(function (ok) {
+            hint.textContent = t(ok ? "wizard.igCopied" : "wizard.igCopyFailed");
+            hint.hidden = false;
+            window.setTimeout(function () {
+              hint.hidden = true;
+            }, 8000);
+          });
         }
       });
     }
@@ -497,6 +514,8 @@
     if (notesEl) {
       notesEl.addEventListener("input", function () {
         state.notes = notesEl.value;
+        // Keep the WhatsApp and e-mail links in step with what is being typed.
+        updateSendLinks();
       });
     }
 

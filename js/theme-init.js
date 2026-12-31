@@ -1,5 +1,5 @@
 /**
- * Synchronous bootstrap — theme FOUC prevention, language hint, seasonal hero.
+ * Synchronous bootstrap — theme FOUC prevention, language, seasonal hero.
  * Must load in <head> before CSS paint.
  */
 (function () {
@@ -12,23 +12,20 @@
     root.setAttribute("data-theme", "dark");
   }
 
-  var lang = localStorage.getItem("amigura-lang");
-  if (lang !== "en" && lang !== "tr") {
-    var list =
-      navigator.languages && navigator.languages.length
-        ? navigator.languages
-        : [navigator.language || ""];
-    lang = "en";
-    for (var i = 0; i < list.length; i++) {
-      if (String(list[i]).toLowerCase().indexOf("tr") === 0) {
-        lang = "tr";
-        break;
-      }
-    }
-  }
-  if (lang === "en" || lang === "tr") {
-    root.lang = lang;
-    root.setAttribute("data-lang", lang);
+  // Turkish is the default for everyone; English only after the visitor picks it.
+  var lang = localStorage.getItem("amigura-lang") === "en" ? "en" : "tr";
+  root.lang = lang;
+  root.setAttribute("data-lang", lang);
+
+  // Request the language file now instead of after every deferred script has run.
+  // The URL must match the one built in i18n.js. Static pages (404) opt out.
+  var self = document.currentScript;
+  if (self && self.src && !root.hasAttribute("data-static")) {
+    var preload = document.createElement("link");
+    preload.rel = "preload";
+    preload.as = "script";
+    preload.href = new URL("locales/" + lang + ".js" + new URL(self.src).search, self.src).href;
+    document.head.appendChild(preload);
   }
 
   var month = new Date().getMonth();

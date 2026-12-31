@@ -101,7 +101,7 @@
     }
     document
       .querySelector('meta[name="description"]')
-      .setAttribute("content", t(base + ".desc") + " " + t("pdp.metaSuffix"));
+      .setAttribute("content", t(base + ".desc") + " " + t(document.querySelector(".product__note") ? "pdp.metaIndependent" : "pdp.metaSuffix"));
     if (thumbs.length) stage.setAttribute("aria-label", t("pdp.photos", { name: name }));
     stage.querySelectorAll("[data-photo-alt]").forEach(function (img) {
       img.alt = t("pdp.alt", { name: name, n: img.getAttribute("data-photo-alt") });

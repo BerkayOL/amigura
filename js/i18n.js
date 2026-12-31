@@ -15,6 +15,7 @@
     tesekkur: { title: "meta.thanksTitle", desc: "meta.thanksDesc" },
     kvkk: { title: "meta.kvkkTitle", desc: "meta.kvkkDesc" },
     iade: { title: "meta.iadeTitle", desc: "meta.iadeDesc" },
+    haklar: { title: "meta.haklarTitle", desc: "meta.haklarDesc" },
   };
 
   // The Turkish title and description are written into the page by the build.

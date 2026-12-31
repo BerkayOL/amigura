@@ -40,14 +40,13 @@
       global.Irem.WizardPalettes.hasCharacterPalette(state.figureKey)
     );
   }
-  const TOTAL_STEPS = 4;
+  const TOTAL_STEPS = 3;
 
-  /** @type {{ step: number, figureKey: string | null, colors: string[], sizeCm: number, notes: string, orderRef: string }} */
+  /** @type {{ step: number, figureKey: string | null, colors: string[], notes: string, orderRef: string }} */
   const state = {
     step: 1,
     figureKey: null,
     colors: [],
-    sizeCm: 20,
     notes: "",
     orderRef: "",
   };
@@ -171,7 +170,6 @@
       "",
       t("wizard.msgFigure") + ": " + getFigureLabel(state.figureKey),
       t("wizard.msgColors") + ": " + (getColorNames().join(", ") || "\u2014"),
-      t("wizard.msgSize") + ": " + state.sizeCm + " cm",
       "",
       t("wizard.msgNotes") + ":",
       state.notes.trim() || "\u2014",
@@ -242,12 +240,10 @@
       escapeHtml(t("wizard.colors")) +
       "</dt><dd>" +
       escapeHtml(getColorNames().join(", ") || "\u2014") +
-      "</dd></div>" +
-      '<div class="wizard__summary-row"><dt>' +
-      escapeHtml(t("wizard.size")) +
-      "</dt><dd>" +
-      state.sizeCm +
-      " cm</dd></div>";
+      "</dd></div>";
+    const rights = document.getElementById("wizard-rights");
+    const item = getFigureItem(state.figureKey);
+    if (rights) rights.hidden = !(item && item.character);
     updateSendLinks();
   }
 
@@ -296,18 +292,6 @@
       .join("");
   }
 
-  /** The chosen figure grows on a 40 cm scale while the slider moves. */
-  function updateSizeVisual() {
-    const figure = document.getElementById("wizard-size-figure");
-    const output = document.getElementById("wizard-size-output");
-    const item = getFigureItem(state.figureKey);
-    if (figure) {
-      if (item) figure.src = global.Irem.Products.photoUrl(item, 1, "m");
-      figure.style.height = (state.sizeCm / 40) * 100 + "%";
-    }
-    if (output) output.textContent = state.sizeCm + " cm";
-  }
-
   function showStepError(step, show) {
     const err = document.getElementById("wizard-error-" + step);
     if (err) err.hidden = !show;
@@ -349,9 +333,7 @@
       updatePaletteLabel();
     }
 
-    if (state.step === 3) updateSizeVisual();
-
-    if (state.step === 4) {
+    if (state.step === TOTAL_STEPS) {
       if (!state.orderRef) state.orderRef = generateOrderRef();
       renderSummary();
     }
@@ -429,13 +411,6 @@
     }
   }
 
-  function onWizardInput(e) {
-    const target = e.target;
-    if (!(target instanceof HTMLInputElement) || target.id !== "wizard-size-slider") return;
-    state.sizeCm = Number(target.value);
-    updateSizeVisual();
-  }
-
   function bindWizard() {
     if (wizardBound || document.body.dataset.page !== "ozel") return;
 
@@ -449,11 +424,9 @@
     renderFigureGrid();
     renderPalette();
     updateColorStepCopy();
-    updateSizeVisual();
     goToStep(1);
 
     wizardEl.addEventListener("click", onWizardClick);
-    wizardEl.addEventListener("input", onWizardInput);
 
     var instagramBtn = document.getElementById("wizard-instagram");
     if (instagramBtn) {

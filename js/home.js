@@ -1,6 +1,6 @@
 /**
  * Amigurumirem - Home page: product filter.
- * The choice is kept in the address (?kategori=sonic) so it can be shared.
+ * The choice is kept in the address (?kategori=canta) so it can be shared.
  */
 (function () {
   "use strict";

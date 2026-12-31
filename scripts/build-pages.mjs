@@ -145,6 +145,7 @@ function footer(page) {
           <li><a href="/ozel-siparis"${current("ozel")} ${text("nav.custom")}</a></li>
           <li><a href="/kvkk-gizlilik"${current("kvkk")} ${text("footer.kvkk")}</a></li>
           <li><a href="/iade-sartlari"${current("iade")} ${text("footer.returns")}</a></li>
+          <li><a href="/hak-sahipleri"${current("haklar")} ${text("footer.rights")}</a></li>
           <li><button type="button" class="sound-toggle" id="soundToggle" aria-pressed="false" ${text("sound.off")}</button></li>
         </ul>
       </nav>
@@ -215,7 +216,7 @@ function productPage(p) {
   const url = origin + p.href;
   const base = `products.${p.slug}`;
   const title = `${t(base + ".seoTitle")} | Amigurumirem`;
-  const description = `${p.description} ${t("pdp.metaSuffix")}`;
+  const description = `${p.description} ${t(p.character ? "pdp.metaIndependent" : "pdp.metaSuffix")}`;
   const og = ogImage(p.url);
   const count = p.photos.length;
   const slides = p.photos
@@ -238,7 +239,7 @@ function productPage(p) {
       "@context": "https://schema.org",
       "@type": "Product",
       name: p.name,
-      description: p.description,
+      description: p.character ? description : p.description,
       image: [og, ...p.photos.map((_, i) => origin + photo(p, i + 1))],
       sku: p.url,
       brand: { "@type": "Brand", name: "Amigurumirem" },
@@ -303,7 +304,8 @@ function productPage(p) {
       <div class="product__info">
         <h1 ${text(base + ".name")}</h1>
         <p class="product__price" ${text(base + ".price")}</p>
-        <p class="product__desc" ${text(base + ".desc")}</p>
+        <p class="product__desc" ${text(base + ".desc")}</p>${p.character ? `
+        <p class="product__note"><span ${text("pdp.independent")}</span> <a href="/hak-sahipleri" ${text("pdp.independentLink")}</a></p>` : ""}
         <div class="product__buy" id="buy">
           <a class="btn btn--primary" href="${esc(p.instagramLink)}" target="_blank" rel="noopener noreferrer" ${text("pdp.instagram")}</a>
           <a class="btn btn--line" id="whatsappOrder" href="${esc(whatsapp)}" target="_blank" rel="noopener noreferrer" ${text("pdp.whatsapp")}</a>
@@ -313,8 +315,7 @@ function productPage(p) {
         <dl class="facts">
           ${fact("size", "pdp.sizeAsk")}
           ${p.material === "paper" ? fact("material", "pdp.paper") + "\n          " : ""}${fact("washing", base + ".careWash")}
-        </dl>${p.character ? `
-        <p class="product__note" ${text("pdp.independent")}</p>` : ""}
+        </dl>
         <p class="product__custom"><span ${text("pdp.customHint")}</span> <a href="/ozel-siparis?figur=${p.url}" ${text("pdp.customLink")}</a></p>
         <details class="product__returns">
           <summary ${text("pdp.returns")}</summary>
@@ -381,6 +382,7 @@ const pages = {
   "ozel-siparis.html": { page: "ozel", meta: "ozel" },
   "kvkk-gizlilik.html": { page: "kvkk", meta: "kvkk" },
   "iade-sartlari.html": { page: "iade", meta: "iade" },
+  "hak-sahipleri.html": { page: "haklar", meta: "haklar" },
   "tesekkur.html": { page: "tesekkur", meta: "thanks" },
   "urun.html": { page: "missing" },
   "404.html": { page: "missing" },
@@ -446,6 +448,7 @@ const urls = [
   ...products.map((p) => ({ loc: p.href, images: p.photos.map((_, i) => photo(p, i + 1)) })),
   { loc: "/kvkk-gizlilik", images: [] },
   { loc: "/iade-sartlari", images: [] },
+  { loc: "/hak-sahipleri", images: [] },
 ];
 writeFileSync(
   path.join(root, "sitemap.xml"),

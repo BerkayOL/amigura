@@ -59,7 +59,7 @@
         ]
       },
       {
-        "source": "/@(urun|ozel-siparis|kvkk-gizlilik|iade-sartlari|tesekkur)",
+        "source": "/@(urun|ozel-siparis|kvkk-gizlilik|iade-sartlari|hak-sahipleri|tesekkur)",
         "headers": [
           {
             "key": "Cache-Control",

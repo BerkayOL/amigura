@@ -7,10 +7,12 @@
     "homeTitle": "Handmade Amigurumi and Custom Orders | Amigurumirem",
     "homeDesc": "Crocheted dolls, bags and made-to-order figures. See models and prices, then order on Instagram or WhatsApp.",
     "ozelTitle": "Custom Amigurumi Order | Amigurumirem",
-    "ozelDesc": "Choose the figure, colours and size, then send your custom amigurumi request on Instagram or WhatsApp.",
+    "ozelDesc": "Choose the figure and colours, then send your custom amigurumi request on Instagram or WhatsApp.",
     "thanksTitle": "Thank You | Amigurumirem",
     "thanksDesc": "Thank you for your order. Care tips, studio updates, and ways to stay in touch.",
     "kvkkTitle": "Privacy Policy | Amigurumirem",
+    "haklarTitle": "Character Figures and Rights Holders | Amigurumirem",
+    "haklarDesc": "Our character figures are handmade, not official or licensed products. Contact details for rights holders.",
     "iadeTitle": "Returns & Cancellation | Amigurumirem",
     "kvkkDesc": "Amigurumirem Privacy Policy — how we collect, use, and protect personal data on our showcase website.",
     "iadeDesc": "Amigurumirem returns and cancellation policy — Instagram orders and made-to-order exceptions."
@@ -44,6 +46,7 @@
   },
   "products": {
     "title": "Models and prices",
+    "rightsNote": "Figures inspired by film, series and game characters are handmade, not official or licensed products. We have no official connection with the rights holders.",
     "barbie": {
       "name": "Barbie Amigurumi",
       "desc": "Crocheted Barbie doll with a pink outfit, white cowboy hat and curly blonde hair.",
@@ -106,7 +109,7 @@
     },
     "thing": {
       "name": "Thing Amigurumi",
-      "desc": "Crocheted Thing, Wednesday's helping hand, with stitched scars.",
+      "desc": "Hand-crocheted Thing figure with stitched scars.",
       "price": "₺850",
       "careWash": "Cold wash, lay flat to dry."
     },
@@ -233,7 +236,7 @@
     "washing": "Care",
     "material": "Material",
     "paper": "Paper yarn",
-    "customHint": "Need another colour or size?",
+    "customHint": "Need another colour?",
     "customLink": "Order a custom one",
     "returns": "Cancellation and returns",
     "returnsBody": "Ready-made collection pieces can be returned within 14 days of delivery. Custom-made orders cannot be returned. If your item arrives damaged or incomplete, send us a photo within 48 hours.",
@@ -242,7 +245,9 @@
     "shareCopied": "Link copied",
     "similarTitle": "You may also like",
     "metaSuffix": "Order on Instagram or WhatsApp.",
-    "independent": "Crocheted by hand in an independent workshop, with no official connection to the brand that owns the character."
+    "independent": "Handmade, not an official or licensed product. We have no official connection with the rights holders of the character.",
+    "independentLink": "Details",
+    "metaIndependent": "Handmade, not an official product."
   },
   "process": {
     "title": "How is a figure made?",
@@ -274,6 +279,7 @@
     "whatsapp": "WhatsApp",
     "kvkk": "Privacy",
     "returns": "Cancellation and returns",
+    "rights": "Characters and rights holders",
     "copy": "2026 Amigurumirem. All rights reserved."
   },
   "cookie": {
@@ -298,7 +304,7 @@
     "white": "White",
     "fig": {
       "barbie": {
-        "pink": "Iconic pink",
+        "pink": "Bright pink",
         "blush": "Blush",
         "blonde": "Platinum blonde",
         "black": "Black accent",
@@ -334,8 +340,8 @@
       "harryPotter": {
         "hair": "Black hair",
         "skin": "Skin tone",
-        "scarfRed": "Gryffindor red",
-        "scarfGold": "Gryffindor gold",
+        "scarfRed": "Scarf burgundy",
+        "scarfGold": "Scarf yellow",
         "robe": "Black robe",
         "shirt": "Cream shirt"
       },
@@ -356,8 +362,8 @@
       "ronald": {
         "hair": "Ginger hair",
         "skin": "Skin tone",
-        "scarfRed": "Gryffindor red",
-        "scarfGold": "Gryffindor gold",
+        "scarfRed": "Scarf burgundy",
+        "scarfGold": "Scarf yellow",
         "robe": "Black robe"
       },
       "wednesday": {
@@ -397,7 +403,7 @@
         "pink": "Pink"
       },
       "sonicBlue": {
-        "blue": "Sonic blue",
+        "blue": "Deep blue",
         "skin": "Skin tone",
         "shoes": "Red shoes",
         "gloves": "White gloves",
@@ -484,11 +490,10 @@
   },
   "wizard": {
     "title": "Custom amigurumi order",
-    "lead": "Choose the figure, colours and size, then send us the summary on Instagram, WhatsApp or by e-mail.",
+    "lead": "Choose the figure and colours, then send us the summary on Instagram, WhatsApp or by e-mail.",
     "stepsLabel": "Order steps",
     "stepFigure": "Figure",
     "stepColor": "Color",
-    "stepSize": "Size",
     "stepSummary": "Summary",
     "figureTitle": "Which figure?",
     "figureLead": "Pick the closest model. You can describe your changes in the last step.",
@@ -529,9 +534,6 @@
     "colorSelected": "Selected: {value}",
     "colorNone": "No colour selected yet",
     "colorMax": "You can choose up to 4 colours. Remove one of your selected colours to add another.",
-    "sizeTitle": "How big should it be?",
-    "sizeLead": "Approximate sitting height (10-40 cm).",
-    "sizeLabel": "Size:",
     "notesTitle": "Final check",
     "notesLead": "Add name, date or special details.",
     "notesLabel": "Additional notes",
@@ -550,7 +552,6 @@
     "ref": "Reference",
     "figure": "Figure",
     "colors": "Colours",
-    "size": "Size",
     "notes": "Notes",
     "mailSubject": "Custom Order — {ref} - {figure}",
     "msgIntro": "Hello Amigurumirem,",
@@ -559,15 +560,14 @@
     "msgRef": "Reference",
     "msgFigure": "Figure",
     "msgColors": "Colours",
-    "msgSize": "Size",
     "msgNotes": "Notes",
     "how": "What happens next?",
     "how1": "You send us the summary.",
-    "how2": "We agree on price and delivery time by message.",
+    "how2": "We agree on size, price and delivery time by message.",
     "how3": "İrem starts crocheting once you confirm.",
     "faq": "Common questions",
-    "q1": "What sizes are possible?",
-    "a1": "The form covers 10 to 40 cm. For another size, tell us in the notes.",
+    "q1": "What size will it be?",
+    "a1": "We agree on the size by message before you order. If you have one in mind, add it to the notes.",
     "q2": "How many colours can I choose?",
     "a2": "The form takes up to 4 colours. Add any other details in the notes.",
     "q3": "Can I return a custom order?",
@@ -601,23 +601,28 @@
       "updated": "Last updated: 8 June 2026",
       "body": "<p>This Returns and Cancellation Policy explains how returns, refunds, and cancellations work for <strong>Amigurumirem</strong> handmade amigurumi products. Please read it together with <strong>amigurumirem.com.tr</strong> information and <strong>Instagram</strong> terms.</p>\n\n<h2>1. Overview</h2>\n<p><strong>amigurumirem.com.tr</strong> is a showcase site with no checkout. Ready-made items are sold, paid for, and shipped through <strong>Instagram</strong>. Custom orders are handled via <strong>Instagram DM</strong> and <strong>WhatsApp</strong>. Custom studio orders may have separate written terms.</p>\n\n<h2>2. Contact</h2>\n<ul>\n<li><strong>Email:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Phone:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Instagram:</strong> <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>3. Ready-Made Items — 14-Day Withdrawal</h2>\n<p>For standard ready-made collection items, consumers generally have a <strong>14-day right of withdrawal</strong> from delivery under Turkish consumer law (excluding personalised goods).</p>\n<ul>\n<li>Start the return via Instagram or by contacting us.</li>\n<li>Items should be unused, undamaged, and in original packaging where possible.</li>\n<li>Refunds follow Instagram procedures; timing depends on your bank.</li>\n</ul>\n\n<h2>4. Custom and Personalised Orders</h2>\n<p>Made-to-order pieces — including wizard requests with figure, character colours, size, or name embroidery — are excluded from the standard withdrawal right once production is agreed.</p>\n\n<h2>5. Damaged or Missing Deliveries</h2>\n<p>Report damage or missing items within <strong>48 hours</strong> with photos to <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> or via Instagram.</p>\n\n<h2>6. Cancellations Before Shipping</h2>\n<p>Unshipped Instagram orders may be cancelled under platform rules.</p>\n\n<h2>7. Exchanges and Pricing</h2>\n<p>We do not offer direct exchanges. Prices shown on the showcase are indicative; the Instagram listing price applies at purchase.</p>\n\n<h2>8. Questions</h2>\n<p>Email <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> for returns and cancellation support.</p>\n\n<p class=\"legal-content__notice\">Also review the relevant Instagram post and platform terms before purchasing.</p>",
       "contactLead": "For return questions:"
+    },
+    "rights": {
+      "title": "Character Figures and Rights Holders",
+      "updated": "Last updated: 31 December 2026",
+      "body": "<p>Some figures on this site are inspired by well-known film, series and game characters. All of them are crocheted by hand in our independent workshop.</p>\n<ul>\n<li>These figures are not official or licensed products.</li>\n<li>We have no official connection or partnership with the rights holders of the characters. They have not endorsed the products.</li>\n<li>Character names and trademarks belong to their owners. We use the names to say which figure is crocheted.</li>\n<li>We do not use official logos, film stills or promotional artwork on this site.</li>\n</ul>\n\n<h2>If you are a rights holder</h2>\n<p>To contact us about a character or trademark you own, please send us an e-mail that includes:</p>\n<ul>\n<li>The link to the product</li>\n<li>Your name and the company you represent, if any</li>\n<li>Information showing that you own the rights</li>\n</ul>\n<p>We review your request without delay. Once your rights are confirmed, we take the product down and let you know in writing.</p>",
+      "contactLead": "For rights holder requests:"
     }
   },
   "filter": {
     "label": "Filter models",
     "all": "All",
     "film": "Tales and films",
-    "potter": "Harry Potter",
-    "wednesday": "Wednesday",
-    "sonic": "Sonic",
-    "sanrio": "Kuromi and My Melody",
+    "dizi": "Series",
+    "oyun": "Games",
+    "cizgi": "Cartoon characters",
     "canta": "Bags and phones",
     "oyuncak": "Fruit, veg, dinosaur",
     "count": "{n} models"
   },
   "custom": {
     "title": "Let's crochet the figure you have in mind",
-    "text": "Pick the figure, colours and size. Send us the summary on WhatsApp or Instagram and we will agree on price and delivery together.",
+    "text": "Pick the figure and colours. Send us the summary on WhatsApp or Instagram and we will agree on price and delivery together.",
     "cta": "Prepare a custom order"
   },
   "error": {

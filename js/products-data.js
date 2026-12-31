@@ -29,24 +29,24 @@
     { id: 3, slug: "olaf", url: "olaf-amigurumi", group: "film", ground: "gok", photos: [[637, 1200], [643, 1200], [513, 1200]], character: true },
     { id: 4, slug: "moana", url: "moana-amigurumi", group: "film", ground: "limon", photos: [[702, 1200], [686, 1200]], character: true },
     { id: 5, slug: "maui", url: "maui-amigurumi", group: "film", ground: "leylak", photos: [[762, 1053], [840, 994]], character: true },
-    { id: 6, slug: "harryPotter", url: "harry-potter-amigurumi", group: "potter", ground: "seftali", photos: [[336, 849]], character: true },
-    { id: 7, slug: "hermione", url: "hermione-granger-amigurumi", group: "potter", ground: "nane", photos: [[418, 797]], character: true },
+    { id: 6, slug: "harryPotter", url: "harry-potter-amigurumi", group: "film", ground: "seftali", photos: [[336, 849]], character: true },
+    { id: 7, slug: "hermione", url: "hermione-granger-amigurumi", group: "film", ground: "nane", photos: [[418, 797]], character: true },
     { id: 8, slug: "malefiz", url: "malefiz-amigurumi", group: "film", ground: "pembe", photos: [[360, 828]], character: true },
-    { id: 9, slug: "ronald", url: "ron-weasley-amigurumi", group: "potter", ground: "gok", photos: [[300, 789]], character: true },
-    { id: 10, slug: "wednesday", url: "wednesday-amigurumi", group: "wednesday", ground: "limon", photos: [[690, 1200], [643, 1200]], character: true },
-    { id: 11, slug: "thing", url: "thing-el-amigurumi", group: "wednesday", ground: "leylak", photos: [[781, 1057], [803, 1176], [821, 1014]], character: true },
-    { id: 12, slug: "pugsleyAddams", url: "pugsley-addams-amigurumi", group: "wednesday", ground: "seftali", photos: [[538, 1200], [495, 1200], [435, 1200]], character: true },
-    { id: 13, slug: "enidSinclair", url: "enid-sinclair-amigurumi", group: "wednesday", ground: "nane", photos: [[599, 1200], [603, 1200]], character: true },
-    { id: 14, slug: "kuromi", url: "kuromi-amigurumi", group: "sanrio", ground: "pembe", photos: [[800, 1200], [608, 1200], [816, 1200]], character: true },
-    { id: 15, slug: "myMelody", url: "my-melody-amigurumi", group: "sanrio", ground: "gok", photos: [[563, 1200], [537, 1200], [605, 1200]], character: true },
-    { id: 16, slug: "sonicBlue", url: "sonic-amigurumi", group: "sonic", ground: "limon", photos: [[594, 1200], [571, 1200], [627, 1200]], character: true },
-    { id: 17, slug: "sonicRed", url: "knuckles-amigurumi", group: "sonic", ground: "leylak", photos: [[732, 1200], [723, 1200], [833, 944]], character: true },
-    { id: 18, slug: "sonicBlack", url: "shadow-amigurumi", group: "sonic", ground: "seftali", photos: [[557, 1200], [688, 1200]], character: true },
-    { id: 19, slug: "tails", url: "tails-amigurumi", group: "sonic", ground: "gok", photos: [[612, 1200], [477, 1200], [545, 1200], [555, 1200]], character: true },
+    { id: 9, slug: "ronald", url: "ron-weasley-amigurumi", group: "film", ground: "gok", photos: [[300, 789]], character: true },
+    { id: 10, slug: "wednesday", url: "wednesday-amigurumi", group: "dizi", ground: "limon", photos: [[690, 1200], [643, 1200]], character: true },
+    { id: 11, slug: "thing", url: "thing-el-amigurumi", group: "dizi", ground: "leylak", photos: [[781, 1057], [803, 1176], [821, 1014]], character: true },
+    { id: 12, slug: "pugsleyAddams", url: "pugsley-addams-amigurumi", group: "dizi", ground: "seftali", photos: [[538, 1200], [495, 1200], [435, 1200]], character: true },
+    { id: 13, slug: "enidSinclair", url: "enid-sinclair-amigurumi", group: "dizi", ground: "nane", photos: [[599, 1200], [603, 1200]], character: true },
+    { id: 14, slug: "kuromi", url: "kuromi-amigurumi", group: "cizgi", ground: "pembe", photos: [[800, 1200], [608, 1200], [816, 1200]], character: true },
+    { id: 15, slug: "myMelody", url: "my-melody-amigurumi", group: "cizgi", ground: "gok", photos: [[563, 1200], [537, 1200], [605, 1200]], character: true },
+    { id: 16, slug: "sonicBlue", url: "sonic-amigurumi", group: "oyun", ground: "limon", photos: [[594, 1200], [571, 1200], [627, 1200]], character: true },
+    { id: 17, slug: "sonicRed", url: "knuckles-amigurumi", group: "oyun", ground: "leylak", photos: [[732, 1200], [723, 1200], [833, 944]], character: true },
+    { id: 18, slug: "sonicBlack", url: "shadow-amigurumi", group: "oyun", ground: "seftali", photos: [[557, 1200], [688, 1200]], character: true },
+    { id: 19, slug: "tails", url: "tails-amigurumi", group: "oyun", ground: "gok", photos: [[612, 1200], [477, 1200], [545, 1200], [555, 1200]], character: true },
     { id: 20, slug: "lolSurpriseDoll", url: "lol-bebek-amigurumi", group: "film", ground: "limon", photos: [[507, 1200], [451, 1200], [531, 1200]], character: true },
   ];
 
-  var groups = ["oyuncak", "canta", "film", "potter", "wednesday", "sonic", "sanrio"];
+  var groups = ["oyuncak", "canta", "film", "dizi", "oyun", "cizgi"];
 
   function t(key) {
     return global.Irem && global.Irem.I18n ? global.Irem.I18n.t(key) : key;

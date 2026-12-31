@@ -7,10 +7,12 @@
     "homeTitle": "El Yapımı Amigurumi ve Özel Sipariş | Amigurumirem",
     "homeDesc": "El örgüsü bebekler, çantalar ve kişiye özel figürler. {count} model, {from}'den başlayan fiyatlar. Fotoğraflara bakın, Instagram veya WhatsApp'tan sipariş verin.",
     "ozelTitle": "Kişiye Özel Amigurumi Siparişi | Amigurumirem",
-    "ozelDesc": "Hayalinizdeki amigurumi figürü elde örelim. Figürü, renkleri ve 10-40 cm arası boyu seçin, özeti Instagram veya WhatsApp'tan gönderin.",
+    "ozelDesc": "Hayalinizdeki amigurumi figürü elde örelim. Figürü ve renkleri seçin, özeti Instagram veya WhatsApp'tan gönderin.",
     "thanksTitle": "Teşekkürler | Amigurumirem",
     "thanksDesc": "Siparişiniz için teşekkürler. Amigurumi figürünüz için bakım önerileri.",
     "kvkkTitle": "KVKK ve Gizlilik Politikası | Amigurumirem",
+    "haklarTitle": "Karakter Figürleri ve Hak Sahipleri | Amigurumirem",
+    "haklarDesc": "Karakter figürlerimiz el yapımıdır, resmî veya lisanslı ürün değildir. Hak sahipleri için başvuru bilgileri.",
     "iadeTitle": "İptal ve İade Koşulları | Amigurumirem",
     "kvkkDesc": "Amigurumirem KVKK ve Gizlilik Politikası - Kişisel verilerin korunması hakkında bilgilendirme.",
     "iadeDesc": "Amigurumirem İptal ve İade Koşulları - Instagram satışları ve kişiye özel ürün istisnaları."
@@ -44,6 +46,7 @@
   },
   "products": {
     "title": "Modeller ve fiyatlar",
+    "rightsNote": "Film, dizi ve oyun karakterlerinden esinlenen figürler el yapımıdır, resmî veya lisanslı ürün değildir. Hak sahipleriyle resmî bir bağlantımız yoktur.",
     "barbie": {
       "name": "Barbie Amigurumi",
       "desc": "Pembe takımı, beyaz kovboy şapkası ve sarı saçlarıyla el örgüsü Barbie amigurumi bebek.",
@@ -116,7 +119,7 @@
     },
     "thing": {
       "name": "Thing Amigurumi",
-      "desc": "Dikiş izi işlemeleriyle Wednesday'in yardımcısı Thing, el örgüsü amigurumi el figürü.",
+      "desc": "Dikiş izi işlemeleriyle el örgüsü Thing amigurumi el figürü.",
       "price": "850 ₺",
       "careWash": "Soğuk yıkama, sererek kurutma.",
       "seoTitle": "Thing (El) Amigurumi, El Örgüsü Figür"
@@ -261,7 +264,7 @@
     "washing": "Bakım",
     "material": "Malzeme",
     "paper": "Kağıt ip",
-    "customHint": "Farklı renk veya boy mu istiyorsunuz?",
+    "customHint": "Farklı bir renk mi istiyorsunuz?",
     "customLink": "Özel sipariş verin",
     "returns": "İptal ve iade",
     "returnsBody": "Hazır koleksiyon ürünlerinde teslimattan itibaren 14 gün içinde cayma hakkınız vardır. Kişiye özel üretilen siparişlerde cayma hakkı kullanılamaz. Ürün hasarlı veya eksik geldiyse 48 saat içinde fotoğrafıyla birlikte bize yazın.",
@@ -270,7 +273,9 @@
     "shareCopied": "Bağlantı kopyalandı",
     "similarTitle": "Bunlara da bakın",
     "metaSuffix": "Instagram veya WhatsApp'tan sipariş verin.",
-    "independent": "Bağımsız bir atölyede elde örülür. Karakterin hak sahibi markayla resmi bir bağlantısı yoktur."
+    "independent": "El yapımıdır, resmî veya lisanslı bir ürün değildir. Karakterin hak sahipleriyle resmî bir bağlantımız yoktur.",
+    "independentLink": "Ayrıntılar",
+    "metaIndependent": "El yapımıdır, resmî ürün değildir."
   },
   "process": {
     "title": "Bir figür nasıl ortaya çıkıyor?",
@@ -302,6 +307,7 @@
     "whatsapp": "WhatsApp",
     "kvkk": "KVKK ve gizlilik",
     "returns": "İptal ve iade koşulları",
+    "rights": "Karakterler ve hak sahipleri",
     "copy": "2026 Amigurumirem. Tüm hakları saklıdır."
   },
   "cookie": {
@@ -326,7 +332,7 @@
     "white": "Beyaz",
     "fig": {
       "barbie": {
-        "pink": "İkonik pembe",
+        "pink": "Canlı pembe",
         "blush": "Allık tonu",
         "blonde": "Platin sarı",
         "black": "Siyah detay",
@@ -362,8 +368,8 @@
       "harryPotter": {
         "hair": "Siyah saç",
         "skin": "Ten rengi",
-        "scarfRed": "Gryffindor kırmızı",
-        "scarfGold": "Gryffindor altın",
+        "scarfRed": "Atkı bordosu",
+        "scarfGold": "Atkı sarısı",
         "robe": "Siyah cübbe",
         "shirt": "Krem gömlek"
       },
@@ -384,8 +390,8 @@
       "ronald": {
         "hair": "Turuncu saç",
         "skin": "Ten rengi",
-        "scarfRed": "Gryffindor kırmızı",
-        "scarfGold": "Gryffindor altın",
+        "scarfRed": "Atkı bordosu",
+        "scarfGold": "Atkı sarısı",
         "robe": "Siyah cübbe"
       },
       "wednesday": {
@@ -425,7 +431,7 @@
         "pink": "Pembe"
       },
       "sonicBlue": {
-        "blue": "Sonic mavisi",
+        "blue": "Koyu mavi",
         "skin": "Ten rengi",
         "shoes": "Kırmızı ayakkabı",
         "gloves": "Beyaz eldiven",
@@ -512,11 +518,10 @@
   },
   "wizard": {
     "title": "Kişiye özel amigurumi siparişi",
-    "lead": "Figürü, renkleri ve boyu seçin. Hazırlanan özeti Instagram, WhatsApp veya e-postayla bize gönderin.",
+    "lead": "Figürü ve renkleri seçin. Hazırlanan özeti Instagram, WhatsApp veya e-postayla bize gönderin.",
     "stepsLabel": "Sipariş adımları",
     "stepFigure": "Figür",
     "stepColor": "Renk",
-    "stepSize": "Boyut",
     "stepSummary": "Özet",
     "figureTitle": "Hangi figür?",
     "figureLead": "Size en yakın modeli seçin. Değiştirmek istediklerinizi son adımda yazabilirsiniz.",
@@ -557,9 +562,6 @@
     "colorSelected": "Seçili: {value}",
     "colorNone": "Henüz renk seçmediniz",
     "colorMax": "En fazla 4 renk seçebilirsiniz. Yeni bir renk için önce seçili olanlardan birini kaldırın.",
-    "sizeTitle": "Ne kadar büyük olsun?",
-    "sizeLead": "Oturur pozisyonda yaklaşık yükseklik (10–40 cm).",
-    "sizeLabel": "Boyut:",
     "notesTitle": "Son kontrol",
     "notesLead": "İsim, tarih veya özel detaylarınızı ekleyin.",
     "notesLabel": "Ek notlarınız",
@@ -578,7 +580,6 @@
     "ref": "Referans",
     "figure": "Figür",
     "colors": "Renkler",
-    "size": "Boyut",
     "notes": "Notlar",
     "mailSubject": "Özel Sipariş — {ref} — {figure}",
     "msgIntro": "Merhaba Amigurumirem,",
@@ -587,15 +588,14 @@
     "msgRef": "Referans",
     "msgFigure": "Figür",
     "msgColors": "Renkler",
-    "msgSize": "Boyut",
     "msgNotes": "Notlar",
     "how": "Sonra ne oluyor?",
     "how1": "Hazırladığınız özeti bize gönderiyorsunuz.",
-    "how2": "Fiyatı ve teslim süresini yazışarak netleştiriyoruz.",
+    "how2": "Boyu, fiyatı ve teslim süresini yazışarak netleştiriyoruz.",
     "how3": "Onayınızdan sonra İrem örmeye başlıyor.",
     "faq": "Sık sorulanlar",
     "q1": "Boyu ne kadar olabilir?",
-    "a1": "Formdan 10 ile 40 cm arasında seçebilirsiniz. Farklı bir boy için notlar bölümüne yazın.",
+    "a1": "Boyu siparişten önce yazışarak kararlaştırıyoruz. Aklınızda bir boy varsa notlara yazın.",
     "q2": "Kaç renk seçebilirim?",
     "a2": "Formda en fazla 4 renk seçiliyor. Diğer ayrıntıları notlara ekleyebilirsiniz.",
     "q3": "Özel siparişi iade edebilir miyim?",
@@ -629,23 +629,28 @@
       "updated": "Son güncelleme: 8 Haziran 2026",
       "body": "<p>Bu İptal ve İade Koşulları; <strong>Amigurumirem</strong> el yapımı amigurumi ürünlerine ilişkin iptal, iade, cayma hakkı ve müşteri destek süreçlerini açıklar. Lütfen bu metni <strong>amigurumirem.com.tr</strong> bilgileri ve <strong>Instagram</strong> platform koşulları ile birlikte okuyunuz.</p>\n\n<h2>1. Genel Bilgilendirme</h2>\n<p><strong>amigurumirem.com.tr</strong> yalnızca ürün vitrini sunar; bu sitede ödeme alınmaz. Hazır koleksiyon ürünlerinin satışı, ödemesi ve kargosu <strong>Instagram</strong> üzerinden yapılır. Özel sipariş süreçleri <strong>Instagram DM</strong> ve <strong>WhatsApp</strong> üzerinden yürütülür. İade ve iptal başvuruları öncelikle Instagram sipariş süreçleri veya yazılı iletişim kanallarımız üzerinden yönetilir.</p>\n\n<h2>2. Satıcı İletişim</h2>\n<ul>\n<li><strong>Marka:</strong> Amigurumirem</li>\n<li><strong>E-posta:</strong> <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></li>\n<li><strong>Telefon:</strong> <a href=\"tel:+905340175272\">+90 534 017 52 72</a></li>\n<li><strong>Instagram:</strong> <a href=\"https://www.instagram.com/amigurumi__rem\" target=\"_blank\" rel=\"noopener noreferrer\">@amigurumi__rem</a></li>\n</ul>\n\n<h2>3. Hazır Koleksiyon Ürünleri — 14 Günlük Cayma Hakkı</h2>\n<p>6502 sayılı Tüketicinin Korunması Hakkında Kanun ve Mesafeli Sözleşmeler Yönetmeliği kapsamında, hazır koleksiyon ürünlerinde teslimattan itibaren <strong>14 gün</strong> içinde herhangi bir gerekçe göstermeksizin cayma hakkına sahipsiniz (kişiye özel üretilen ürünler hariç).</p>\n<ul>\n<li>İade sürecini Instagram DM, WhatsApp veya <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> üzerinden başlatın.</li>\n<li>Ürün kullanılmamış, hasarsız ve mümkünse orijinal ambalajında olmalıdır.</li>\n<li>İade kargo süreci Instagram ve kargo firması kurallarına tabidir.</li>\n<li>Ödeme iadesi Instagram prosedürleriyle yapılır; süre bankanıza göre değişebilir.</li>\n</ul>\n\n<h2>4. Kişiselleştirilmiş ve Özel Sipariş Ürünleri</h2>\n<p>Mesafeli Sözleşmeler Yönetmeliği md. 15 uyarınca, <strong>tüketicinin seçim veya istekleri doğrultusunda kişiselleştirilen</strong> mallarda cayma hakkı kullanılamaz.</p>\n<p>Buna şunlar dahildir:</p>\n<ul>\n<li>Özel sipariş sihirbazı ile talep edilen figür, karakter renk paleti, ölçü veya isim nakışı</li>\n<li>Üretime başlanmış özel tasarım siparişler</li>\n<li>Kişiye özel hediye notu veya ambalaj talebiyle üretilen parçalar</li>\n</ul>\n<p>Özel sipariş onayından sonra iptal genellikle mümkün değildir; üretim başlamadan önce yazılı olarak sorabilirsiniz.</p>\n\n<h2>5. Hasarlı veya Eksik Teslimat</h2>\n<p>Ürün hasarlı veya eksik geldiyse teslimattan itibaren <strong>48 saat</strong> içinde fotoğraf ve sipariş bilgisiyle bildirin. Instagram üzerinden veya <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a> adresinden bize ulaşabilirsiniz. Uygun hâllerde yeniden üretim, değişim veya iade değerlendirilir.</p>\n\n<h2>6. Sipariş İptali (Kargoya Verilmeden)</h2>\n<p>Instagram üzerinden verilen ve henüz kargoya verilmemiş standart siparişler, platform kuralları çerçevesinde iptal edilebilir.</p>\n\n<h2>7. Değişim</h2>\n<p>Doğrudan değişim hizmeti sunulmamaktadır. Uygun ürünlerde iade sonrası yeni sipariş verebilirsiniz.</p>\n\n<h2>8. Özel Sipariş Ödemeleri</h2>\n<p>Atölyemizle doğrudan yapılan özel siparişlerde ödeme ve iade koşulları sipariş onayında yazılı olarak paylaşılır.</p>\n\n<h2>9. Fiyatlar ve Güncellemeler</h2>\n<p>Vitrinde görünen fiyatlar bilgilendirme amaçlıdır; güncel satış fiyatı Instagram ürün sayfasında geçerlidir. El emeği, iplik maliyeti ve işçilik süresine göre fiyatlar güncellenebilir.</p>\n\n<h2>10. İletişim</h2>\n<p>İade ve iptal sorularınız için: <a href=\"mailto:calanguirem@gmail.com\">calanguirem@gmail.com</a></p>\n\n<p class=\"legal-content__notice\">Güncel koşullar için ilgili Instagram gönderisi ve platform şartlarını da inceleyiniz.</p>",
       "contactLead": "İade soruları için:"
+    },
+    "rights": {
+      "title": "Karakter Figürleri ve Hak Sahipleri",
+      "updated": "Son güncelleme: 31 Aralık 2026",
+      "body": "<p>Sitemizdeki bazı figürler bilinen film, dizi ve oyun karakterlerinden esinlenir. Hepsi bağımsız atölyemizde elde örülür.</p>\n<ul>\n<li>Bu figürler resmî veya lisanslı ürün değildir.</li>\n<li>Karakterlerin hak sahipleriyle resmî bir bağlantımız veya ortaklığımız yoktur. Ürünler onlar tarafından onaylanmamıştır.</li>\n<li>Karakter adları ve markalar hak sahiplerine aittir. Adları, hangi figürün örüldüğünü belirtmek için kullanıyoruz.</li>\n<li>Sitede resmî logo, film karesi veya tanıtım görseli kullanmıyoruz.</li>\n</ul>\n\n<h2>Hak sahibiyseniz</h2>\n<p>Size ait bir karakter veya marka hakkında başvurmak için bize e-posta gönderin. E-postada şunlar yer alsın:</p>\n<ul>\n<li>İlgili ürünün bağlantısı</li>\n<li>Adınız, varsa temsil ettiğiniz firma</li>\n<li>Hak sahipliğinizi gösteren bilgi</li>\n</ul>\n<p>Başvurunuzu gecikmeden inceleriz. Hakkınız doğrulanınca ürünü yayından kaldırır ve size yazılı bilgi veririz.</p>",
+      "contactLead": "Hak sahibi başvuruları için:"
     }
   },
   "filter": {
     "label": "Modelleri süz",
     "all": "Hepsi",
     "film": "Masal ve film",
-    "potter": "Harry Potter",
-    "wednesday": "Wednesday",
-    "sonic": "Sonic",
-    "sanrio": "Kuromi ve My Melody",
+    "dizi": "Dizi",
+    "oyun": "Oyun",
+    "cizgi": "Çizgi karakter",
     "canta": "Çanta ve telefon",
     "oyuncak": "Meyve, sebze, dinozor",
     "count": "{n} model"
   },
   "custom": {
     "title": "Aklınızdaki figürü örelim",
-    "text": "Figürü, renkleri ve boyunu seçin. Hazırladığınız özeti WhatsApp veya Instagram'dan gönderin, fiyatı ve teslim süresini birlikte konuşalım.",
+    "text": "Figürü ve renkleri seçin. Hazırladığınız özeti WhatsApp veya Instagram'dan gönderin, fiyatı ve teslim süresini birlikte konuşalım.",
     "cta": "Özel sipariş hazırla"
   },
   "error": {
